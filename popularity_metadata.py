@@ -37,7 +37,7 @@ GITHUB_BATCH = 25
 GITHUB_FIELDS = """{
   url databaseId isArchived stargazerCount forkCount createdAt updatedAt pushedAt
   issues(states: OPEN) { totalCount } pullRequests(states: OPEN) { totalCount }
-  latestRelease { tagName publishedAt }
+  latestRelease { tagName publishedAt releaseAssets(first: 100) { nodes { name } } }
 }"""
 # GitLab's REST API stops anonymous callers after a few dozen requests an hour. One GraphQL request covers 50 projects.
 GITLAB_BATCH = 50
@@ -45,7 +45,9 @@ GITLAB_QUERY = """query($paths: [String!]) {
   projects(fullPaths: $paths, first: 50) {
     nodes {
       id fullPath webUrl archived starCount forksCount openIssuesCount createdAt lastActivityAt
-      releases(first: 1, sort: RELEASED_AT_DESC) { nodes { tagName releasedAt } }
+      releases(first: 1, sort: RELEASED_AT_DESC) {
+        nodes { tagName releasedAt assets { links { nodes { name url } } } }
+      }
       repository { tree { lastCommit { committedDate } } }
     }
   }
@@ -138,6 +140,10 @@ def date_only(value: Any) -> str | None:
         return None
 
 
+def has_apk(files: list[dict[str, Any]]) -> bool:
+    return any(str(file.get(key) or "").lower().endswith(".apk") for file in files for key in ("name", "url"))
+
+
 def github_details(repos: list[SourceRepo], token: str, timeout: float) -> dict[str, dict[str, Any]]:
     """Records for up to GITHUB_BATCH repositories by source URL. One GitHub doesn't return is left out."""
     fields = "\n".join(
@@ -165,6 +171,7 @@ def github_record(node: dict[str, Any]) -> dict[str, Any]:
         "sourcePushed": date_only(node["pushedAt"]),
         "latestReleaseTag": release.get("tagName"),
         "latestReleaseDate": date_only(release.get("publishedAt")),
+        "releaseHasApk": has_apk((release.get("releaseAssets") or {}).get("nodes") or []),
     }
 
 
@@ -194,6 +201,7 @@ def gitlab_record(node: dict[str, Any]) -> dict[str, Any]:
         "sourcePushed": date_only((tree.get("lastCommit") or {}).get("committedDate")),
         "latestReleaseTag": release.get("tagName"),
         "latestReleaseDate": date_only(release.get("releasedAt")),
+        "releaseHasApk": has_apk(((release.get("assets") or {}).get("links") or {}).get("nodes") or []),
     }
 
 
@@ -236,7 +244,11 @@ def latest_release(repo: SourceRepo, token: str | None, timeout: float) -> dict[
         if error.code == 404:
             return {}
         raise
-    return {"latestReleaseTag": data.get("tag_name"), "latestReleaseDate": date_only(data.get("published_at"))}
+    return {
+        "latestReleaseTag": data.get("tag_name"),
+        "latestReleaseDate": date_only(data.get("published_at")),
+        "releaseHasApk": has_apk(data.get("assets") or []),
+    }
 
 
 def fetch_repo_metadata(
@@ -262,6 +274,7 @@ def fetch_repo_metadata(
         "sourcePushed": None,
         "latestReleaseTag": None,
         "latestReleaseDate": None,
+        "releaseHasApk": None,
         "available": False,
     }
     try:

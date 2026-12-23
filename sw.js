@@ -3,6 +3,7 @@ const CORE_ASSETS = [
 	'./',
 	'index.html',
 	'assets/styles.css',
+	'assets/i18n.js',
 	'assets/app.js',
 	'assets/brand/android-foss-mark.png',
 	'assets/icons/favicon-32.png',

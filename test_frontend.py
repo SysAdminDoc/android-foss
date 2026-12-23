@@ -71,7 +71,7 @@ class FrontendTests(unittest.TestCase):
     def test_frontend_uses_local_runtime_assets(self):
         parser = AssetParser()
         parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
-        self.assertEqual(["assets/app.js"], parser.scripts)
+        self.assertEqual(["assets/i18n.js", "assets/app.js"], parser.scripts)
         self.assertEqual(["assets/styles.css"], parser.stylesheets)
         for relative_path in parser.scripts + parser.stylesheets:
             self.assertTrue((ROOT / relative_path).is_file(), relative_path)
@@ -129,7 +129,7 @@ class FrontendTests(unittest.TestCase):
         self.assertIn(f"Android FOSS v{VERSION}", changelog)
 
     def test_public_copy_uses_plain_punctuation(self):
-        for name in ("README.md", "CHANGELOG.md", "index.html"):
+        for name in ("README.md", "CHANGELOG.md", "index.html", "assets/i18n.js"):
             text = (ROOT / name).read_text(encoding="utf-8")
             self.assertNotRegex(text, "[—–]", name)
             self.assertNotIn(" - ", text, name)

@@ -11,7 +11,7 @@
 	<meta property="og:url" content="https://sysadmindoc.github.io/android-foss/">
 	<meta property="og:image" content="https://sysadmindoc.github.io/android-foss/assets/social-preview.png">
 	<meta name="twitter:card" content="summary_large_image">
-	<title>Android FOSS | Search the open-source app catalog</title>
+	<title data-i18n="title">Android FOSS | Search the open-source app catalog</title>
 	<link rel="canonical" href="https://sysadmindoc.github.io/android-foss/">
 	<link rel="manifest" href="manifest.webmanifest">
 	<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -34,23 +34,23 @@
 	</script>
 </head>
 <body>
-	<a class="skip-link" href="#results">Skip to results</a>
+	<a class="skip-link" href="#results" data-i18n="skip">Skip to results</a>
 
 	<header class="site-header">
 		<div class="shell header-inner">
-			<a class="brand" href="#top" aria-label="Android FOSS home">
+			<a class="brand" href="#top" aria-label="Android FOSS home" data-i18n-label="home">
 				<img src="assets/brand/android-foss-mark.png" alt="" width="42" height="42">
 				<span>Android FOSS</span>
 			</a>
-			<nav class="header-nav" aria-label="Primary navigation">
-				<a href="#methodology">About the catalog</a>
-				<a href="https://github.com/SysAdminDoc/android-foss" rel="noreferrer">View on GitHub</a>
+			<nav class="header-nav" aria-label="Primary navigation" data-i18n-label="nav">
+				<a href="#methodology" data-i18n="about">About the catalog</a>
+				<a href="https://github.com/SysAdminDoc/android-foss" rel="noreferrer" data-i18n="github">View on GitHub</a>
 				<label class="theme-field" for="theme-select">
-					<span>Theme</span>
-					<select id="theme-select" aria-label="Color theme">
-						<option value="dark">Dark</option>
-						<option value="light">Light</option>
-						<option value="system">System</option>
+					<span data-i18n="theme">Theme</span>
+					<select id="theme-select" aria-label="Color theme" data-i18n-label="themeLabel">
+						<option value="dark" data-i18n="themeDark">Dark</option>
+						<option value="light" data-i18n="themeLight">Light</option>
+						<option value="system" data-i18n="themeSystem">System</option>
 					</select>
 				</label>
 			</nav>
@@ -60,149 +60,163 @@
 	<main id="top">
 		<section class="hero shell" aria-labelledby="hero-title">
 			<div class="hero-copy">
-				<p class="eyebrow">Curated open-source Android apps</p>
-				<h1 id="hero-title">Find an Android app you can trust.</h1>
-				<p class="hero-lede">Compare source links, store availability, update recency, and published trust metadata before you install.</p>
+				<p class="eyebrow" data-i18n="heroEyebrow">Curated open-source Android apps</p>
+				<h1 id="hero-title" data-i18n="heroTitle">Find an Android app you can trust.</h1>
+				<p class="hero-lede" data-i18n="heroLede">Compare source links, store availability, update recency, and published trust metadata before you install.</p>
 
 				<label class="hero-search" for="catalog-search">
-					<span class="sr-only">Search the catalog</span>
-					<input id="catalog-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search apps, categories, packages, or source hosts">
+					<span class="sr-only" data-i18n="searchLabel">Search the catalog</span>
+					<input id="catalog-search" type="search" autocomplete="off" spellcheck="false" placeholder="Search apps, categories, packages, or source hosts" data-i18n-placeholder="searchPlaceholder">
 				</label>
 
 				<div class="hero-actions">
-					<a class="button button-primary" href="#results">Browse all apps</a>
-					<a class="button button-quiet" href="#methodology">How verification works</a>
+					<a class="button button-primary" href="#results" data-i18n="browse">Browse all apps</a>
+					<a class="button button-quiet" href="#methodology" data-i18n="howItWorks">How verification works</a>
 				</div>
 			</div>
 
-			<aside class="proof-panel" aria-label="Catalog coverage">
+			<aside class="proof-panel" aria-label="Catalog coverage" data-i18n-label="coverage">
 				<div class="proof-stat">
 					<strong id="stat-apps">775</strong>
-					<span>apps</span>
+					<span data-i18n="statApps">apps</span>
 				</div>
 				<div class="proof-stat">
 					<strong id="stat-categories">86</strong>
-					<span>categories</span>
+					<span data-i18n="statCategories">categories</span>
 				</div>
 				<div class="proof-stat">
 					<strong id="stat-links">816</strong>
-					<span>cataloged store links</span>
+					<span data-i18n="statLinks">cataloged store links</span>
 				</div>
-				<p>Metadata is evidence to review. It is not a safety guarantee.</p>
+				<p data-i18n="statNote">Metadata is evidence to review. It is not a safety guarantee.</p>
 			</aside>
 		</section>
 
 		<section class="catalog-section shell" id="results" aria-labelledby="results-title">
 			<div class="catalog-toolbar">
-				<div class="filter-row" role="search" aria-label="Catalog filters">
+				<div class="filter-row" role="search" aria-label="Catalog filters" data-i18n-label="filters">
 					<label class="filter-field">
-						<span>Category</span>
+						<span data-i18n="category">Category</span>
 						<select id="filter-category">
-							<option value="">All categories</option>
+							<option value="" data-i18n="categoryAny">All categories</option>
 						</select>
 					</label>
 					<label class="filter-field">
-						<span>Store</span>
+						<span data-i18n="store">Store</span>
 						<select id="filter-store">
-							<option value="">Any store</option>
+							<option value="" data-i18n="storeAny">Any store</option>
 							<option value="F-Droid">F-Droid</option>
 							<option value="IzzyOnDroid">IzzyOnDroid</option>
-							<option value="none">No store link</option>
+							<option value="none" data-i18n="storeNone">No store link</option>
 						</select>
 					</label>
 					<label class="filter-field">
-						<span>Trust signal</span>
+						<span data-i18n="trust">Trust signal</span>
 						<select id="filter-trust">
-							<option value="">Any signal</option>
-							<option value="no-anti-features">No listed anti-features</option>
-							<option value="reproducible-verified">Reproducible verified</option>
-							<option value="anti-features">Has anti-features</option>
-							<option value="sensitive-permissions">Sensitive permissions</option>
-							<option value="source-archive">Source archive</option>
+							<option value="" data-i18n="trustAny">Any signal</option>
+							<option value="no-anti-features" data-i18n="trustNoAnti">No listed anti-features</option>
+							<option value="reproducible-verified" data-i18n="trustReproducible">Reproducible verified</option>
+							<option value="anti-features" data-i18n="trustAnti">Has anti-features</option>
+							<option value="sensitive-permissions" data-i18n="trustPermissions">Sensitive permissions</option>
+							<option value="source-archive" data-i18n="trustArchive">Source archive</option>
 						</select>
 					</label>
 					<label class="filter-field">
-						<span>Updated</span>
+						<span data-i18n="updated">Updated</span>
 						<select id="filter-recency">
-							<option value="">Any age</option>
-							<option value="90">Within 90 days</option>
-							<option value="365">Within 1 year</option>
-							<option value="730">Within 2 years</option>
-							<option value="stale">Older than 2 years</option>
-							<option value="unknown">No update metadata</option>
+							<option value="" data-i18n="updatedAny">Any age</option>
+							<option value="90" data-i18n="updated90">Within 90 days</option>
+							<option value="365" data-i18n="updated365">Within 1 year</option>
+							<option value="730" data-i18n="updated730">Within 2 years</option>
+							<option value="stale" data-i18n="updatedStale">Older than 2 years</option>
+							<option value="unknown" data-i18n="updatedUnknown">No update metadata</option>
 						</select>
 					</label>
 					<label class="filter-field filter-sort">
-						<span>Sort</span>
+						<span data-i18n="sort">Sort</span>
 						<select id="filter-sort">
-							<option value="recommended">Signal coverage</option>
-							<option value="name">Name</option>
-							<option value="updated">Recently updated</option>
-							<option value="stars">Source stars</option>
-							<option value="category">Category</option>
+							<option value="recommended" data-i18n="sortRecommended">Signal coverage</option>
+							<option value="name" data-i18n="sortName">Name</option>
+							<option value="updated" data-i18n="sortUpdated">Recently updated</option>
+							<option value="stars" data-i18n="sortStars">Source stars</option>
+							<option value="category" data-i18n="sortCategory">Category</option>
 						</select>
 					</label>
-					<button class="button button-clear" id="clear-filters" type="button">Clear</button>
+					<button class="button button-clear" id="clear-filters" type="button" data-i18n="clear">Clear</button>
 				</div>
 
 				<details class="advanced-filters" id="advanced-filters">
-					<summary>More filters</summary>
+					<summary data-i18n="moreFilters">More filters</summary>
 					<div class="advanced-grid">
 						<label class="filter-field">
-							<span>Source host</span>
+							<span data-i18n="host">Source host</span>
 							<select id="filter-host">
-								<option value="">Any source host</option>
+								<option value="" data-i18n="hostAny">Any source host</option>
 							</select>
 						</label>
 						<label class="filter-field">
-							<span>Discovery signal</span>
+							<span data-i18n="discovery">Discovery signal</span>
 							<select id="filter-discovery">
-								<option value="">Any discovery signal</option>
-								<option value="stars100">100+ source stars</option>
-								<option value="stars1000">1,000+ source stars</option>
-								<option value="has-release">Has a GitHub release</option>
-								<option value="source-updated-365">Source updated within 1 year</option>
+								<option value="" data-i18n="discoveryAny">Any discovery signal</option>
+								<option value="stars100" data-i18n="discovery100">100+ source stars</option>
+								<option value="stars1000" data-i18n="discovery1000">1,000+ source stars</option>
+								<option value="has-release" data-i18n="discoveryRelease">Has a release</option>
+								<option value="source-updated-365" data-i18n="discoveryUpdated">Source updated within 1 year</option>
+							</select>
+						</label>
+						<label class="filter-field">
+							<span data-i18n="license">License</span>
+							<select id="filter-license" aria-describedby="license-hint">
+								<option value="" data-i18n="licenseAny">Any license</option>
+							</select>
+						</label>
+						<label class="filter-field">
+							<span data-i18n="android">Your Android version</span>
+							<select id="filter-android">
+								<option value="" data-i18n="androidAny">Any Android version</option>
 							</select>
 						</label>
 					</div>
+					<p class="filter-hint" id="license-hint" hidden></p>
+					<fieldset class="exclude-filter" id="filter-exclude" hidden>
+						<legend data-i18n="exclude">Hide apps with</legend>
+					</fieldset>
 				</details>
 			</div>
 
 			<div class="results-heading">
 				<div>
-					<p class="eyebrow">Explore the catalog</p>
-					<h2 id="results-title"><span id="result-count">775</span> apps</h2>
-					<div class="active-query" id="active-query" hidden>
-						<span>Search: <strong id="active-query-text"></strong></span>
-						<button id="clear-search" type="button">Remove search</button>
-					</div>
+					<p class="eyebrow" data-i18n="resultsEyebrow">Explore the catalog</p>
+					<h2 id="results-title" tabindex="-1"><span id="result-count">775</span> <span data-i18n="resultsApps">apps</span></h2>
+					<ul class="filter-chips" id="active-filters" aria-label="Active filters" data-i18n-label="chips" hidden></ul>
 				</div>
-				<p id="result-summary" class="result-summary" aria-live="polite">Loading source and trust metadata.</p>
+				<p id="result-summary" class="result-summary" aria-live="polite" data-i18n="loading">Loading source and trust metadata.</p>
 			</div>
 
 			<div id="status" class="status" role="alert" hidden></div>
 			<p id="data-notice" class="status notice" role="status" hidden></p>
 			<div id="catalog-grid" class="catalog-grid" aria-busy="true"></div>
 			<div id="empty-state" class="empty-state" hidden>
-				<h3>No apps match those filters.</h3>
-				<p>Try a shorter search or clear one of the selected filters.</p>
-				<button class="button button-primary" id="empty-clear" type="button">Clear filters</button>
+				<h3 data-i18n="emptyTitle">No apps match those filters.</h3>
+				<p data-i18n="emptyText">Try a shorter search or clear one of the selected filters.</p>
+				<button class="button button-primary" id="empty-clear" type="button" data-i18n="emptyClear">Clear filters</button>
 			</div>
+			<p id="data-dates" class="data-dates" hidden></p>
 			<div class="load-more-wrap">
-				<button class="button button-secondary" id="load-more" type="button" hidden>Show more apps</button>
+				<button class="button button-secondary" id="load-more" type="button" hidden data-i18n="showMore">Show more apps</button>
 			</div>
 		</section>
 
 		<section class="methodology shell" id="methodology" aria-labelledby="methodology-title">
 			<div>
-				<p class="eyebrow">Read the evidence</p>
-				<h2 id="methodology-title">Make the final call yourself.</h2>
+				<p class="eyebrow" data-i18n="methodEyebrow">Read the evidence</p>
+				<h2 id="methodology-title" data-i18n="methodTitle">Make the final call yourself.</h2>
 			</div>
 			<div class="methodology-copy">
-				<p>Android FOSS links each entry to its source and records available F-Droid or IzzyOnDroid packages. Published metadata can highlight anti-features, sensitive permissions, reproducible-build status, and update dates.</p>
-				<p>Stars and release dates help with discovery. They do not prove that an app is safe, private, or right for your device. Review the source, release notes, permissions, and signing details before installing anything important.</p>
+				<p data-i18n="methodData">Android FOSS links each entry to its source and records available F-Droid or IzzyOnDroid packages. Published metadata can highlight anti-features, sensitive permissions, reproducible-build status, and update dates.</p>
+				<p data-i18n="methodLimits">Stars and release dates help with discovery. They do not prove that an app is safe, private, or right for your device. Review the source, release notes, permissions, and signing details before installing anything important.</p>
 				<div class="methodology-links">
-					<a href="README.md">Read the full catalog</a>
+					<a href="README.md" data-i18n="fullList">Read the full catalog</a>
 					<a href="https://keepandroidopen.org/" rel="noreferrer">Keep Android Open</a>
 				</div>
 			</div>
@@ -211,14 +225,15 @@
 
 	<footer class="site-footer">
 		<div class="shell footer-inner">
-			<p>Android FOSS v0.0.16. Free and open-source under GPLv3.</p>
-			<a href="https://github.com/SysAdminDoc/android-foss">Contribute on GitHub</a>
+			<p>Android FOSS v0.0.16. <span data-i18n="footer">Free and open-source under GPLv3.</span></p>
+			<a href="https://github.com/SysAdminDoc/android-foss" data-i18n="contribute">Contribute on GitHub</a>
 		</div>
 	</footer>
 
 	<noscript>
 		<div class="noscript">JavaScript is required for catalog search. The complete list is available in <a href="README.md">README.md</a>.</div>
 	</noscript>
+	<script src="assets/i18n.js" defer></script>
 	<script src="assets/app.js" defer></script>
 </body>
 </html>

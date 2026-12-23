@@ -9,7 +9,16 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 
 import popularity_metadata
-from popularity_metadata import batch_details, build_metadata, date_only, fetch_repo_metadata, repo_details, send_twice, source_repo
+from popularity_metadata import (
+    batch_details,
+    build_metadata,
+    date_only,
+    fetch_repo_metadata,
+    latest_release,
+    repo_details,
+    send_twice,
+    source_repo,
+)
 
 
 GITHUB_URL = "https://github.com/example/project"
@@ -81,7 +90,15 @@ class PopularityMetadataTests(unittest.TestCase):
             "webUrl": "https://gitlab.com/Group/App",
             "archived": False,
             "createdAt": "2022-02-03T00:00:00Z",
-            "releases": {"nodes": [{"tagName": "v2", "releasedAt": "2026-03-04T00:00:00Z"}]},
+            "releases": {
+                "nodes": [
+                    {
+                        "tagName": "v2",
+                        "releasedAt": "2026-03-04T00:00:00Z",
+                        "assets": {"links": {"nodes": [{"name": "Download", "url": "https://example.test/App.APK"}]}},
+                    }
+                ]
+            },
         }
         repos = [source_repo("https://gitlab.com/group/gone"), source_repo("https://gitlab.com/group/app")]
         with patch("popularity_metadata.request_json", return_value=(200, {"data": {"projects": {"nodes": [node]}}})):
@@ -90,6 +107,12 @@ class PopularityMetadataTests(unittest.TestCase):
         self.assertEqual(["https://gitlab.com/group/app"], list(found))
         record = found["https://gitlab.com/group/app"]
         self.assertEqual((12, "v2", "2026-03-04"), (record["repositoryId"], record["latestReleaseTag"], record["latestReleaseDate"]))
+        self.assertTrue(record["releaseHasApk"])
+
+    def test_release_without_an_apk_is_not_an_android_download(self) -> None:
+        release = {"tag_name": "v3", "assets": [{"name": "tool.jar"}, {"name": "tool.apk.sig"}]}
+        with patch("popularity_metadata.request_json", return_value=(200, release)):
+            self.assertFalse(latest_release(source_repo(GITHUB_URL), None, 1.0)["releaseHasApk"])
 
     def test_changed_repository_id_is_reported_and_the_old_one_kept(self) -> None:
         record, problem = fetch_repo_metadata(source_repo(GITHUB_URL), None, 1.0, {"repositoryId": 6}, details())

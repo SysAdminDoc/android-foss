@@ -7,8 +7,12 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
+import re
 from threading import Thread
 import unittest
+from urllib.parse import quote
+
+from trust_metadata import ROUTINE_PERMISSIONS, SENSITIVE_PERMISSIONS
 
 try:
     from playwright.sync_api import expect, sync_playwright
@@ -19,6 +23,8 @@ except ImportError as error:
 ROOT = Path(__file__).resolve().parent
 CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))["entries"]
 TRUST = json.loads((ROOT / "catalog-trust.json").read_text(encoding="utf-8"))["entries"]
+POPULARITY = json.loads((ROOT / "catalog-popularity.json").read_text(encoding="utf-8"))["sources"]
+PACKAGES = {(item["store"], item["packageId"]): item for entry in TRUST.values() for item in entry["packages"]}
 BLOCK_STORAGE = """
 for (const name of ['getItem', 'setItem']) {
 	Storage.prototype[name] = () => { throw new DOMException('Access is denied', 'SecurityError'); };
@@ -29,6 +35,19 @@ for (const name of ['getItem', 'setItem']) {
 class QuietHandler(SimpleHTTPRequestHandler):
     def log_message(self, *_: object) -> None:
         pass
+
+
+def packages_of(entry: dict) -> list[dict]:
+    found = (PACKAGES.get((link["store"], link["packageId"])) for link in entry["storeLinks"])
+    return [item for item in found if item]
+
+
+def names_where(test) -> list[str]:
+    return [entry["name"] for entry in CATALOG if test(entry, packages_of(entry))]
+
+
+def anti_features(packages: list[dict]) -> set[str]:
+    return {name for item in packages for name in item["antiFeatures"]}
 
 
 def setUpModule() -> None:
@@ -57,6 +76,7 @@ class PageTest(unittest.TestCase):
         self.context.set_default_timeout(8000)
         self.addCleanup(self.context.close)
         self.page = self.context.new_page()
+        self.page.set_viewport_size({"width": 1280, "height": 900})
         self.errors: list[str] = []
         self.page.on("pageerror", lambda error: self.errors.append(str(error)))
 
@@ -75,6 +95,13 @@ class PageTest(unittest.TestCase):
 
     def search(self, text: str) -> None:
         self.page.locator("#catalog-search").fill(text)
+
+    def card(self, name: str):
+        self.open(f"?q={quote(name)}")
+        return self.page.locator(f'.catalog-card[data-name="{name}"]')
+
+    def chips(self) -> list[str]:
+        return self.page.locator("#active-filters button > span:nth-child(2)").all_inner_texts()
 
 
 class LoadingTests(PageTest):
@@ -130,6 +157,109 @@ class FilterTests(PageTest):
         self.assertEqual(sorted(entry["name"] for entry in CATALOG if entry["category"] == "Calendar"), sorted(self.names()))
 
 
+    def test_search_reads_summaries_and_ignores_accents(self) -> None:
+        def only_in_summary(entry: dict, packages: list[dict]) -> bool:
+            words = " ".join(str(value) for item in packages for value in (item.get("summary") or {}).values()).lower()
+            other = json.dumps([entry["name"], entry["category"], entry["sourceUrl"], entry["storeLinks"]]).lower()
+            return "shopping" in words and "shopping" not in other
+
+        expected = names_where(only_in_summary)
+        self.assertTrue(expected)
+        self.open("?q=shopping")
+        self.assertLessEqual(set(expected), set(self.names()))
+        self.open("?lang=es&q=camaras")
+        self.assertGreater(self.count(), 0)
+
+    def test_address_restores_every_filter(self) -> None:
+        query = "?q=a&category=Notes&store=F-Droid&trust=reproducible-verified&updated=730&host=github.com&discovery=stars100&license=gpl&android=30&exclude=NonFreeNet%2CTracking&sort=name"
+        self.open(query)
+        before = self.names()
+
+        self.assertTrue(before)
+        self.assertEqual(before, sorted(before, key=str.casefold))
+        self.assertEqual(site + query, self.page.url)
+        self.assertEqual(11, len(self.chips()))
+        self.assertIn("License: GPL", self.chips())
+        self.assertIn("Hide: Tracks or reports activity", self.chips())
+
+    def test_changing_a_filter_writes_the_address(self) -> None:
+        self.open("?lang=en")
+        self.page.locator("#filter-store").select_option("F-Droid")
+        self.page.locator("#filter-sort").select_option("stars")
+        self.assertTrue(self.page.url.endswith("?lang=en&store=F-Droid&sort=stars"), self.page.url)
+        self.page.locator("#clear-filters").click()
+        self.assertTrue(self.page.url.endswith("?lang=en"), self.page.url)
+
+    def test_bad_address_values_are_ignored(self) -> None:
+        self.open("?category=Nope&android=abc&exclude=Nope&sort=Nope&license=")
+
+        self.assertEqual(len(CATALOG), self.count())
+        self.assertEqual("recommended", self.page.locator("#filter-sort").input_value())
+
+    def test_each_chip_removes_only_its_filter_and_keeps_focus(self) -> None:
+        self.open("?q=notes&store=F-Droid&exclude=NonFreeNet")
+        self.page.get_by_role("button", name="Remove Store: F-Droid").click()
+
+        self.assertEqual(["Search: notes", "Hide: Uses a non-free online service"], self.chips())
+        self.assertEqual("", self.page.locator("#filter-store").input_value())
+        self.assertIn("Hide:", self.page.evaluate("document.activeElement.textContent"))
+        self.page.locator("#active-filters button").last.click()
+        self.page.locator("#active-filters button").last.click()
+        self.assertEqual("results-title", self.page.evaluate("document.activeElement.id"))
+        self.assertEqual(len(CATALOG), self.count())
+
+    def test_hiding_anti_features_matches_the_data(self) -> None:
+        self.open()
+        self.page.locator("#advanced-filters > summary").click()
+        self.page.get_by_label("Uses a non-free online service").check()
+        self.assertEqual(len(names_where(lambda _, packages: "NonFreeNet" not in anti_features(packages))), self.count())
+        self.page.get_by_label("Tracks or reports activity").check()
+        self.assertEqual(
+            len(names_where(lambda _, packages: not anti_features(packages) & {"NonFreeNet", "Tracking"})), self.count()
+        )
+
+    def test_license_filter_groups_families_and_explains_them(self) -> None:
+        self.open("?license=agpl")
+
+        expected = names_where(lambda _, packages: any(str(item["license"]).startswith("AGPL-") for item in packages))
+        self.assertEqual(len(expected), self.count())
+        expect(self.page.locator("#license-hint")).to_contain_text("over a network")
+
+    def test_android_filter_hides_apps_that_need_a_newer_version(self) -> None:
+        self.open("?android=26")
+
+        def fits(_: dict, packages: list[dict]) -> bool:
+            levels = [item["minSdk"] for item in packages if item["minSdk"] is not None]
+            return not levels or min(levels) <= 26
+
+        self.assertEqual(len(names_where(fits)), self.count())
+        self.assertLess(self.count(), len(CATALOG))
+
+    def test_option_counts_match_what_choosing_them_shows(self) -> None:
+        self.open("?category=Notes")
+        self.page.locator("#advanced-filters > summary").click()
+        for control in ("#filter-store", "#filter-license", "#filter-trust"):
+            options = self.page.locator(f"{control} option").evaluate_all(
+                "nodes => nodes.filter(node => node.value).map(node => [node.value, node.textContent, node.disabled])"
+            )
+            for value, text, disabled in options:
+                shown = int(text.rsplit("(", 1)[1].rstrip(")"))
+                with self.subTest(control=control, value=value):
+                    self.assertEqual(shown == 0, disabled)
+                    if shown:
+                        self.page.locator(control).select_option(value)
+                        self.assertEqual(shown, self.count())
+                        self.page.locator(control).select_option("")
+
+    def test_source_dates_fill_in_for_missing_store_dates(self) -> None:
+        def undated(entry: dict, packages: list[dict]) -> bool:
+            source = POPULARITY.get(entry["sourceUrl"], {})
+            return not any(item["lastUpdated"] for item in packages) and not source.get("latestReleaseDate") and not source.get("sourcePushed")
+
+        self.open("?updated=unknown")
+        self.assertEqual(len(names_where(undated)), self.count())
+
+
 class CardTests(PageTest):
     def test_card_links_name_their_app(self) -> None:
         self.open()
@@ -139,6 +269,129 @@ class CardTests(PageTest):
             for link in card.locator("a").all():
                 visible = link.evaluate("node => node.firstChild.textContent")
                 self.assertEqual(f"{visible} for {name}", link.evaluate("node => node.textContent"))
+
+    def test_permissions_and_anti_features_are_named(self) -> None:
+        card = self.card("Aurora Store")
+        for name in ("Uses a non-free online service", "Tracks or reports activity"):
+            expect(card.locator(".signal.warning", has_text=name)).to_be_visible()
+
+        card = self.card("Tailscale")
+        details = card.locator(".signal-details", has_text="permission").first
+        details.locator("summary").focus()
+        self.page.keyboard.press("Enter")
+        expect(details.locator("p").first).to_be_visible()
+        self.assertNotIn("android.permission", details.inner_text())
+
+    def test_only_routine_permissions_are_no_warning(self) -> None:
+        [name, *_] = names_where(
+            lambda entry, packages: packages
+            and any(item["routinePermissions"] for item in packages)
+            and not any(item["sensitivePermissions"] or item["antiFeatures"] for item in packages)
+        )
+        card = self.card(name)
+        expect(card.locator("summary", has_text="Routine permissions only")).to_be_visible()
+        expect(card.locator(".signal.warning")).to_have_count(0)
+
+    def test_reproducible_badge_opens_the_evidence(self) -> None:
+        [entry, *_] = [entry for entry in CATALOG if any(item["reproducible"] for item in packages_of(entry))]
+        [package, *_] = [item["packageId"] for item in packages_of(entry) if item["reproducible"]]
+        link = self.card(entry["name"]).get_by_role("link", name=f"Reproducible verified for {entry['name']}")
+        self.assertEqual(f"https://verification.f-droid.org/packages/{package}/", link.get_attribute("href"))
+        expect(self.card("Tailscale").locator("a.signal")).to_have_count(0)
+
+    def test_source_date_is_labeled(self) -> None:
+        for field, label in (("latestReleaseDate", "Source release"), ("sourcePushed", "Source updated")):
+            [name, *_] = names_where(
+                lambda entry, packages: not packages
+                and POPULARITY.get(entry["sourceUrl"], {}).get(field)
+                and (field == "latestReleaseDate" or not POPULARITY[entry["sourceUrl"]]["latestReleaseDate"])
+            )
+            with self.subTest(name=name):
+                expect(self.card(name).locator(".signal.info")).to_contain_text(label)
+
+    def test_obtainium_is_offered_only_for_apps_with_an_apk_and_no_store(self) -> None:
+        link = self.card("Signal-Foss").get_by_role("link", name="Add to Obtainium for Signal-Foss")
+        self.assertEqual("obtainium://add/https://github.com/tw-hx/Signal-Android", link.get_attribute("href"))
+        expect(self.page.locator(".card-note")).to_contain_text("needs the Obtainium app")
+        for name in ("Apktool", "Tailscale"):
+            with self.subTest(name=name):
+                expect(self.card(name).locator("a[href^=obtainium]")).to_have_count(0)
+
+    def test_own_guides_open_on_github(self) -> None:
+        link = self.card("Open Android Projects").locator("a.source-button")
+        self.assertEqual("https://github.com/SysAdminDoc/android-foss/blob/master/doc/OpenAndroidProjects.md", link.get_attribute("href"))
+
+    def test_page_says_how_old_its_data_is(self) -> None:
+        self.open()
+        expect(self.page.locator("#data-dates")).to_contain_text("Store details checked")
+        expect(self.page.locator("#data-dates")).to_contain_text("Stars and source dates checked")
+
+
+class LanguageTests(PageTest):
+    def text(self, script: str):
+        self.open("?lang=es")
+        return self.page.evaluate(script)
+
+    def test_every_text_key_has_both_languages(self) -> None:
+        missing = self.text("""() => {
+            const { en, es } = window.androidFossText;
+            const keys = (value, path) => value && typeof value === 'object' && !Array.isArray(value)
+                ? Object.entries(value).flatMap(([key, child]) => keys(child, `${path}.${key}`)) : [path];
+            const { page, categories, ...shared } = es;
+            const used = [...document.querySelectorAll('[data-i18n], [data-i18n-label], [data-i18n-placeholder]')]
+                .flatMap(node => [node.dataset.i18n, node.dataset.i18nLabel, node.dataset.i18nPlaceholder]).filter(Boolean);
+            const spanish = keys(shared, ''), english = keys(en, '');
+            return {
+                shared: [...english.filter(key => !spanish.includes(key)), ...spanish.filter(key => !english.includes(key))],
+                unused: Object.keys(page).filter(key => !used.includes(key)),
+                untranslated: used.filter(key => !page[key]),
+            };
+        }""")
+        self.assertEqual({"shared": [], "unused": [], "untranslated": []}, missing)
+
+    def test_every_category_permission_and_anti_feature_is_named(self) -> None:
+        names = self.text("() => ({ en: window.androidFossText.en, es: window.androidFossText.es })")
+        self.assertEqual({entry["category"] for entry in CATALOG}, set(names["es"]["categories"]))
+        permissions = {name.removeprefix("android.permission.") for name in SENSITIVE_PERMISSIONS | ROUTINE_PERMISSIONS}
+        flags = {name for item in PACKAGES.values() for name in item["antiFeatures"]}
+        for language in ("en", "es"):
+            self.assertEqual(permissions, set(names[language]["permissions"]))
+            self.assertLessEqual(flags, set(names[language]["antiFeatures"]))
+
+    def test_no_english_text_is_left_on_the_spanish_page(self) -> None:
+        english = """() => {
+            const words = new Set();
+            const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+            while (walk.nextNode()) {
+                const node = walk.currentNode;
+                if (!node.parentElement.closest('script, style, noscript, [lang="en"], h3')) words.add(node.textContent.trim());
+            }
+            for (const node of document.querySelectorAll('[aria-label], [placeholder]')) {
+                words.add(node.getAttribute('aria-label') || node.placeholder);
+            }
+            return [...words].filter(Boolean);
+        }"""
+        self.open()
+        before = set(self.page.evaluate(english))
+        after = set(self.text(english))
+        self.assertEqual("es", self.page.locator("html").get_attribute("lang"))
+        same = {text for text in before & after if not re.fullmatch(r"[\d.,×]+|Android \d.*|(A|L)?GPL.*|MPL.*|Apache.*|MIT|BSD.*|ISC", text)}
+        allowed = {"Android FOSS", "F-Droid", "IzzyOnDroid", "Android FOSS v0.0.16."}
+        self.assertEqual(set(), {text for text in same - allowed if "." not in text or " " in text})
+
+    def test_english_summaries_are_marked_as_english(self) -> None:
+        [name, *_] = names_where(lambda _, packages: packages and all("en" in item["summary"] and "es" not in item["summary"] for item in packages))
+        self.open(f"?lang=es&q={quote(name)}")
+        summary = self.page.locator(f'.catalog-card[data-name="{name}"] .card-description')
+        self.assertEqual("en", summary.get_attribute("lang"))
+
+    def test_errors_are_spanish(self) -> None:
+        self.block("catalog-trust.json")
+        self.open("?lang=es")
+        expect(self.page.locator("#data-notice")).to_contain_text("faltan los permisos")
+        self.block("catalog.json")
+        self.open("?lang=es")
+        expect(self.page.locator("#status")).to_contain_text("No se pudo cargar")
 
 
 if __name__ == "__main__":
