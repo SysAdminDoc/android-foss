@@ -112,7 +112,8 @@ class PopularityMetadataTests(unittest.TestCase):
 
     def test_batch_without_projects_falls_back_to_single_requests(self) -> None:
         repo = source_repo("https://gitlab.com/group/app")
-        for reply in ({"data": {"projects": None}, "errors": ["timeout"]}, {"data": None}, {"data": {"projects": {"nodes": [None]}}}, None):
+        for reply in ({"data": {"projects": None}, "errors": ["timeout"]}, {"data": None}, {"data": {"projects": {"nodes": [None]}}},
+                      {"data": {"projects": {"nodes": [{"fullPath": "group/app"}]}}}, None):
             with patch("popularity_metadata.request_json", return_value=(200, reply)), patch("builtins.print"):
                 self.assertEqual({}, batch_details([repo], None, 1.0))
 

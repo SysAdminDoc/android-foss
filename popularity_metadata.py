@@ -199,10 +199,10 @@ def gitlab_details(repos: list[SourceRepo], timeout: float) -> dict[str, dict[st
     _, reply = request_json(API_ROOTS["gitlab.com"], None, timeout, query)
     try:
         nodes = {node["fullPath"].casefold(): node for node in reply["data"]["projects"]["nodes"]}
+        records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
+        return {url: gitlab_record(node) for url, node in records.items() if node}
     except (AttributeError, KeyError, TypeError) as error:
-        raise ValueError(f"GitLab returned no data: {str(reply)[:200]}") from error
-    records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
-    return {url: gitlab_record(node) for url, node in records.items() if node}
+        raise ValueError(f"GitLab sent an unreadable reply: {str(reply)[:200]}") from error
 
 
 def gitlab_record(node: dict[str, Any]) -> dict[str, Any]:
