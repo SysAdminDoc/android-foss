@@ -1422,20 +1422,6 @@
     {
       "category": "Community Clients",
       "line": 302,
-      "name": "Odysee",
-      "sourceHost": "github.com",
-      "sourceUrl": "https://github.com/OdyseeTeam/odysee-android-floss",
-      "storeLinks": [
-        {
-          "packageId": "com.odysee.floss",
-          "store": "F-Droid",
-          "url": "https://f-droid.org/packages/com.odysee.floss"
-        }
-      ]
-    },
-    {
-      "category": "Community Clients",
-      "line": 303,
       "name": "PixelDroid",
       "sourceHost": "gitlab.shinice.net",
       "sourceUrl": "https://gitlab.shinice.net/pixeldroid/PixelDroid",
@@ -1449,7 +1435,7 @@
     },
     {
       "category": "Community Clients",
-      "line": 304,
+      "line": 303,
       "name": "RedReader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/QuantumBadger/RedReader",
@@ -1463,7 +1449,7 @@
     },
     {
       "category": "Community Clients",
-      "line": 305,
+      "line": 304,
       "name": "Squawker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/j-fbriere/squawker",
@@ -1477,7 +1463,7 @@
     },
     {
       "category": "Community Clients",
-      "line": 306,
+      "line": 305,
       "name": "Thunder",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/thunder-app/thunder",
@@ -1491,7 +1477,7 @@
     },
     {
       "category": "Community Clients",
-      "line": 307,
+      "line": 306,
       "name": "Tusky",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/tusky/Tusky",
@@ -1505,7 +1491,7 @@
     },
     {
       "category": "Community Clients",
-      "line": 308,
+      "line": 307,
       "name": "Voyager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/aeharding/voyager",
@@ -1519,7 +1505,7 @@
     },
     {
       "category": "Contacts",
-      "line": 312,
+      "line": 311,
       "name": "Connect You",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/you-apps/ConnectYou",
@@ -1533,7 +1519,7 @@
     },
     {
       "category": "Contacts",
-      "line": 313,
+      "line": 312,
       "name": "Fossify Contacts",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Contacts",
@@ -1552,7 +1538,7 @@
     },
     {
       "category": "Contacts",
-      "line": 314,
+      "line": 313,
       "name": "OpenContacts",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/sultanahamer/OpenContacts",
@@ -1566,7 +1552,7 @@
     },
     {
       "category": "Development",
-      "line": 318,
+      "line": 317,
       "name": "Godot Editor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/godotengine/godot",
@@ -1580,7 +1566,7 @@
     },
     {
       "category": "Development",
-      "line": 319,
+      "line": 318,
       "name": "OpenCode Mobile",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dzianisv/opencode-mobile",
@@ -1588,7 +1574,7 @@
     },
     {
       "category": "Development",
-      "line": 320,
+      "line": 319,
       "name": "TermuC",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RainbowC0/TermuC",
@@ -1602,7 +1588,7 @@
     },
     {
       "category": "Diary",
-      "line": 324,
+      "line": 323,
       "name": "AdventureLog Client",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DesarrolloAntonio/AdventureLog-Client",
@@ -1610,7 +1596,7 @@
     },
     {
       "category": "Diary",
-      "line": 325,
+      "line": 324,
       "name": "Daily You",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Demizo/Daily_You",
@@ -1624,7 +1610,7 @@
     },
     {
       "category": "Diary",
-      "line": 326,
+      "line": 325,
       "name": "Easy Diary",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/hanjoongcho/aaf-easydiary",
@@ -1638,7 +1624,7 @@
     },
     {
       "category": "Dialer",
-      "line": 330,
+      "line": 329,
       "name": "Amadz",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/msusman1/Amadz",
@@ -1652,7 +1638,7 @@
     },
     {
       "category": "Dialer",
-      "line": 331,
+      "line": 330,
       "name": "Fossify Phone",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Phone",
@@ -1671,7 +1657,7 @@
     },
     {
       "category": "Dialer",
-      "line": 332,
+      "line": 331,
       "name": "Koler",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Chooloo/koler",
@@ -1685,7 +1671,7 @@
     },
     {
       "category": "Dialer",
-      "line": 333,
+      "line": 332,
       "name": "NovaDial",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dhilipmpms/NovaDial",
@@ -1699,7 +1685,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 337,
+      "line": 336,
       "name": "Aard 2",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/itkach/aard2-android",
@@ -1713,7 +1699,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 338,
+      "line": 337,
       "name": "OSS-Dict",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Akylas/OSS-Dict",
@@ -1732,7 +1718,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 339,
+      "line": 338,
       "name": "Ciyue",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mumu-lhl/Ciyue",
@@ -1746,7 +1732,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 340,
+      "line": 339,
       "name": "freeDictionaryApp",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/yamin8000/freeDictionaryApp",
@@ -1765,7 +1751,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 341,
+      "line": 340,
       "name": "Notification Dictionary",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tirkarthi/NotificationDictionary",
@@ -1779,7 +1765,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 342,
+      "line": 341,
       "name": "QDict",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/marmistrz/QDict",
@@ -1793,7 +1779,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 343,
+      "line": 342,
       "name": "QuickDic",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rdoeffinger/Dictionary",
@@ -1807,7 +1793,7 @@
     },
     {
       "category": "Dictionaries",
-      "line": 344,
+      "line": 343,
       "name": "SilverDict",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Crissium/SilverDict-mobile",
@@ -1821,7 +1807,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 348,
+      "line": 347,
       "name": "Anx Reader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Anxcye/anx-reader",
@@ -1835,7 +1821,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 349,
+      "line": 348,
       "name": "Book's Story",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Acclorite/book-story",
@@ -1854,7 +1840,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 350,
+      "line": 349,
       "name": "Episteme Reader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Aryan-Raj3112/episteme",
@@ -1868,7 +1854,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 351,
+      "line": 350,
       "name": "Fossify Documents",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Documents",
@@ -1887,7 +1873,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 352,
+      "line": 351,
       "name": "KOReader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/koreader/koreader",
@@ -1901,7 +1887,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 353,
+      "line": 352,
       "name": "Librera Reader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/foobnix/LibreraReader",
@@ -1915,7 +1901,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 354,
+      "line": 353,
       "name": "LxReader",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/coolreader-ng/lxreader",
@@ -1929,7 +1915,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 355,
+      "line": 354,
       "name": "MJ PDF Reader",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/mudlej_android/mj_pdf_reader",
@@ -1943,7 +1929,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 356,
+      "line": 355,
       "name": "MuPDF",
       "sourceHost": "mupdf.com",
       "sourceUrl": "https://mupdf.com",
@@ -1957,7 +1943,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 357,
+      "line": 356,
       "name": "OpenDocument Reader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/opendocument-app/OpenDocument.droid",
@@ -1971,7 +1957,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 358,
+      "line": 357,
       "name": "Orion Viewer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/max-kammerer/orion-viewer",
@@ -1985,7 +1971,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 359,
+      "line": 358,
       "name": "Quinio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vitofico/quinio",
@@ -1999,7 +1985,7 @@
     },
     {
       "category": "Document & PDF Viewer",
-      "line": 360,
+      "line": 359,
       "name": "Secure PDF Viewer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/GrapheneOS/PdfViewer",
@@ -2007,7 +1993,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 364,
+      "line": 363,
       "name": "FairScan",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/pynicolas/FairScan",
@@ -2021,7 +2007,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 365,
+      "line": 364,
       "name": "MakeACopy",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/egdels/makeacopy",
@@ -2035,7 +2021,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 366,
+      "line": 365,
       "name": "OpenNoteScanner",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/allgood/OpenNoteScanner",
@@ -2049,7 +2035,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 367,
+      "line": 366,
       "name": "OSS Document Scanner",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ossappscollective/OSS-DocumentScanner",
@@ -2063,7 +2049,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 368,
+      "line": 367,
       "name": "PaperKnife+",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/potatameister/PaperKnifePlus",
@@ -2077,7 +2063,7 @@
     },
     {
       "category": "Document Scanner & Editor",
-      "line": 369,
+      "line": 368,
       "name": "PDF Converter",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Swati4star/Images-to-PDF",
@@ -2091,7 +2077,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 373,
+      "line": 372,
       "name": "Aria2App",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/devgianlu/Aria2App",
@@ -2105,7 +2091,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 374,
+      "line": 373,
       "name": "Download Navi",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TachibanaGeneralLaboratories/download-navi",
@@ -2119,7 +2105,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 375,
+      "line": 374,
       "name": "FluxDown",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/zerx-lab/FluxDown",
@@ -2127,7 +2113,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 376,
+      "line": 375,
       "name": "Gabi",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Hotaro26/gabi",
@@ -2135,7 +2121,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 377,
+      "line": 376,
       "name": "Gopeed",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/GopeedLab/gopeed",
@@ -2143,7 +2129,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 378,
+      "line": 377,
       "name": "LibreTorrent",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/proninyaroslav/libretorrent",
@@ -2157,7 +2143,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 379,
+      "line": 378,
       "name": "Myne",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Pool-Of-Tears/Myne",
@@ -2176,7 +2162,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 380,
+      "line": 379,
       "name": "Navit",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/navit-gps/navit",
@@ -2190,7 +2176,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 381,
+      "line": 380,
       "name": "Openlib",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dstark5/Openlib",
@@ -2198,7 +2184,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 382,
+      "line": 381,
       "name": "Seal",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/JunkFood02/Seal",
@@ -2212,7 +2198,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 383,
+      "line": 382,
       "name": "TorrServe",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/YouROK/TorrServe",
@@ -2226,7 +2212,7 @@
     },
     {
       "category": "Downloader & Manager",
-      "line": 384,
+      "line": 383,
       "name": "YTDLnis",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/deniscerri/ytdlnis",
@@ -2240,7 +2226,7 @@
     },
     {
       "category": "Email Aliases",
-      "line": 388,
+      "line": 387,
       "name": "addy.io Android",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/anonaddy/addy-android",
@@ -2254,7 +2240,7 @@
     },
     {
       "category": "Email Aliases",
-      "line": 389,
+      "line": 388,
       "name": "SimpleLogin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/simple-login/Simple-Login-Android",
@@ -2268,7 +2254,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 393,
+      "line": 392,
       "name": "Aster Mail",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Aster-Privacy/Aster-Android",
@@ -2282,7 +2268,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 394,
+      "line": 393,
       "name": "FairEmail",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/M66B/FairEmail",
@@ -2296,7 +2282,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 395,
+      "line": 394,
       "name": "K-9 Mail",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/thunderbird/thunderbird-android",
@@ -2310,7 +2296,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 396,
+      "line": 395,
       "name": "monocles mail",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/monocles/monocles_mail",
@@ -2324,7 +2310,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 397,
+      "line": 396,
       "name": "Ltt.rs",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/iNPUTmice/lttrs-android",
@@ -2338,7 +2324,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 398,
+      "line": 397,
       "name": "Sterna Mail",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/emon/sterna-mail",
@@ -2352,7 +2338,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 399,
+      "line": 398,
       "name": "Thunderbird",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/thunderbird/thunderbird-android",
@@ -2366,7 +2352,7 @@
     },
     {
       "category": "Email Clients",
-      "line": 400,
+      "line": 399,
       "name": "Tutanota",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tutao/tutanota",
@@ -2380,7 +2366,7 @@
     },
     {
       "category": "File Encryption",
-      "line": 404,
+      "line": 403,
       "name": "Cryptomator",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cryptomator/android",
@@ -2394,7 +2380,7 @@
     },
     {
       "category": "File Encryption",
-      "line": 405,
+      "line": 404,
       "name": "DroidFS",
       "sourceHost": "tangled.org",
       "sourceUrl": "https://tangled.org/cipherd.arkensys.dedyn.io/DroidFS",
@@ -2408,7 +2394,7 @@
     },
     {
       "category": "File Encryption",
-      "line": 406,
+      "line": 405,
       "name": "Koofr Vault",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/koofr/vault",
@@ -2422,7 +2408,7 @@
     },
     {
       "category": "File Encryption",
-      "line": 407,
+      "line": 406,
       "name": "Picocrypt-NG",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Picocrypt-NG/Picocrypt-NG",
@@ -2436,7 +2422,7 @@
     },
     {
       "category": "File Manager",
-      "line": 411,
+      "line": 410,
       "name": "Amaze",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TeamAmaze/AmazeFileManager",
@@ -2455,7 +2441,7 @@
     },
     {
       "category": "File Manager",
-      "line": 412,
+      "line": 411,
       "name": "Continuum Explorer Memories",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/johakovi/Continuum-Explorer-Memories",
@@ -2463,7 +2449,7 @@
     },
     {
       "category": "File Manager",
-      "line": 413,
+      "line": 412,
       "name": "File Manager",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/axet/android-file-manager",
@@ -2471,7 +2457,7 @@
     },
     {
       "category": "File Manager",
-      "line": 414,
+      "line": 413,
       "name": "Fossify File Manager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/File-Manager",
@@ -2490,7 +2476,7 @@
     },
     {
       "category": "File Manager",
-      "line": 415,
+      "line": 414,
       "name": "Ghost Commander",
       "sourceHost": "sourceforge.net",
       "sourceUrl": "https://sourceforge.net/p/ghostcommander/svn/HEAD/tree",
@@ -2504,7 +2490,7 @@
     },
     {
       "category": "File Manager",
-      "line": 416,
+      "line": 415,
       "name": "Little File Explorer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/martinmimigames/little-file-explorer",
@@ -2518,7 +2504,7 @@
     },
     {
       "category": "File Manager",
-      "line": 417,
+      "line": 416,
       "name": "Material Files",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/zhanghai/MaterialFiles",
@@ -2532,7 +2518,7 @@
     },
     {
       "category": "File Manager",
-      "line": 418,
+      "line": 417,
       "name": "Prism File Explorer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Raival-e/Prism-File-Explorer",
@@ -2546,7 +2532,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 422,
+      "line": 421,
       "name": "Clipy",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/JunWeiUp/Clipy",
@@ -2554,7 +2540,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 423,
+      "line": 422,
       "name": "Croc-app",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Dking08/croc-app",
@@ -2568,7 +2554,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 424,
+      "line": 423,
       "name": "Custom Uploader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SrS2225a/custom_uploader",
@@ -2582,7 +2568,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 425,
+      "line": 424,
       "name": "Device Connect",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cyanomiko/dcnnt-android",
@@ -2596,7 +2582,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 426,
+      "line": 425,
       "name": "Filester",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/roozbehzarei/filester",
@@ -2610,7 +2596,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 427,
+      "line": 426,
       "name": "FTPClient",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/qwerty287/ftpclient",
@@ -2624,7 +2610,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 428,
+      "line": 427,
       "name": "KDE Connect",
       "sourceHost": "invent.kde.org",
       "sourceUrl": "https://invent.kde.org/network/kdeconnect-android",
@@ -2638,7 +2624,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 429,
+      "line": 428,
       "name": "LocalSend",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/localsend/localsend",
@@ -2652,7 +2638,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 430,
+      "line": 429,
       "name": "ShareX",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/akanshSirohi/ShareX",
@@ -2666,7 +2652,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 431,
+      "line": 430,
       "name": "Sharik",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/marchellodev/sharik",
@@ -2680,7 +2666,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 432,
+      "line": 431,
       "name": "Sharing",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Ammar64/Sharing",
@@ -2699,7 +2685,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 433,
+      "line": 432,
       "name": "Snapdrop & PairDrop for Android",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/fm-sys/pairdrop-android",
@@ -2713,7 +2699,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 434,
+      "line": 433,
       "name": "Warpinator",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/slowscript/warpinator-android",
@@ -2732,7 +2718,7 @@
     },
     {
       "category": "File Sharing",
-      "line": 435,
+      "line": 434,
       "name": "Zorin Connect",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ZorinOS/zorin-connect-android",
@@ -2746,7 +2732,7 @@
     },
     {
       "category": "Finance",
-      "line": 439,
+      "line": 438,
       "name": "Arru",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/KSSidll/Arru",
@@ -2760,7 +2746,7 @@
     },
     {
       "category": "Finance",
-      "line": 440,
+      "line": 439,
       "name": "Currencies",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sal0max/currencies",
@@ -2779,7 +2765,7 @@
     },
     {
       "category": "Finance",
-      "line": 441,
+      "line": 440,
       "name": "Gem Wallet",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gemwalletcom/wallet",
@@ -2793,7 +2779,7 @@
     },
     {
       "category": "Finance",
-      "line": 442,
+      "line": 441,
       "name": "GreenStash",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Pool-Of-Tears/GreenStash",
@@ -2807,21 +2793,7 @@
     },
     {
       "category": "Finance",
-      "line": 443,
-      "name": "Money Manager Ex",
-      "sourceHost": "github.com",
-      "sourceUrl": "https://github.com/moneymanagerex/android-money-manager-ex",
-      "storeLinks": [
-        {
-          "packageId": "com.money.manager.ex",
-          "store": "F-Droid",
-          "url": "https://f-droid.org/packages/com.money.manager.ex"
-        }
-      ]
-    },
-    {
-      "category": "Finance",
-      "line": 444,
+      "line": 442,
       "name": "My Expenses",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mtotschnig/MyExpenses",
@@ -2835,7 +2807,7 @@
     },
     {
       "category": "Finance",
-      "line": 445,
+      "line": 443,
       "name": "Oinkoin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/emavgl/oinkoin",
@@ -2849,7 +2821,7 @@
     },
     {
       "category": "Finance",
-      "line": 446,
+      "line": 444,
       "name": "Recurring Expense Tracker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DennisBauer/RecurringExpenseTracker",
@@ -2863,7 +2835,7 @@
     },
     {
       "category": "Finance",
-      "line": 447,
+      "line": 445,
       "name": "Rental Manager",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/wjust4435/rental_manager",
@@ -2871,7 +2843,7 @@
     },
     {
       "category": "Firewall",
-      "line": 451,
+      "line": 449,
       "name": "AFWall+",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ukanth/afwall",
@@ -2885,7 +2857,7 @@
     },
     {
       "category": "Firewall",
-      "line": 452,
+      "line": 450,
       "name": "De1984",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dorumrr/de1984",
@@ -2899,7 +2871,7 @@
     },
     {
       "category": "Firewall",
-      "line": 453,
+      "line": 451,
       "name": "Karma Firewall",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/StarGW-net/karma-firewall",
@@ -2913,7 +2885,7 @@
     },
     {
       "category": "Firewall",
-      "line": 454,
+      "line": 452,
       "name": "LANShield",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DistriNet/LANShield",
@@ -2927,7 +2899,7 @@
     },
     {
       "category": "Firewall",
-      "line": 455,
+      "line": 453,
       "name": "NetGuard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/M66B/NetGuard",
@@ -2936,17 +2908,12 @@
           "packageId": "eu.faircode.netguard",
           "store": "F-Droid",
           "url": "https://f-droid.org/packages/eu.faircode.netguard"
-        },
-        {
-          "packageId": "eu.faircode.netguard",
-          "store": "IzzyOnDroid",
-          "url": "https://apt.izzysoft.de/packages/eu.faircode.netguard"
         }
       ]
     },
     {
       "category": "Firewall",
-      "line": 456,
+      "line": 454,
       "name": "Rethink DNS + Firewall",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/celzero/rethink-app",
@@ -2960,7 +2927,7 @@
     },
     {
       "category": "Flashcard",
-      "line": 460,
+      "line": 458,
       "name": "AnkiDroid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ankidroid/Anki-Android",
@@ -2974,7 +2941,7 @@
     },
     {
       "category": "Flashcard",
-      "line": 461,
+      "line": 459,
       "name": "Flash Deck",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rh-id/a-flash-deck",
@@ -2988,7 +2955,7 @@
     },
     {
       "category": "Flashcard",
-      "line": 462,
+      "line": 460,
       "name": "QuizFlow",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/douxxtech/QuizFlow",
@@ -3002,7 +2969,7 @@
     },
     {
       "category": "Flashlight",
-      "line": 466,
+      "line": 464,
       "name": "FlashDim",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cyb3rko/flashdim",
@@ -3016,7 +2983,7 @@
     },
     {
       "category": "Flashlight",
-      "line": 467,
+      "line": 465,
       "name": "Flashy",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Crazy-Marvin/Flashy",
@@ -3030,7 +2997,7 @@
     },
     {
       "category": "Flashlight",
-      "line": 468,
+      "line": 466,
       "name": "Lumolight",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/BitMavrick/Lumolight",
@@ -3049,7 +3016,7 @@
     },
     {
       "category": "Graphics",
-      "line": 472,
+      "line": 470,
       "name": "Fossify Paint",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Paint",
@@ -3068,7 +3035,7 @@
     },
     {
       "category": "Graphics",
-      "line": 473,
+      "line": 471,
       "name": "FreePaint",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/pastthepixels/FreePaint",
@@ -3082,7 +3049,7 @@
     },
     {
       "category": "Graphics",
-      "line": 474,
+      "line": 472,
       "name": "Krita",
       "sourceHost": "invent.kde.org",
       "sourceUrl": "https://invent.kde.org/graphics/krita",
@@ -3096,7 +3063,7 @@
     },
     {
       "category": "Graphics",
-      "line": 475,
+      "line": 473,
       "name": "Pocket Paint",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Catrobat/Paintroid",
@@ -3110,7 +3077,7 @@
     },
     {
       "category": "Graphics",
-      "line": 476,
+      "line": 474,
       "name": "PxerStudio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/BennyKok/PxerStudio",
@@ -3124,7 +3091,7 @@
     },
     {
       "category": "Graphics",
-      "line": 477,
+      "line": 475,
       "name": "Tux Paint",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tux4kids/Tuxpaint-Android",
@@ -3138,7 +3105,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 481,
+      "line": 479,
       "name": "Grit",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/shub39/Grit",
@@ -3152,7 +3119,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 482,
+      "line": 480,
       "name": "Habit-Maker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dessalines/habit-maker",
@@ -3171,7 +3138,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 483,
+      "line": 481,
       "name": "Loop Habit Tracker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/iSoron/uhabits",
@@ -3185,7 +3152,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 484,
+      "line": 482,
       "name": "OpenHabitTracker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Jinjinov/OpenHabitTracker",
@@ -3193,7 +3160,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 485,
+      "line": 483,
       "name": "SkillApp",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Jaimies/SkillApp",
@@ -3207,7 +3174,7 @@
     },
     {
       "category": "Habit Tracker",
-      "line": 486,
+      "line": 484,
       "name": "Table Habit",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FriesI23/mhabit",
@@ -3221,7 +3188,7 @@
     },
     {
       "category": "Icon Packs",
-      "line": 490,
+      "line": 488,
       "name": "Arcticons",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Arcticons-Team/Arcticons",
@@ -3235,7 +3202,7 @@
     },
     {
       "category": "Icon Packs",
-      "line": 491,
+      "line": 489,
       "name": "Delta Icon Pack",
       "sourceHost": "delta-icons.github.io",
       "sourceUrl": "https://delta-icons.github.io",
@@ -3249,7 +3216,7 @@
     },
     {
       "category": "Icon Packs",
-      "line": 492,
+      "line": 490,
       "name": "Lawnicons",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnicons",
@@ -3263,7 +3230,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 496,
+      "line": 494,
       "name": "Easy Watermark",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rosuH/EasyWatermark",
@@ -3282,7 +3249,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 497,
+      "line": 495,
       "name": "Exif Thumbnail Adder",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tenzap/exif-thumbnail-adder",
@@ -3296,7 +3263,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 498,
+      "line": 496,
       "name": "FFShare",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/caydey/ffshare",
@@ -3310,7 +3277,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 499,
+      "line": 497,
       "name": "Image Toolbox",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/T8RIN/ImageToolbox",
@@ -3329,7 +3296,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 500,
+      "line": 498,
       "name": "ImagePipe",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Starfish/Imagepipe",
@@ -3343,7 +3310,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 501,
+      "line": 499,
       "name": "Kompact",
       "sourceHost": "git.naxod.com",
       "sourceUrl": "https://git.naxod.com/luca/Kompact",
@@ -3357,7 +3324,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 502,
+      "line": 500,
       "name": "Metadata Remover",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Crazy-Marvin/MetadataRemover",
@@ -3371,7 +3338,7 @@
     },
     {
       "category": "Image Manipulation",
-      "line": 503,
+      "line": 501,
       "name": "Scrambled Exif",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/juanitobananas/scrambled-exif",
@@ -3385,7 +3352,7 @@
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 507,
+      "line": 505,
       "name": "Aves",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/deckerst/aves",
@@ -3394,17 +3361,12 @@
           "packageId": "deckers.thibault.aves.libre",
           "store": "F-Droid",
           "url": "https://f-droid.org/packages/deckers.thibault.aves.libre"
-        },
-        {
-          "packageId": "deckers.thibault.aves",
-          "store": "IzzyOnDroid",
-          "url": "https://apt.izzysoft.de/packages/deckers.thibault.aves"
         }
       ]
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 508,
+      "line": 506,
       "name": "Ente Photos",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ente/ente",
@@ -3418,7 +3380,7 @@
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 509,
+      "line": 507,
       "name": "Fossify Gallery",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Gallery",
@@ -3437,7 +3399,7 @@
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 510,
+      "line": 508,
       "name": "Immich",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/immich-app/immich",
@@ -3451,7 +3413,7 @@
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 511,
+      "line": 509,
       "name": "ReFra",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/IacobIonut01/ReFra",
@@ -3465,7 +3427,7 @@
     },
     {
       "category": "Image Viewer & Gallery",
-      "line": 512,
+      "line": 510,
       "name": "Stingle Photos",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/stingle/stingle-photos-android",
@@ -3479,7 +3441,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 516,
+      "line": 514,
       "name": "8VIM",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/8VIM/8VIM",
@@ -3498,7 +3460,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 517,
+      "line": 515,
       "name": "AnySoftKeyboard",
       "sourceHost": "anysoftkeyboard.github.io",
       "sourceUrl": "https://anysoftkeyboard.github.io",
@@ -3512,7 +3474,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 518,
+      "line": 516,
       "name": "fcitx5-android",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/fcitx5-android/fcitx5-android",
@@ -3526,7 +3488,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 519,
+      "line": 517,
       "name": "FlorisBoard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/florisboard/florisboard",
@@ -3545,7 +3507,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 520,
+      "line": 518,
       "name": "FlorisBoard (Beta)",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/florisboard/florisboard",
@@ -3559,7 +3521,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 521,
+      "line": 519,
       "name": "Fossify Keyboard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Keyboard",
@@ -3578,7 +3540,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 522,
+      "line": 520,
       "name": "FutharkBoard",
       "sourceHost": "git.tjdev.de",
       "sourceUrl": "https://git.tjdev.de/DrMaxNix/futharkboard",
@@ -3592,7 +3554,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 523,
+      "line": 521,
       "name": "GifBoard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gifboard/gifboard",
@@ -3606,7 +3568,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 524,
+      "line": 522,
       "name": "HeliBoard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/HeliBorg/HeliBoard",
@@ -3625,7 +3587,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 525,
+      "line": 523,
       "name": "Indic Keyboard",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/indicproject/indic-keyboard",
@@ -3639,7 +3601,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 526,
+      "line": 524,
       "name": "KryptEY",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/amnesica/KryptEY",
@@ -3653,7 +3615,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 527,
+      "line": 525,
       "name": "LeanType",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LeanBitLab/LeanType",
@@ -3667,7 +3629,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 528,
+      "line": 526,
       "name": "Simple Keyboard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rkkr/simple-keyboard",
@@ -3686,7 +3648,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 529,
+      "line": 527,
       "name": "Stroke Input Method (\u7b46\u756b\u8f38\u5165\u6cd5)",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/stroke-input/stroke-input-android",
@@ -3700,7 +3662,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 530,
+      "line": 528,
       "name": "Thumb-Key",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dessalines/thumb-key",
@@ -3719,7 +3681,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 531,
+      "line": 529,
       "name": "Traditional T9",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sspanak/tt9",
@@ -3733,7 +3695,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 532,
+      "line": 530,
       "name": "Trime",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/osfans/trime",
@@ -3747,7 +3709,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 533,
+      "line": 531,
       "name": "Unexpected Keyboard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Julow/Unexpected-Keyboard",
@@ -3761,7 +3723,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 534,
+      "line": 532,
       "name": "Urik",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/urikdev/Urik",
@@ -3775,7 +3737,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 535,
+      "line": 533,
       "name": "Voice Keyboard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rustemar/voice-keyboard",
@@ -3789,7 +3751,7 @@
     },
     {
       "category": "Keyboard",
-      "line": 536,
+      "line": 534,
       "name": "WM Keyboard",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/wasi-master/wmkeyboard",
@@ -3803,7 +3765,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 540,
+      "line": 538,
       "name": "BlissLauncher",
       "sourceHost": "gitlab.e.foundation",
       "sourceUrl": "https://gitlab.e.foundation/e/os/BlissLauncher3",
@@ -3811,7 +3773,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 541,
+      "line": 539,
       "name": "CCLauncher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mlm-games/cclauncher",
@@ -3830,7 +3792,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 542,
+      "line": 540,
       "name": "Dragon Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Elnix90/Dragon-Launcher",
@@ -3849,7 +3811,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 543,
+      "line": 541,
       "name": "Fokus Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/luantak/FokusLauncher",
@@ -3863,7 +3825,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 544,
+      "line": 542,
       "name": "Fossify Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Launcher",
@@ -3882,7 +3844,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 545,
+      "line": 543,
       "name": "Hex Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MrMannWood/launcher",
@@ -3896,7 +3858,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 546,
+      "line": 544,
       "name": "KISS",
       "sourceHost": "kisslauncher.com",
       "sourceUrl": "https://kisslauncher.com",
@@ -3910,7 +3872,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 547,
+      "line": 545,
       "name": "Kvaesitso",
       "sourceHost": "kvaesitso.mm20.de",
       "sourceUrl": "https://kvaesitso.mm20.de",
@@ -3929,7 +3891,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 548,
+      "line": 546,
       "name": "LaunchTime",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/quaap/LaunchTime",
@@ -3943,7 +3905,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 549,
+      "line": 547,
       "name": "Lawnchair",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnchair",
@@ -3957,7 +3919,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 550,
+      "line": 548,
       "name": "Lunar Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/iamrasel/lunar-launcher",
@@ -3971,7 +3933,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 551,
+      "line": 549,
       "name": "Murine Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/alesimula/Murine-launcher",
@@ -3990,7 +3952,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 552,
+      "line": 550,
       "name": "Neo-Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/NeoApplications/Neo-Launcher",
@@ -4004,7 +3966,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 553,
+      "line": 551,
       "name": "Olauncher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tanujnotes/Olauncher",
@@ -4018,7 +3980,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 554,
+      "line": 552,
       "name": "PaperLaunch",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/devmil/PaperLaunch",
@@ -4032,7 +3994,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 555,
+      "line": 553,
       "name": "Pie Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/markusfisch/PieLauncher",
@@ -4046,7 +4008,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 556,
+      "line": 554,
       "name": "Yagni Launcher",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/T31n/YagniLauncher",
@@ -4065,7 +4027,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 557,
+      "line": 555,
       "name": "YAM Launcher",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/thomasboom/YAM-Launcher",
@@ -4084,7 +4046,7 @@
     },
     {
       "category": "Launcher & Desktop",
-      "line": 558,
+      "line": 556,
       "name": "\u00b5Launcher",
       "sourceHost": "launcher.jrpie.de",
       "sourceUrl": "https://launcher.jrpie.de",
@@ -4098,7 +4060,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 562,
+      "line": 560,
       "name": "Alpi Maps",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Akylas/alpimaps",
@@ -4112,7 +4074,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 563,
+      "line": 561,
       "name": "CoMaps",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/comaps/comaps",
@@ -4131,7 +4093,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 564,
+      "line": 562,
       "name": "Compass",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Kr0oked/Compass",
@@ -4145,7 +4107,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 565,
+      "line": 563,
       "name": "Geo Share",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jakubvalenta/geoshare",
@@ -4164,7 +4126,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 566,
+      "line": 564,
       "name": "GraphHopper Maps",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/boldtrn/graphhopper-maps-capacitor",
@@ -4178,7 +4140,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 567,
+      "line": 565,
       "name": "MBCompass",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/CompassMB/MBCompass",
@@ -4197,7 +4159,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 568,
+      "line": 566,
       "name": "OpenTopoMap Viewer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Pygmalion69/OpenTopoMapViewer",
@@ -4211,7 +4173,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 569,
+      "line": 567,
       "name": "Organic Maps",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/organicmaps/organicmaps",
@@ -4225,7 +4187,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 570,
+      "line": 568,
       "name": "OsmAnd~",
       "sourceHost": "osmand.net",
       "sourceUrl": "http://osmand.net",
@@ -4239,7 +4201,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 571,
+      "line": 569,
       "name": "Trail Sense",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/kylecorry31/Trail-Sense",
@@ -4253,7 +4215,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 572,
+      "line": 570,
       "name": "Trailence",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/trailence/trailence-front",
@@ -4267,7 +4229,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 573,
+      "line": 571,
       "name": "Vespucci",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MarcusWolschon/osmeditor4android",
@@ -4281,7 +4243,7 @@
     },
     {
       "category": "Maps & Navigation",
-      "line": 574,
+      "line": 572,
       "name": "\u03bclogger",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/bfabiszewski/ulogger-android",
@@ -4295,7 +4257,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 578,
+      "line": 576,
       "name": "Ensemble",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/CollotsSpot/Ensemble",
@@ -4303,7 +4265,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 579,
+      "line": 577,
       "name": "Flow",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Flow-Tube/Flow",
@@ -4317,7 +4279,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 580,
+      "line": 578,
       "name": "FreeTube Android",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MarmadileManteater/FreeTubeAndroid",
@@ -4331,7 +4293,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 581,
+      "line": 579,
       "name": "Jellyfin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jellyfin/jellyfin-android",
@@ -4345,7 +4307,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 582,
+      "line": 580,
       "name": "LibreTube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/libre-tube/LibreTube",
@@ -4364,7 +4326,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 583,
+      "line": 581,
       "name": "Litube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/HydeYYHH/litube",
@@ -4378,7 +4340,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 584,
+      "line": 582,
       "name": "Materialious",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Materialious/Materialious",
@@ -4397,7 +4359,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 585,
+      "line": 583,
       "name": "NewPipe",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TeamNewPipe/NewPipe",
@@ -4416,7 +4378,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 586,
+      "line": 584,
       "name": "LearnTube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/akshvaishnav21/LearnTube",
@@ -4430,7 +4392,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 587,
+      "line": 585,
       "name": "PeerTube",
       "sourceHost": "framagit.org",
       "sourceUrl": "https://framagit.org/framasoft/peertube/mobile-application",
@@ -4444,7 +4406,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 588,
+      "line": 586,
       "name": "PipePipe",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/NullPointerException/PipePipe",
@@ -4463,7 +4425,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 589,
+      "line": 587,
       "name": "PlayTube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/arslandaim-hub/PlayTube",
@@ -4477,7 +4439,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 590,
+      "line": 588,
       "name": "SkyTube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SkyTubeTeam/SkyTube",
@@ -4491,7 +4453,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 591,
+      "line": 589,
       "name": "Twire",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/twireapp/Twire",
@@ -4505,7 +4467,7 @@
     },
     {
       "category": "Media Frontends",
-      "line": 592,
+      "line": 590,
       "name": "Xtra",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/crackededed/Xtra",
@@ -4519,7 +4481,7 @@
     },
     {
       "category": "Messaging",
-      "line": 596,
+      "line": 594,
       "name": "ArcaneChat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ArcaneChat/android",
@@ -4533,7 +4495,7 @@
     },
     {
       "category": "Messaging",
-      "line": 597,
+      "line": 595,
       "name": "blabber.im",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/kriztan/blabber.im",
@@ -4541,7 +4503,7 @@
     },
     {
       "category": "Messaging",
-      "line": 598,
+      "line": 596,
       "name": "Briar",
       "sourceHost": "code.briarproject.org",
       "sourceUrl": "https://code.briarproject.org/briar/briar",
@@ -4555,7 +4517,7 @@
     },
     {
       "category": "Messaging",
-      "line": 599,
+      "line": 597,
       "name": "Conversations",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/iNPUTmice/Conversations",
@@ -4569,7 +4531,7 @@
     },
     {
       "category": "Messaging",
-      "line": 600,
+      "line": 598,
       "name": "Cheogram",
       "sourceHost": "git.sr.ht",
       "sourceUrl": "https://git.sr.ht/~singpolyma/cheogram-android",
@@ -4583,7 +4545,7 @@
     },
     {
       "category": "Messaging",
-      "line": 601,
+      "line": 599,
       "name": "monocles chat",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/monocles/monocles_chat",
@@ -4597,7 +4559,7 @@
     },
     {
       "category": "Messaging",
-      "line": 602,
+      "line": 600,
       "name": "Delta Chat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/deltachat/deltachat-android",
@@ -4611,7 +4573,7 @@
     },
     {
       "category": "Messaging",
-      "line": 603,
+      "line": 601,
       "name": "Element X",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/element-hq/element-x-android",
@@ -4625,7 +4587,7 @@
     },
     {
       "category": "Messaging",
-      "line": 604,
+      "line": 602,
       "name": "SchildiChat Next",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SchildiChat/schildichat-android-next",
@@ -4639,7 +4601,7 @@
     },
     {
       "category": "Messaging",
-      "line": 605,
+      "line": 603,
       "name": "FluffyChat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/krille-chan/fluffychat",
@@ -4653,7 +4615,7 @@
     },
     {
       "category": "Messaging",
-      "line": 606,
+      "line": 604,
       "name": "Forkgram",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Forkgram/TelegramAndroid",
@@ -4667,7 +4629,7 @@
     },
     {
       "category": "Messaging",
-      "line": 607,
+      "line": 605,
       "name": "Hortay",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LyoSU/hortay-android",
@@ -4675,7 +4637,7 @@
     },
     {
       "category": "Messaging",
-      "line": 608,
+      "line": 606,
       "name": "Jami",
       "sourceHost": "git.jami.net",
       "sourceUrl": "https://git.jami.net/savoirfairelinux/jami-client-android",
@@ -4689,7 +4651,7 @@
     },
     {
       "category": "Messaging",
-      "line": 609,
+      "line": 607,
       "name": "Jitsi Meet",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jitsi/jitsi-meet",
@@ -4703,7 +4665,7 @@
     },
     {
       "category": "Messaging",
-      "line": 610,
+      "line": 608,
       "name": "Launch Chat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vinaygopinath/launch-chat",
@@ -4717,7 +4679,7 @@
     },
     {
       "category": "Messaging",
-      "line": 611,
+      "line": 609,
       "name": "Mastodon",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mastodon/mastodon-android",
@@ -4736,7 +4698,7 @@
     },
     {
       "category": "Messaging",
-      "line": 612,
+      "line": 610,
       "name": "Moshidon",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LucasGGamerM/moshidon",
@@ -4755,7 +4717,7 @@
     },
     {
       "category": "Messaging",
-      "line": 613,
+      "line": 611,
       "name": "Mercurygram",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Mercurygram/Mercurygram",
@@ -4769,7 +4731,7 @@
     },
     {
       "category": "Messaging",
-      "line": 614,
+      "line": 612,
       "name": "Meshenger",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/meshenger-app/meshenger-android",
@@ -4783,7 +4745,7 @@
     },
     {
       "category": "Messaging",
-      "line": 615,
+      "line": 613,
       "name": "Molly",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mollyim/mollyim-android",
@@ -4791,7 +4753,7 @@
     },
     {
       "category": "Messaging",
-      "line": 616,
+      "line": 614,
       "name": "Mumla",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/quite/mumla",
@@ -4805,7 +4767,7 @@
     },
     {
       "category": "Messaging",
-      "line": 617,
+      "line": 615,
       "name": "SchildiChat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SchildiChat/SchildiChat-android",
@@ -4819,7 +4781,7 @@
     },
     {
       "category": "Messaging",
-      "line": 618,
+      "line": 616,
       "name": "Signal-Foss",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tw-hx/Signal-Android",
@@ -4827,7 +4789,7 @@
     },
     {
       "category": "Messaging",
-      "line": 619,
+      "line": 617,
       "name": "SimpleX Chat",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/simplex-chat/simplex-chat",
@@ -4841,7 +4803,7 @@
     },
     {
       "category": "Messaging",
-      "line": 620,
+      "line": 618,
       "name": "Telegram Monet",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mi-g-alex/Telegram-Monet",
@@ -4849,7 +4811,7 @@
     },
     {
       "category": "Messaging",
-      "line": 621,
+      "line": 619,
       "name": "Threema Libre",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/threema-ch/threema-android",
@@ -4863,7 +4825,7 @@
     },
     {
       "category": "Messaging",
-      "line": 622,
+      "line": 620,
       "name": "WiFi Walkie Talkie",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/js-labs/WalkieTalkie",
@@ -4877,7 +4839,7 @@
     },
     {
       "category": "Messaging",
-      "line": 623,
+      "line": 621,
       "name": "Wire",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/wireapp/wire-android",
@@ -4891,7 +4853,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 627,
+      "line": 625,
       "name": "Audio Recorder",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/axet/android-audio-recorder",
@@ -4899,7 +4861,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 628,
+      "line": 626,
       "name": "Coffee",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mueller-ma/Coffee",
@@ -4913,7 +4875,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 629,
+      "line": 627,
       "name": "Coffee",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OpenAppsLabs/Coffee",
@@ -4927,7 +4889,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 630,
+      "line": 628,
       "name": "Cuppa",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ncosgray/cuppa_mobile",
@@ -4941,7 +4903,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 631,
+      "line": 629,
       "name": "Fossify Voice Recorder",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Voice-Recorder",
@@ -4960,7 +4922,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 632,
+      "line": 630,
       "name": "Gadgetbridge",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Freeyourgadget/Gadgetbridge",
@@ -4979,7 +4941,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 633,
+      "line": 631,
       "name": "Goodtime",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/adrcotfas/goodtime",
@@ -4993,7 +4955,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 634,
+      "line": 632,
       "name": "Just Delete Me",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AmanoTeam/JustDeleteMe",
@@ -5007,7 +4969,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 635,
+      "line": 633,
       "name": "LinkHub",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AmrDeveloper/LinkHub",
@@ -5021,7 +4983,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 636,
+      "line": 634,
       "name": "Moonlight",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/moonlight-stream/moonlight-android",
@@ -5035,7 +4997,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 637,
+      "line": 635,
       "name": "Motion Eye",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/JairajJangle/motioneye-android",
@@ -5049,7 +5011,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 638,
+      "line": 636,
       "name": "Offline Web Search",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rumca-js/OfflineWebSearch",
@@ -5063,7 +5025,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 639,
+      "line": 637,
       "name": "Openreads",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mateusz-bak/openreads",
@@ -5077,7 +5039,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 640,
+      "line": 638,
       "name": "RustDesk",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rustdesk/rustdesk",
@@ -5091,7 +5053,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 641,
+      "line": 639,
       "name": "ShizuCallRecorder",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/kitsumed/ShizuCallRecorder",
@@ -5110,7 +5072,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 642,
+      "line": 640,
       "name": "Simple Time Tracker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Razeeman/Android-SimpleTimeTracker",
@@ -5124,7 +5086,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 643,
+      "line": 641,
       "name": "Stay Put",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/y20k/stayput",
@@ -5143,7 +5105,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 644,
+      "line": 642,
       "name": "Timeto.me",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Medvedev91/timeto.me",
@@ -5157,7 +5119,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 645,
+      "line": 643,
       "name": "Whisper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/whisperIME",
@@ -5171,7 +5133,7 @@
     },
     {
       "category": "Movie & Cinema",
-      "line": 649,
+      "line": 647,
       "name": "MovieFlix",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/shalenMathew/MovieFlix_App",
@@ -5190,7 +5152,7 @@
     },
     {
       "category": "Movie & Cinema",
-      "line": 650,
+      "line": 648,
       "name": "ShowCase",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/WirelessAlien/MovieDB",
@@ -5204,7 +5166,7 @@
     },
     {
       "category": "Music",
-      "line": 654,
+      "line": 652,
       "name": "Audile",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AudileTeam/Audile",
@@ -5218,7 +5180,7 @@
     },
     {
       "category": "Music",
-      "line": 655,
+      "line": 653,
       "name": "Audio Spectrum Analyzer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/audio-analyzer-for-android",
@@ -5232,7 +5194,7 @@
     },
     {
       "category": "Music",
-      "line": 656,
+      "line": 654,
       "name": "ChordReader 2",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AndInTheClouds/chordreader2",
@@ -5246,7 +5208,7 @@
     },
     {
       "category": "Music",
-      "line": 657,
+      "line": 655,
       "name": "Chronal",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cognitivitydev/Chronal",
@@ -5260,7 +5222,7 @@
     },
     {
       "category": "Music",
-      "line": 658,
+      "line": 656,
       "name": "Diatronome",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/grizzlyfute/Diatronome",
@@ -5274,7 +5236,7 @@
     },
     {
       "category": "Music",
-      "line": 659,
+      "line": 657,
       "name": "Helio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/helio-fm/helio-sequencer",
@@ -5288,7 +5250,7 @@
     },
     {
       "category": "Music",
-      "line": 660,
+      "line": 658,
       "name": "Hexpress",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jmiskovic/hexpress",
@@ -5302,7 +5264,7 @@
     },
     {
       "category": "Music",
-      "line": 661,
+      "line": 659,
       "name": "Liedgutverzeichnis",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/LiedgutDatenbank/Liedgutverzeichnis",
@@ -5316,7 +5278,7 @@
     },
     {
       "category": "Music",
-      "line": 662,
+      "line": 660,
       "name": "Metronome",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/thetwom/metronome",
@@ -5330,7 +5292,7 @@
     },
     {
       "category": "Music",
-      "line": 663,
+      "line": 661,
       "name": "Musekit",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/kwasow/Musekit",
@@ -5349,7 +5311,7 @@
     },
     {
       "category": "Music",
-      "line": 664,
+      "line": 662,
       "name": "Noice",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/trynoice/android-app",
@@ -5363,7 +5325,7 @@
     },
     {
       "category": "Music",
-      "line": 665,
+      "line": 663,
       "name": "Noten Learnen",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MelvilQ/noten-lernen",
@@ -5377,7 +5339,7 @@
     },
     {
       "category": "Music",
-      "line": 666,
+      "line": 664,
       "name": "Practice Suite",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Berker/practice_suite",
@@ -5391,7 +5353,7 @@
     },
     {
       "category": "Music",
-      "line": 667,
+      "line": 665,
       "name": "Rush",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/shub39/Rush",
@@ -5410,7 +5372,7 @@
     },
     {
       "category": "Music",
-      "line": 668,
+      "line": 666,
       "name": "Tack",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/patzly/tack-android",
@@ -5424,7 +5386,7 @@
     },
     {
       "category": "Music",
-      "line": 669,
+      "line": 667,
       "name": "Tuner",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/thetwom/Tuner",
@@ -5438,7 +5400,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 673,
+      "line": 671,
       "name": "Auxio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OxygenCobalt/Auxio",
@@ -5452,7 +5414,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 674,
+      "line": 672,
       "name": "Booming Music",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mardous/BoomingMusic",
@@ -5466,7 +5428,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 675,
+      "line": 673,
       "name": "Chocola",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sosauce/Chocola",
@@ -5485,7 +5447,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 676,
+      "line": 674,
       "name": "Dialog Music Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/VishnuSanal/DialogMusicPlayer",
@@ -5499,7 +5461,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 677,
+      "line": 675,
       "name": "Fossify Music Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Music-Player",
@@ -5518,7 +5480,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 678,
+      "line": 676,
       "name": "Gramophone",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FoedusProgramme/Gramophone",
@@ -5537,7 +5499,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 679,
+      "line": 677,
       "name": "little music player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/martinmimigames/little-music-player",
@@ -5551,7 +5513,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 680,
+      "line": 678,
       "name": "Odyssey",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gateship-one/odyssey",
@@ -5565,7 +5527,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 681,
+      "line": 679,
       "name": "phiola",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/stsaz/phiola",
@@ -5579,7 +5541,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 682,
+      "line": 680,
       "name": "Phonograph Plus",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/chr56/Phonograph_Plus",
@@ -5593,7 +5555,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 683,
+      "line": 681,
       "name": "Retro Music Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
@@ -5607,7 +5569,7 @@
     },
     {
       "category": "Music & Audio Player",
-      "line": 684,
+      "line": 682,
       "name": "Rhythm",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cromaguy/Rhythm",
@@ -5621,21 +5583,15 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 688,
+      "line": 686,
       "name": "ArchiveTune",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/rukamori/ArchiveTune",
-      "storeLinks": [
-        {
-          "packageId": "moe.koiverse.archivetune",
-          "store": "IzzyOnDroid",
-          "url": "https://apt.izzysoft.de/packages/moe.koiverse.archivetune"
-        }
-      ]
+      "storeLinks": []
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 689,
+      "line": 687,
       "name": "Bloomee",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/HemantKArya/BloomeeTunes",
@@ -5649,7 +5605,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 690,
+      "line": 688,
       "name": "Deutsia Radio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/deutsia/deutsia-radio",
@@ -5663,7 +5619,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 691,
+      "line": 689,
       "name": "Echo Music",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/EchoMusicApp/Echo-Music",
@@ -5671,7 +5627,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 692,
+      "line": 690,
       "name": "Finamp",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/finamp-app/finamp",
@@ -5685,7 +5641,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 693,
+      "line": 691,
       "name": "InnerTune",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/z-huang/InnerTune",
@@ -5704,7 +5660,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 694,
+      "line": 692,
       "name": "InnerTune (Fork)",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Malopieds/InnerTune",
@@ -5718,7 +5674,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 695,
+      "line": 693,
       "name": "Outer Tune",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OuterTune/OuterTune",
@@ -5732,7 +5688,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 696,
+      "line": 694,
       "name": "Kreate",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/knighthat/Kreate",
@@ -5746,7 +5702,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 697,
+      "line": 695,
       "name": "Levyra",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
@@ -5760,7 +5716,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 698,
+      "line": 696,
       "name": "Metrolist",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MetrolistGroup/Metrolist",
@@ -5774,7 +5730,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 699,
+      "line": 697,
       "name": "Music-you",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DanielSevillano/music-you",
@@ -5782,7 +5738,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 700,
+      "line": 698,
       "name": "Musify",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gokadzev/Musify",
@@ -5801,7 +5757,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 701,
+      "line": 699,
       "name": "N-Zik",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/N-Zik-Group/N-Zik",
@@ -5815,7 +5771,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 702,
+      "line": 700,
       "name": "SimpMusic",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/maxrave-dev/SimpMusic",
@@ -5834,7 +5790,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 703,
+      "line": 701,
       "name": "SongTube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SongTube/SongTube-App",
@@ -5842,7 +5798,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 704,
+      "line": 702,
       "name": "Spotube",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/team-spotube/spotube",
@@ -5856,7 +5812,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 705,
+      "line": 703,
       "name": "Tempus",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/eddyizm/tempus",
@@ -5875,7 +5831,7 @@
     },
     {
       "category": "Music & Radio Streaming Player",
-      "line": 706,
+      "line": 704,
       "name": "Transistor",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/y20k/transistor",
@@ -5894,7 +5850,7 @@
     },
     {
       "category": "Notes",
-      "line": 710,
+      "line": 708,
       "name": "Butterfly",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LinwoodDev/Butterfly",
@@ -5908,7 +5864,7 @@
     },
     {
       "category": "Notes",
-      "line": 711,
+      "line": 709,
       "name": "Easy Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Kin69/EasyNotes",
@@ -5922,7 +5878,7 @@
     },
     {
       "category": "Notes",
-      "line": 712,
+      "line": 710,
       "name": "Fossify Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Notes",
@@ -5941,7 +5897,7 @@
     },
     {
       "category": "Notes",
-      "line": 713,
+      "line": 711,
       "name": "Joplin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/laurent22/joplin",
@@ -5955,7 +5911,7 @@
     },
     {
       "category": "Notes",
-      "line": 714,
+      "line": 712,
       "name": "Jotter",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OpenAppsLabs/Jotter",
@@ -5969,7 +5925,7 @@
     },
     {
       "category": "Notes",
-      "line": 715,
+      "line": 713,
       "name": "jtx Board",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TechbeeAT/jtxBoard",
@@ -5983,7 +5939,7 @@
     },
     {
       "category": "Notes",
-      "line": 716,
+      "line": 714,
       "name": "Local Material Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/maelchiotti/LocalMaterialNotes",
@@ -6002,7 +5958,7 @@
     },
     {
       "category": "Notes",
-      "line": 717,
+      "line": 715,
       "name": "Logseq",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/logseq/logseq",
@@ -6016,7 +5972,7 @@
     },
     {
       "category": "Notes",
-      "line": 718,
+      "line": 716,
       "name": "Markor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gsantner/markor",
@@ -6030,7 +5986,7 @@
     },
     {
       "category": "Notes",
-      "line": 719,
+      "line": 717,
       "name": "Memento",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mwarning/Memento",
@@ -6044,7 +6000,7 @@
     },
     {
       "category": "Notes",
-      "line": 720,
+      "line": 718,
       "name": "Moe Memos",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mudkipme/MoeMemosAndroid",
@@ -6058,7 +6014,7 @@
     },
     {
       "category": "Notes",
-      "line": 721,
+      "line": 719,
       "name": "My Brain",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mhss1/MyBrain",
@@ -6066,7 +6022,7 @@
     },
     {
       "category": "Notes",
-      "line": 722,
+      "line": 720,
       "name": "neutriNote",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/appml/neutrinote",
@@ -6080,7 +6036,7 @@
     },
     {
       "category": "Notes",
-      "line": 723,
+      "line": 721,
       "name": "Nextcloud Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nextcloud/notes-android",
@@ -6094,7 +6050,7 @@
     },
     {
       "category": "Notes",
-      "line": 724,
+      "line": 722,
       "name": "Notally",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OmGodse/Notally",
@@ -6113,7 +6069,7 @@
     },
     {
       "category": "Notes",
-      "line": 725,
+      "line": 723,
       "name": "NotallyX",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Crustack/NotallyX",
@@ -6132,7 +6088,7 @@
     },
     {
       "category": "Notes",
-      "line": 726,
+      "line": 724,
       "name": "Notely Voice",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Notely-Voice/NotelyVoice",
@@ -6146,7 +6102,7 @@
     },
     {
       "category": "Notes",
-      "line": 727,
+      "line": 725,
       "name": "Notesnook",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/streetwriters/notesnook",
@@ -6160,7 +6116,7 @@
     },
     {
       "category": "Notes",
-      "line": 728,
+      "line": 726,
       "name": "Omni-Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/federicoiosue/Omni-Notes",
@@ -6174,7 +6130,7 @@
     },
     {
       "category": "Notes",
-      "line": 729,
+      "line": 727,
       "name": "Privacy Friendly Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SecUSo/privacy-friendly-notes",
@@ -6188,7 +6144,7 @@
     },
     {
       "category": "Notes",
-      "line": 730,
+      "line": 728,
       "name": "Quillpad",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/quillpad/quillpad",
@@ -6202,7 +6158,7 @@
     },
     {
       "category": "Notes",
-      "line": 731,
+      "line": 729,
       "name": "Saber",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/saber-notes/saber",
@@ -6216,7 +6172,7 @@
     },
     {
       "category": "Notes",
-      "line": 732,
+      "line": 730,
       "name": "Simple Notes Sync",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/inventory69/simple-notes-sync",
@@ -6235,7 +6191,7 @@
     },
     {
       "category": "Notes",
-      "line": 733,
+      "line": 731,
       "name": "Standard Notes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/standardnotes/app",
@@ -6249,7 +6205,7 @@
     },
     {
       "category": "Office",
-      "line": 737,
+      "line": 735,
       "name": "Collabora Office",
       "sourceHost": "www.collaboraoffice.com",
       "sourceUrl": "https://www.collaboraoffice.com/collabora-office-android-ios",
@@ -6257,7 +6213,7 @@
     },
     {
       "category": "Office",
-      "line": 738,
+      "line": 736,
       "name": "LibreOffice Viewer",
       "sourceHost": "www.libreoffice.org",
       "sourceUrl": "https://www.libreoffice.org/download-other/#android-ios",
@@ -6271,7 +6227,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 742,
+      "line": 740,
       "name": "2fa",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/979/2fa",
@@ -6285,7 +6241,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 743,
+      "line": 741,
       "name": "Aegis",
       "sourceHost": "getaegis.app",
       "sourceUrl": "https://getaegis.app",
@@ -6304,7 +6260,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 744,
+      "line": 742,
       "name": "AIPOS Password Manager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gininaba/AIPOSPasswordManager",
@@ -6318,7 +6274,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 745,
+      "line": 743,
       "name": "AuthPass",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/authpass/authpass",
@@ -6332,7 +6288,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 746,
+      "line": 744,
       "name": "Bitwarden",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/bitwarden/android",
@@ -6340,7 +6296,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 747,
+      "line": 745,
       "name": "Ente Auth",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ente/ente",
@@ -6354,7 +6310,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 748,
+      "line": 746,
       "name": "FreeOTP+",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/helloworld1/FreeOTPPlus",
@@ -6368,7 +6324,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 749,
+      "line": 747,
       "name": "Is Your Password Secure?",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/StellarSand/IYPS",
@@ -6387,7 +6343,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 750,
+      "line": 748,
       "name": "KeePassDX",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Kunzisoft/KeePassDX",
@@ -6406,7 +6362,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 751,
+      "line": 749,
       "name": "Keyoxide",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Berker/keyoxide-flutter",
@@ -6420,7 +6376,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 752,
+      "line": 750,
       "name": "Mauth",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/X1nto/Mauth",
@@ -6434,7 +6390,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 753,
+      "line": 751,
       "name": "OpenKeychain",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/open-keychain/open-keychain",
@@ -6448,7 +6404,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 754,
+      "line": 752,
       "name": "Password Monitor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/StellarSand/Password-Monitor",
@@ -6462,7 +6418,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 755,
+      "line": 753,
       "name": "ProtonPass",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/protonpass/android-pass",
@@ -6476,7 +6432,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 756,
+      "line": 754,
       "name": "Stratum",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/stratumauth/app",
@@ -6490,7 +6446,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 757,
+      "line": 755,
       "name": "Tokn",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tokn-authenticator/tokn",
@@ -6504,7 +6460,7 @@
     },
     {
       "category": "Password & Authentication",
-      "line": 758,
+      "line": 756,
       "name": "Vault",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/arsvechkarev/Vault",
@@ -6518,7 +6474,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 762,
+      "line": 760,
       "name": "AntennaPod",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AntennaPod/AntennaPod",
@@ -6532,7 +6488,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 763,
+      "line": 761,
       "name": "Anytime Podcast Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/amugofjava/anytime_podcast_player",
@@ -6546,7 +6502,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 764,
+      "line": 762,
       "name": "Audio Anchor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/flackbash/AudioAnchor",
@@ -6560,7 +6516,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 765,
+      "line": 763,
       "name": "Escapepod",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/y20k/escapepod",
@@ -6574,7 +6530,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 766,
+      "line": 764,
       "name": "FocusPodcast",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/allentown521/FocusPodcast",
@@ -6588,7 +6544,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 767,
+      "line": 765,
       "name": "Libre Librivox listener",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/libre-librivox-listener/libre-librivox-listener",
@@ -6602,7 +6558,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 768,
+      "line": 766,
       "name": "Podcini.A",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/XilinJia/Podcini.A",
@@ -6616,7 +6572,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 769,
+      "line": 767,
       "name": "Podverse",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/podverse/podverse-fdroid",
@@ -6630,7 +6586,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 770,
+      "line": 768,
       "name": "Tsacdop",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tsacdop/tsacdop",
@@ -6644,7 +6600,7 @@
     },
     {
       "category": "Podcast & Audio Book Player",
-      "line": 771,
+      "line": 769,
       "name": "Voice",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/PaulWoitaschek/Voice",
@@ -6663,7 +6619,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 775,
+      "line": 773,
       "name": "AppVerifier BG",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RoundSalmon4/AppVerifierBG",
@@ -6682,7 +6638,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 776,
+      "line": 774,
       "name": "Exodus",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Exodus-Privacy/exodus-android-app",
@@ -6696,7 +6652,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 777,
+      "line": 775,
       "name": "KyuubiMask",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/soraiyu/KyuubiMask",
@@ -6710,7 +6666,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 778,
+      "line": 776,
       "name": "PilferShush Jammer",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/kaputnikGo/PilferShushJammer",
@@ -6724,7 +6680,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 779,
+      "line": 777,
       "name": "Safe Space",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/aashishksahu/SafeSpace",
@@ -6738,7 +6694,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 780,
+      "line": 778,
       "name": "Spectre",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/thomasbuilds/Spectre",
@@ -6752,7 +6708,7 @@
     },
     {
       "category": "Privacy & Security",
-      "line": 781,
+      "line": 779,
       "name": "Valv",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Arctosoft/Valv-Android",
@@ -6771,7 +6727,7 @@
     },
     {
       "category": "Productivity",
-      "line": 785,
+      "line": 783,
       "name": "Flux",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/chindaronit/Flux",
@@ -6790,7 +6746,7 @@
     },
     {
       "category": "Productivity",
-      "line": 786,
+      "line": 784,
       "name": "Nudge",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/astraedus/nudge",
@@ -6804,7 +6760,7 @@
     },
     {
       "category": "Productivity",
-      "line": 787,
+      "line": 785,
       "name": "Read Later",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sak96/read_later",
@@ -6818,7 +6774,7 @@
     },
     {
       "category": "Productivity",
-      "line": 788,
+      "line": 786,
       "name": "Super Productivity",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/super-productivity/super-productivity",
@@ -6832,7 +6788,7 @@
     },
     {
       "category": "Productivity",
-      "line": 789,
+      "line": 787,
       "name": "TimePlanner",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/v1tzor/TimePlanner",
@@ -6846,7 +6802,7 @@
     },
     {
       "category": "Public Transport",
-      "line": 793,
+      "line": 791,
       "name": "Bimba",
       "sourceHost": "git.apiote.xyz",
       "sourceUrl": "https://git.apiote.xyz/Bimba.git",
@@ -6860,7 +6816,7 @@
     },
     {
       "category": "Public Transport",
-      "line": 794,
+      "line": 792,
       "name": "Transito",
       "sourceHost": "git.sr.ht",
       "sourceUrl": "https://git.sr.ht/~mil/transito",
@@ -6874,7 +6830,7 @@
     },
     {
       "category": "Public Transport",
-      "line": 795,
+      "line": 793,
       "name": "Transportr",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/grote/transportr",
@@ -6893,7 +6849,7 @@
     },
     {
       "category": "Religion",
-      "line": 799,
+      "line": 797,
       "name": "AndBible: Bible Study",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AndBible/and-bible",
@@ -6907,7 +6863,7 @@
     },
     {
       "category": "Religion",
-      "line": 800,
+      "line": 798,
       "name": "Bhagavad Gita",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/WirelessAlien/BhagavadGitaApp",
@@ -6921,7 +6877,7 @@
     },
     {
       "category": "Religion",
-      "line": 801,
+      "line": 799,
       "name": "Dharmik",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/shub39/Dharmik",
@@ -6940,7 +6896,7 @@
     },
     {
       "category": "Religion",
-      "line": 802,
+      "line": 800,
       "name": "Mizan",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Hotaro26/mizan",
@@ -6948,7 +6904,7 @@
     },
     {
       "category": "Religion",
-      "line": 803,
+      "line": 801,
       "name": "PocketDhamma",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/s4nj1th/pocket-dhamma",
@@ -6962,7 +6918,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 807,
+      "line": 805,
       "name": "Aggregator",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tughi/aggregator-android",
@@ -6976,7 +6932,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 808,
+      "line": 806,
       "name": "Feeder",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/spacecowboy/Feeder",
@@ -6990,7 +6946,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 809,
+      "line": 807,
       "name": "FeedFlow",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/prof18/feed-flow",
@@ -7004,7 +6960,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 810,
+      "line": 808,
       "name": "HandyNewsReader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/yanus171/Handy-News-Reader",
@@ -7018,7 +6974,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 811,
+      "line": 809,
       "name": "NewsBlur",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/samuelclay/NewsBlur",
@@ -7032,7 +6988,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 812,
+      "line": 810,
       "name": "Nunti",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/ondrejfoltyn/nunti",
@@ -7046,7 +7002,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 813,
+      "line": 811,
       "name": "ReaDrops",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/readrops/Readrops",
@@ -7060,7 +7016,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 814,
+      "line": 812,
       "name": "ReadYou",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ReadYouApp/ReadYou",
@@ -7074,7 +7030,7 @@
     },
     {
       "category": "RSS Readers",
-      "line": 815,
+      "line": 813,
       "name": "Thud",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/aerotoad/Thud",
@@ -7088,7 +7044,7 @@
     },
     {
       "category": "Sandboxing",
-      "line": 819,
+      "line": 817,
       "name": "Insular",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/secure-system/Insular",
@@ -7102,7 +7058,7 @@
     },
     {
       "category": "Sandboxing",
-      "line": 820,
+      "line": 818,
       "name": "Shelter",
       "sourceHost": "gitea.angry.im",
       "sourceUrl": "https://gitea.angry.im/PeterCxy/Shelter",
@@ -7116,7 +7072,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 824,
+      "line": 822,
       "name": "Atomic: Periodic Table",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/JLindemann42/Atomic-Periodic-Table.Android",
@@ -7124,7 +7080,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 825,
+      "line": 823,
       "name": "Brainf",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/fredhappyface/android.brainf",
@@ -7138,7 +7094,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 826,
+      "line": 824,
       "name": "Bubble",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/level",
@@ -7152,7 +7108,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 827,
+      "line": 825,
       "name": "Git+ Coach",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vishal2376/git-coach",
@@ -7166,7 +7122,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 828,
+      "line": 826,
       "name": "Linux Command Library",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SimonSchubert/LinuxCommandLibrary",
@@ -7180,7 +7136,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 829,
+      "line": 827,
       "name": "phyphox",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/phyphox/phyphox-android",
@@ -7194,7 +7150,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 830,
+      "line": 828,
       "name": "PSLab",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/fossasia/pslab-app",
@@ -7208,7 +7164,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 831,
+      "line": 829,
       "name": "Sky Map",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sky-map-team/stardroid",
@@ -7222,7 +7178,7 @@
     },
     {
       "category": "Science & Education",
-      "line": 832,
+      "line": 830,
       "name": "Snow",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sahej-dev/Snow",
@@ -7235,22 +7191,8 @@
       ]
     },
     {
-      "category": "Science & Education",
-      "line": 833,
-      "name": "Wikipedia",
-      "sourceHost": "github.com",
-      "sourceUrl": "https://github.com/wikimedia/apps-android-wikipedia",
-      "storeLinks": [
-        {
-          "packageId": "org.wikipedia",
-          "store": "F-Droid",
-          "url": "https://f-droid.org/packages/org.wikipedia"
-        }
-      ]
-    },
-    {
       "category": "SMS",
-      "line": 837,
+      "line": 834,
       "name": "Clear SMS",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/itsluminous/ClearSMS",
@@ -7264,7 +7206,7 @@
     },
     {
       "category": "SMS",
-      "line": 838,
+      "line": 835,
       "name": "Fossify SMS Messenger",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FossifyOrg/Messages",
@@ -7283,7 +7225,7 @@
     },
     {
       "category": "SMS",
-      "line": 839,
+      "line": 836,
       "name": "Messages",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/PVOT-OSS/Messages",
@@ -7297,7 +7239,7 @@
     },
     {
       "category": "SMS",
-      "line": 840,
+      "line": 837,
       "name": "Messages",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/an1ndra/Messages",
@@ -7311,7 +7253,7 @@
     },
     {
       "category": "SMS",
-      "line": 841,
+      "line": 838,
       "name": "Quik",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/quik-sms/quik",
@@ -7325,7 +7267,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 845,
+      "line": 842,
       "name": "Box, Box!",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/BrightDV/BoxBox",
@@ -7339,7 +7281,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 846,
+      "line": 843,
       "name": "Chompass",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/fitguy/chompass",
@@ -7353,7 +7295,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 847,
+      "line": 844,
       "name": "Feeel",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/enjoyingfoss/feeel",
@@ -7367,7 +7309,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 848,
+      "line": 845,
       "name": "FitoTrack",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/jannis/FitoTrack",
@@ -7381,7 +7323,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 849,
+      "line": 846,
       "name": "Flex",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/brandonp2412/Flex",
@@ -7395,7 +7337,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 850,
+      "line": 847,
       "name": "hEARtest",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/audiometry",
@@ -7409,7 +7351,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 851,
+      "line": 848,
       "name": "Meditation",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nyxkn/meditation",
@@ -7423,7 +7365,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 852,
+      "line": 849,
       "name": "MedTimer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Futsch1/medTimer",
@@ -7442,7 +7384,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 853,
+      "line": 850,
       "name": "openScale",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/oliexdev/openScale",
@@ -7456,7 +7398,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 854,
+      "line": 851,
       "name": "OpenTracks",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/OpenTracksApp/OpenTracks",
@@ -7470,7 +7412,7 @@
     },
     {
       "category": "Sports & Health",
-      "line": 855,
+      "line": 852,
       "name": "Paseo",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/pardomi/paseo",
@@ -7484,7 +7426,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 859,
+      "line": 856,
       "name": "DAVx\u2075",
       "sourceHost": "www.davx5.com",
       "sourceUrl": "https://www.davx5.com",
@@ -7503,7 +7445,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 860,
+      "line": 857,
       "name": "EteSync",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/etesync/android",
@@ -7517,7 +7459,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 861,
+      "line": 858,
       "name": "floccus",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/floccusaddon/floccus",
@@ -7536,7 +7478,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 862,
+      "line": 859,
       "name": "Nextcloud",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nextcloud/android",
@@ -7550,7 +7492,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 863,
+      "line": 860,
       "name": "Nextcloud News",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nextcloud/news-android",
@@ -7564,7 +7506,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 864,
+      "line": 861,
       "name": "ownCloud",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/owncloud/android",
@@ -7578,7 +7520,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 865,
+      "line": 862,
       "name": "Seafile",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/haiwen/seadroid",
@@ -7592,7 +7534,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 866,
+      "line": 863,
       "name": "SilentSuite",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/silentsuite-io/silentsuite",
@@ -7606,7 +7548,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 867,
+      "line": 864,
       "name": "Syncopoli",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/fengshaun/syncopoli",
@@ -7620,7 +7562,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 868,
+      "line": 865,
       "name": "Syncthing-Fork",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/researchxxl/syncthing-android",
@@ -7634,7 +7576,7 @@
     },
     {
       "category": "Synchronisation",
-      "line": 869,
+      "line": 866,
       "name": "Syncthing-Lite",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/researchxxl/syncthing-lite",
@@ -7648,7 +7590,7 @@
     },
     {
       "category": "System",
-      "line": 873,
+      "line": 870,
       "name": "Adaptive Theme",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/xlexip/adaptive-theme",
@@ -7656,7 +7598,7 @@
     },
     {
       "category": "System",
-      "line": 874,
+      "line": 871,
       "name": "AppManager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MuntashirAkon/AppManager",
@@ -7675,7 +7617,7 @@
     },
     {
       "category": "System",
-      "line": 875,
+      "line": 872,
       "name": "aShell You",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DP-Hridayan/aShellYou",
@@ -7689,7 +7631,7 @@
     },
     {
       "category": "System",
-      "line": 876,
+      "line": 873,
       "name": "Auditor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/GrapheneOS/Auditor",
@@ -7697,7 +7639,7 @@
     },
     {
       "category": "System",
-      "line": 877,
+      "line": 874,
       "name": "AutoPie",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cryptrr/AutoPie",
@@ -7705,7 +7647,7 @@
     },
     {
       "category": "System",
-      "line": 878,
+      "line": 875,
       "name": "Canta",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/samolego/Canta",
@@ -7724,7 +7666,7 @@
     },
     {
       "category": "System",
-      "line": 879,
+      "line": 876,
       "name": "Captive Portal Controller",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MuntashirAkon/CaptivePortalController",
@@ -7743,7 +7685,7 @@
     },
     {
       "category": "System",
-      "line": 880,
+      "line": 877,
       "name": "CPU Info",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/kamgurgul/cpu-info",
@@ -7757,7 +7699,7 @@
     },
     {
       "category": "System",
-      "line": 881,
+      "line": 878,
       "name": "Dark theme",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/phstudio2/Darktheme",
@@ -7771,7 +7713,7 @@
     },
     {
       "category": "System",
-      "line": 882,
+      "line": 879,
       "name": "De-Bloater",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sunilpaulmathew/De-Bloater",
@@ -7790,7 +7732,7 @@
     },
     {
       "category": "System",
-      "line": 883,
+      "line": 880,
       "name": "Dhizuku",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/iamr0s/Dhizuku",
@@ -7809,7 +7751,7 @@
     },
     {
       "category": "System",
-      "line": 884,
+      "line": 881,
       "name": "DSU Sideloader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/VegaBobo/DSU-Sideloader",
@@ -7823,7 +7765,7 @@
     },
     {
       "category": "System",
-      "line": 885,
+      "line": 882,
       "name": "Geto",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/T31n/Geto",
@@ -7837,7 +7779,7 @@
     },
     {
       "category": "System",
-      "line": 886,
+      "line": 883,
       "name": "Headwind MDM Agent",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/h-mdm/hmdm-android",
@@ -7851,7 +7793,7 @@
     },
     {
       "category": "System",
-      "line": 887,
+      "line": 884,
       "name": "Inure App Manager (Trial)",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Hamza417/Inure",
@@ -7870,7 +7812,7 @@
     },
     {
       "category": "System",
-      "line": 888,
+      "line": 885,
       "name": "LibChecker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LibChecker/LibChecker",
@@ -7889,7 +7831,7 @@
     },
     {
       "category": "System",
-      "line": 889,
+      "line": 886,
       "name": "LogFox",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/F0x1d/LogFox",
@@ -7908,7 +7850,7 @@
     },
     {
       "category": "System",
-      "line": 890,
+      "line": 887,
       "name": "Network Survey",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/christianrowlands/android-network-survey",
@@ -7922,7 +7864,7 @@
     },
     {
       "category": "System",
-      "line": 891,
+      "line": 888,
       "name": "Nix-on-Droid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nix-community/nix-on-droid",
@@ -7936,7 +7878,7 @@
     },
     {
       "category": "System",
-      "line": 892,
+      "line": 889,
       "name": "NoMoreBackground",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/adil192/no_more_background",
@@ -7950,7 +7892,7 @@
     },
     {
       "category": "System",
-      "line": 893,
+      "line": 890,
       "name": "PCAPdroid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/emanuele-f/PCAPdroid",
@@ -7964,7 +7906,7 @@
     },
     {
       "category": "System",
-      "line": 894,
+      "line": 891,
       "name": "Permission Pilot",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/d4rken-org/permission-pilot",
@@ -7983,7 +7925,7 @@
     },
     {
       "category": "System",
-      "line": 895,
+      "line": 892,
       "name": "ReVanced Manager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ReVanced/revanced-manager",
@@ -7991,7 +7933,7 @@
     },
     {
       "category": "System",
-      "line": 896,
+      "line": 893,
       "name": "SuperFreezZ",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/SuperFreezZ/SuperFreezZ",
@@ -8005,21 +7947,7 @@
     },
     {
       "category": "System",
-      "line": 897,
-      "name": "SystemUI Tuner",
-      "sourceHost": "github.com",
-      "sourceUrl": "https://github.com/zacharee/Tweaker",
-      "storeLinks": [
-        {
-          "packageId": "com.zacharee1.systemuituner",
-          "store": "IzzyOnDroid",
-          "url": "https://apt.izzysoft.de/packages/com.zacharee1.systemuituner"
-        }
-      ]
-    },
-    {
-      "category": "System",
-      "line": 898,
+      "line": 894,
       "name": "TaskManager",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RohitKushvaha01/TaskManager",
@@ -8033,7 +7961,7 @@
     },
     {
       "category": "System",
-      "line": 899,
+      "line": 895,
       "name": "Treble Info",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/TrebleInfo/TrebleInfo",
@@ -8047,7 +7975,7 @@
     },
     {
       "category": "System",
-      "line": 900,
+      "line": 896,
       "name": "Universal Installer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/pass-with-high-score/universal-installer",
@@ -8066,7 +7994,7 @@
     },
     {
       "category": "System",
-      "line": 901,
+      "line": 897,
       "name": "UpgradeAll",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DUpdateSystem/UpgradeAll",
@@ -8080,7 +8008,7 @@
     },
     {
       "category": "System",
-      "line": 902,
+      "line": 898,
       "name": "WifiAnalyzer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
@@ -8094,7 +8022,7 @@
     },
     {
       "category": "Terminals",
-      "line": 906,
+      "line": 902,
       "name": "Termux",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/termux/termux-app",
@@ -8108,7 +8036,7 @@
     },
     {
       "category": "Text Editors",
-      "line": 910,
+      "line": 906,
       "name": "Acode",
       "sourceHost": "acode.app",
       "sourceUrl": "https://acode.app",
@@ -8122,7 +8050,7 @@
     },
     {
       "category": "Text Editors",
-      "line": 911,
+      "line": 907,
       "name": "Editor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/billthefarmer/editor",
@@ -8136,7 +8064,7 @@
     },
     {
       "category": "Text Editors",
-      "line": 912,
+      "line": 908,
       "name": "Emacs",
       "sourceHost": "git.savannah.gnu.org",
       "sourceUrl": "https://git.savannah.gnu.org/cgit/emacs.git/tree/?h=feature/android",
@@ -8150,7 +8078,7 @@
     },
     {
       "category": "Text Editors",
-      "line": 913,
+      "line": 909,
       "name": "Squircle CE",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/massivemadness/Squircle-CE",
@@ -8164,7 +8092,7 @@
     },
     {
       "category": "Text Editors",
-      "line": 914,
+      "line": 910,
       "name": "Xed-Editor (Karbon)",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Xed-Editor/Xed-Editor",
@@ -8183,7 +8111,7 @@
     },
     {
       "category": "Text-to-Speech",
-      "line": 918,
+      "line": 914,
       "name": "eSpeak",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/espeak-ng/espeak-ng",
@@ -8197,7 +8125,7 @@
     },
     {
       "category": "Text-to-Speech",
-      "line": 919,
+      "line": 915,
       "name": "RHVoice",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RHVoice/RHVoice",
@@ -8211,7 +8139,7 @@
     },
     {
       "category": "Text-to-Speech",
-      "line": 920,
+      "line": 916,
       "name": "SherpaTTS",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/ttsengine",
@@ -8225,7 +8153,7 @@
     },
     {
       "category": "ToDo Lists",
-      "line": 924,
+      "line": 920,
       "name": "1List",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lolo-io/OneList",
@@ -8239,7 +8167,7 @@
     },
     {
       "category": "ToDo Lists",
-      "line": 925,
+      "line": 921,
       "name": "Everyday Tasks",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jenspfahl/EverydayTasks",
@@ -8253,7 +8181,7 @@
     },
     {
       "category": "ToDo Lists",
-      "line": 926,
+      "line": 922,
       "name": "Orgzly",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/orgzly/orgzly-android",
@@ -8261,7 +8189,7 @@
     },
     {
       "category": "ToDo Lists",
-      "line": 927,
+      "line": 923,
       "name": "PocketPlan",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RayLeaf-Studios/PocketPlan",
@@ -8275,7 +8203,7 @@
     },
     {
       "category": "ToDo Lists",
-      "line": 928,
+      "line": 924,
       "name": "Tasks.org",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tasks/tasks",
@@ -8289,7 +8217,7 @@
     },
     {
       "category": "Translation",
-      "line": 932,
+      "line": 928,
       "name": "DA Translator",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sakusaku3939/DA-Translator",
@@ -8303,7 +8231,7 @@
     },
     {
       "category": "Translation",
-      "line": 933,
+      "line": 929,
       "name": "Lightweight-SRT",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gfddmw/Lightweight-SRT",
@@ -8311,7 +8239,7 @@
     },
     {
       "category": "Translation",
-      "line": 934,
+      "line": 930,
       "name": "Offline Translator",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/DavidVentura/offline-translator",
@@ -8325,7 +8253,7 @@
     },
     {
       "category": "Translation",
-      "line": 935,
+      "line": 931,
       "name": "Seamless",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/seamless",
@@ -8339,7 +8267,7 @@
     },
     {
       "category": "Translation",
-      "line": 936,
+      "line": 932,
       "name": "SimplyTranslate Mobile",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ManeraKai/simplytranslate_mobile",
@@ -8353,7 +8281,7 @@
     },
     {
       "category": "Translation",
-      "line": 937,
+      "line": 933,
       "name": "Translate You",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/you-apps/TranslateYou",
@@ -8372,7 +8300,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 941,
+      "line": 937,
       "name": "Leon",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/leon-cleaning-services/leon",
@@ -8391,7 +8319,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 942,
+      "line": 938,
       "name": "LinkSheet",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LinkSheet/LinkSheet",
@@ -8405,7 +8333,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 943,
+      "line": 939,
       "name": "Tarnhelm",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lz233/Tarnhelm",
@@ -8419,7 +8347,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 944,
+      "line": 940,
       "name": "Untracker",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/zhanghai/Untracker",
@@ -8433,7 +8361,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 945,
+      "line": 941,
       "name": "UntrackMe",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/tom79/UntrackMe",
@@ -8447,7 +8375,7 @@
     },
     {
       "category": "URL Manipulation",
-      "line": 946,
+      "line": 942,
       "name": "URLCheck",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TrianguloY/URLCheck",
@@ -8466,7 +8394,7 @@
     },
     {
       "category": "Utilities",
-      "line": 950,
+      "line": 946,
       "name": "5G",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/OpenAppsLabs/5G",
@@ -8480,7 +8408,7 @@
     },
     {
       "category": "Utilities",
-      "line": 951,
+      "line": 947,
       "name": "Amaze File Utilities",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TeamAmaze/AmazeFileUtilities",
@@ -8499,7 +8427,7 @@
     },
     {
       "category": "Utilities",
-      "line": 952,
+      "line": 948,
       "name": "AVNC",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/gujjwal00/avnc",
@@ -8513,7 +8441,7 @@
     },
     {
       "category": "Utilities",
-      "line": 953,
+      "line": 949,
       "name": "BendyStraw",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/mm-dev/bendy-straw",
@@ -8527,7 +8455,7 @@
     },
     {
       "category": "Utilities",
-      "line": 954,
+      "line": 950,
       "name": "BetterCounter",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/albertvaka/bettercounter",
@@ -8541,7 +8469,7 @@
     },
     {
       "category": "Utilities",
-      "line": 955,
+      "line": 951,
       "name": "Cams",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vladpen/cams",
@@ -8555,7 +8483,7 @@
     },
     {
       "category": "Utilities",
-      "line": 956,
+      "line": 952,
       "name": "ConnectBot",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/connectbot/connectbot",
@@ -8569,7 +8497,7 @@
     },
     {
       "category": "Utilities",
-      "line": 957,
+      "line": 953,
       "name": "Converter NOW",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ferraridamiano/ConverterNOW",
@@ -8583,7 +8511,7 @@
     },
     {
       "category": "Utilities",
-      "line": 958,
+      "line": 954,
       "name": "CSV Editor",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/bgrayburn/csv-editor",
@@ -8597,7 +8525,7 @@
     },
     {
       "category": "Utilities",
-      "line": 959,
+      "line": 955,
       "name": "Data Monitor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/itsdrnoob/DataMonitor",
@@ -8611,7 +8539,7 @@
     },
     {
       "category": "Utilities",
-      "line": 960,
+      "line": 956,
       "name": "DeadHash",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/CodeDead/DeadHash-android",
@@ -8630,7 +8558,7 @@
     },
     {
       "category": "Utilities",
-      "line": 961,
+      "line": 957,
       "name": "droidVNC-NG",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/bk138/droidVNC-NG",
@@ -8644,7 +8572,7 @@
     },
     {
       "category": "Utilities",
-      "line": 962,
+      "line": 958,
       "name": "EtchDroid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/EtchDroid/EtchDroid",
@@ -8658,7 +8586,7 @@
     },
     {
       "category": "Utilities",
-      "line": 963,
+      "line": 959,
       "name": "Granular Volume: Quiet Dial",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Rzuss/granular-volume",
@@ -8666,7 +8594,7 @@
     },
     {
       "category": "Utilities",
-      "line": 964,
+      "line": 960,
       "name": "HexViewer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Keidan/HexViewer",
@@ -8680,7 +8608,7 @@
     },
     {
       "category": "Utilities",
-      "line": 965,
+      "line": 961,
       "name": "InviZible Pro",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Gedsh/InviZible",
@@ -8694,7 +8622,7 @@
     },
     {
       "category": "Utilities",
-      "line": 966,
+      "line": 962,
       "name": "Json List",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SJ14Apps/JsonList",
@@ -8708,7 +8636,7 @@
     },
     {
       "category": "Utilities",
-      "line": 967,
+      "line": 963,
       "name": "Keep Alive",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/keepalivedev/KeepAlive",
@@ -8722,7 +8650,7 @@
     },
     {
       "category": "Utilities",
-      "line": 968,
+      "line": 964,
       "name": "Key Mapper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/keymapperorg/KeyMapper",
@@ -8736,7 +8664,7 @@
     },
     {
       "category": "Utilities",
-      "line": 969,
+      "line": 965,
       "name": "KeyStoreViewer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/qdsfdhvh/KeyStoreViewer",
@@ -8750,7 +8678,7 @@
     },
     {
       "category": "Utilities",
-      "line": 970,
+      "line": 966,
       "name": "Linkora",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/LinkoraApp/Linkora",
@@ -8764,7 +8692,7 @@
     },
     {
       "category": "Utilities",
-      "line": 971,
+      "line": 967,
       "name": "Middor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nktnet1/middor",
@@ -8783,7 +8711,7 @@
     },
     {
       "category": "Utilities",
-      "line": 972,
+      "line": 968,
       "name": "NFCGate",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nfcgate/nfcgate",
@@ -8802,7 +8730,7 @@
     },
     {
       "category": "Utilities",
-      "line": 973,
+      "line": 969,
       "name": "OCR",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SubhamTyagi/android-ocr",
@@ -8816,7 +8744,7 @@
     },
     {
       "category": "Utilities",
-      "line": 974,
+      "line": 970,
       "name": "Omni",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/FoedusProgramme/Omni",
@@ -8830,7 +8758,7 @@
     },
     {
       "category": "Utilities",
-      "line": 975,
+      "line": 971,
       "name": "OONI Probe",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ooni/probe-multiplatform",
@@ -8844,7 +8772,7 @@
     },
     {
       "category": "Utilities",
-      "line": 976,
+      "line": 972,
       "name": "Orgro",
       "sourceHost": "orgro.org",
       "sourceUrl": "https://orgro.org",
@@ -8858,7 +8786,7 @@
     },
     {
       "category": "Utilities",
-      "line": 977,
+      "line": 973,
       "name": "PlugBrain",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/msbelaid/PlugBrain",
@@ -8872,7 +8800,7 @@
     },
     {
       "category": "Utilities",
-      "line": 978,
+      "line": 974,
       "name": "Screen Time",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/markusfisch/ScreenTime",
@@ -8891,7 +8819,7 @@
     },
     {
       "category": "Utilities",
-      "line": 979,
+      "line": 975,
       "name": "SD Maid 2/SE",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/d4rken-org/sdmaid-se",
@@ -8910,7 +8838,7 @@
     },
     {
       "category": "Utilities",
-      "line": 980,
+      "line": 976,
       "name": "Smart Edge",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Imtiaz-Official/Smart-Edge",
@@ -8924,7 +8852,7 @@
     },
     {
       "category": "Utilities",
-      "line": 981,
+      "line": 977,
       "name": "Smart Island",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/agupta07505/SmartIsland",
@@ -8932,7 +8860,7 @@
     },
     {
       "category": "Utilities",
-      "line": 982,
+      "line": 978,
       "name": "SMS Import / Export",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tmo1/sms-ie",
@@ -8946,7 +8874,7 @@
     },
     {
       "category": "Utilities",
-      "line": 983,
+      "line": 979,
       "name": "Track & Graph",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SamAmco/track-and-graph",
@@ -8960,7 +8888,7 @@
     },
     {
       "category": "Utilities",
-      "line": 984,
+      "line": 980,
       "name": "TTS Util",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/drmfinlay/tts-util-app",
@@ -8974,7 +8902,7 @@
     },
     {
       "category": "Utilities",
-      "line": 985,
+      "line": 981,
       "name": "USB Descriptor Explorer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/iodn/android-usb-device-info",
@@ -8988,7 +8916,7 @@
     },
     {
       "category": "Utilities",
-      "line": 986,
+      "line": 982,
       "name": "Voice Notify",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/pilot51/voicenotify",
@@ -9002,7 +8930,7 @@
     },
     {
       "category": "Utilities",
-      "line": 987,
+      "line": 983,
       "name": "VolumeScroll",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/YeapGuy/VolumeScroll",
@@ -9016,7 +8944,7 @@
     },
     {
       "category": "Video Editor",
-      "line": 991,
+      "line": 987,
       "name": "LibreCuts",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tharunbirla/LibreCuts",
@@ -9030,7 +8958,7 @@
     },
     {
       "category": "Video Editor",
-      "line": 992,
+      "line": 988,
       "name": "Miniter",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mlm-games/miniter",
@@ -9044,7 +8972,7 @@
     },
     {
       "category": "Video Editor",
-      "line": 993,
+      "line": 989,
       "name": "Open Video Editor",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/devhyper/open-video-editor",
@@ -9058,7 +8986,7 @@
     },
     {
       "category": "Video Player",
-      "line": 997,
+      "line": 993,
       "name": "Fermata Media Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AndreyPavlenko/Fermata",
@@ -9066,7 +8994,7 @@
     },
     {
       "category": "Video Player",
-      "line": 998,
+      "line": 994,
       "name": "Just (Video) Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/moneytoo/Player",
@@ -9080,7 +9008,7 @@
     },
     {
       "category": "Video Player",
-      "line": 999,
+      "line": 995,
       "name": "Kodi",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/xbmc/xbmc",
@@ -9094,7 +9022,7 @@
     },
     {
       "category": "Video Player",
-      "line": 1000,
+      "line": 996,
       "name": "Kore",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/xbmc/Kore",
@@ -9108,7 +9036,7 @@
     },
     {
       "category": "Video Player",
-      "line": 1001,
+      "line": 997,
       "name": "mpv for Android",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mpv-android/mpv-android",
@@ -9122,7 +9050,7 @@
     },
     {
       "category": "Video Player",
-      "line": 1002,
+      "line": 998,
       "name": "mpvExtended",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/marlboro-advance/mpvex",
@@ -9136,7 +9064,7 @@
     },
     {
       "category": "Video Player",
-      "line": 1003,
+      "line": 999,
       "name": "Next Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/anilbeesetti/nextplayer",
@@ -9155,7 +9083,7 @@
     },
     {
       "category": "Video Player",
-      "line": 1004,
+      "line": 1000,
       "name": "Nova Video Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nova-video-player/aos-AVP",
@@ -9164,17 +9092,12 @@
           "packageId": "org.courville.nova",
           "store": "F-Droid",
           "url": "https://f-droid.org/packages/org.courville.nova"
-        },
-        {
-          "packageId": "org.courville.nova",
-          "store": "IzzyOnDroid",
-          "url": "https://apt.izzysoft.de/packages/org.courville.nova"
         }
       ]
     },
     {
       "category": "Video Player",
-      "line": 1005,
+      "line": 1001,
       "name": "VLC",
       "sourceHost": "www.videolan.org",
       "sourceUrl": "https://www.videolan.org/vlc/download-android.html",
@@ -9188,7 +9111,7 @@
     },
     {
       "category": "VPN",
-      "line": 1009,
+      "line": 1005,
       "name": "Calyx VPN",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/CalyxOS/bitmask_android",
@@ -9202,7 +9125,7 @@
     },
     {
       "category": "VPN",
-      "line": 1010,
+      "line": 1006,
       "name": "IVPN",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ivpn/android-app",
@@ -9216,7 +9139,7 @@
     },
     {
       "category": "VPN",
-      "line": 1011,
+      "line": 1007,
       "name": "L\u00d7Box",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Leadaxe/LxBox",
@@ -9230,7 +9153,7 @@
     },
     {
       "category": "VPN",
-      "line": 1012,
+      "line": 1008,
       "name": "Mullvad",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mullvad/mullvadvpn-app",
@@ -9244,7 +9167,7 @@
     },
     {
       "category": "VPN",
-      "line": 1013,
+      "line": 1009,
       "name": "Mysterium VPN",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mysteriumnetwork/mysterium-vpn-mobile",
@@ -9258,7 +9181,7 @@
     },
     {
       "category": "VPN",
-      "line": 1014,
+      "line": 1010,
       "name": "NymVPN",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nymtech/nym-vpn-client",
@@ -9272,7 +9195,7 @@
     },
     {
       "category": "VPN",
-      "line": 1015,
+      "line": 1011,
       "name": "Orbot",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/guardianproject/orbot-android",
@@ -9280,7 +9203,7 @@
     },
     {
       "category": "VPN",
-      "line": 1016,
+      "line": 1012,
       "name": "ProtonVPN",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ProtonVPN/android-app",
@@ -9294,7 +9217,7 @@
     },
     {
       "category": "VPN",
-      "line": 1017,
+      "line": 1013,
       "name": "Riseup VPN",
       "sourceHost": "0xacab.org",
       "sourceUrl": "https://0xacab.org/leap/bitmask_android",
@@ -9308,7 +9231,7 @@
     },
     {
       "category": "VPN",
-      "line": 1018,
+      "line": 1014,
       "name": "Tailscale",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tailscale/tailscale-android",
@@ -9322,7 +9245,7 @@
     },
     {
       "category": "VPN",
-      "line": 1019,
+      "line": 1015,
       "name": "UpVPN",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/upvpn/upvpn-app",
@@ -9330,7 +9253,7 @@
     },
     {
       "category": "VPN",
-      "line": 1020,
+      "line": 1016,
       "name": "WG Tunnel",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/wgtunnel/android",
@@ -9344,7 +9267,7 @@
     },
     {
       "category": "VPN",
-      "line": 1021,
+      "line": 1017,
       "name": "WireGuard",
       "sourceHost": "git.zx2c4.com",
       "sourceUrl": "https://git.zx2c4.com/wireguard-android",
@@ -9352,7 +9275,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1025,
+      "line": 1021,
       "name": "Dark Mode Live Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/cvzi/darkmodewallpaper",
@@ -9366,7 +9289,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1026,
+      "line": 1022,
       "name": "Doodle",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/patzly/doodle-android",
@@ -9380,7 +9303,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1027,
+      "line": 1023,
       "name": "GIF Live Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/redwarp/gif-wallpaper",
@@ -9394,7 +9317,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1028,
+      "line": 1024,
       "name": "Materials Live Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Reminimalism/MaterialsLiveWallpaper",
@@ -9408,7 +9331,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1029,
+      "line": 1025,
       "name": "Palette-Cycle",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ManApart/palette-cycle",
@@ -9422,7 +9345,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1030,
+      "line": 1026,
       "name": "Paperize",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Anthonyy232/Paperize",
@@ -9436,7 +9359,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1031,
+      "line": 1027,
       "name": "Peristyle",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Hamza417/Peristyle",
@@ -9455,7 +9378,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1032,
+      "line": 1028,
       "name": "Slideshow Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Doubi88/SlideshowWallpaper",
@@ -9469,7 +9392,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1033,
+      "line": 1029,
       "name": "Wall You",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/you-apps/WallYou",
@@ -9488,7 +9411,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1034,
+      "line": 1030,
       "name": "WallFlow",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ammargitham/WallFlow",
@@ -9507,7 +9430,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1035,
+      "line": 1031,
       "name": "WallMan",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/colorata/wallman",
@@ -9521,7 +9444,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1036,
+      "line": 1032,
       "name": "Wave Lines Live Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/markusfisch/WaveLinesWallpaper",
@@ -9535,7 +9458,7 @@
     },
     {
       "category": "Wallpapers",
-      "line": 1037,
+      "line": 1033,
       "name": "Zade's Wallpaper",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/zadeviggers/wallpaper",
@@ -9549,7 +9472,7 @@
     },
     {
       "category": "Weather",
-      "line": 1041,
+      "line": 1037,
       "name": "Atmos Weather",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/atticuscornett/AtmosWeather",
@@ -9563,7 +9486,7 @@
     },
     {
       "category": "Weather",
-      "line": 1042,
+      "line": 1038,
       "name": "Breezy Weather",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/breezy-weather/breezy-weather",
@@ -9582,7 +9505,7 @@
     },
     {
       "category": "Weather",
-      "line": 1043,
+      "line": 1039,
       "name": "Bura",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/davidtakac/bura",
@@ -9601,7 +9524,7 @@
     },
     {
       "category": "Weather",
-      "line": 1044,
+      "line": 1040,
       "name": "Cirrus",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/omweather",
@@ -9615,7 +9538,7 @@
     },
     {
       "category": "Weather",
-      "line": 1045,
+      "line": 1041,
       "name": "Clima",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Lacerte/clima",
@@ -9629,7 +9552,7 @@
     },
     {
       "category": "Weather",
-      "line": 1046,
+      "line": 1042,
       "name": "Overmorrow Weather",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/bmaroti9/Overmorrow",
@@ -9643,7 +9566,7 @@
     },
     {
       "category": "Weather",
-      "line": 1047,
+      "line": 1043,
       "name": "RadarWeather",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/woheller69/weather",
@@ -9651,7 +9574,7 @@
     },
     {
       "category": "Weather",
-      "line": 1048,
+      "line": 1044,
       "name": "Rain",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/darkmoonight/Rain",
@@ -9665,7 +9588,7 @@
     },
     {
       "category": "Weather",
-      "line": 1049,
+      "line": 1045,
       "name": "Tiny Weather Forecast Germany",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Starfish/TinyWeatherForecastGermany",
@@ -9684,7 +9607,7 @@
     },
     {
       "category": "Weather",
-      "line": 1050,
+      "line": 1046,
       "name": "Weather",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sunilpaulmathew/Weather",
@@ -9698,7 +9621,7 @@
     },
     {
       "category": "Weather",
-      "line": 1051,
+      "line": 1047,
       "name": "WeatherMaster",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/PranshulGG/WeatherMaster",
@@ -9712,7 +9635,7 @@
     },
     {
       "category": "Board",
-      "line": 1059,
+      "line": 1055,
       "name": "Chess",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/jcarolus/android-chess",
@@ -9726,7 +9649,7 @@
     },
     {
       "category": "Board",
-      "line": 1060,
+      "line": 1056,
       "name": "Chess Clock",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ChessCom/android-chessclock",
@@ -9740,7 +9663,7 @@
     },
     {
       "category": "Board",
-      "line": 1061,
+      "line": 1057,
       "name": "DroidFish",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/peterosterlund2/droidfish",
@@ -9754,7 +9677,7 @@
     },
     {
       "category": "Board",
-      "line": 1062,
+      "line": 1058,
       "name": "Flang",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/jannis/FlangAndroid",
@@ -9768,7 +9691,7 @@
     },
     {
       "category": "Board",
-      "line": 1063,
+      "line": 1059,
       "name": "Freebloks",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/shlusiak/Freebloks-Android",
@@ -9782,7 +9705,7 @@
     },
     {
       "category": "Board",
-      "line": 1064,
+      "line": 1060,
       "name": "Halma",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Crazy-Marvin/Halma",
@@ -9796,7 +9719,7 @@
     },
     {
       "category": "Board",
-      "line": 1065,
+      "line": 1061,
       "name": "Lichess",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lichess-org/mobile",
@@ -9810,7 +9733,7 @@
     },
     {
       "category": "Board",
-      "line": 1066,
+      "line": 1062,
       "name": "lidraughts",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/roepstoep/lidraughts",
@@ -9818,7 +9741,7 @@
     },
     {
       "category": "Board",
-      "line": 1067,
+      "line": 1063,
       "name": "Mill",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/calcitem/Sanmill",
@@ -9832,7 +9755,7 @@
     },
     {
       "category": "Board",
-      "line": 1068,
+      "line": 1064,
       "name": "Open Chaos Chess",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/CorruptedArk/open-chaos-chess",
@@ -9846,7 +9769,7 @@
     },
     {
       "category": "Board",
-      "line": 1069,
+      "line": 1065,
       "name": "Simple Chess Clock",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/simenheg/simple-chess-clock",
@@ -9860,7 +9783,7 @@
     },
     {
       "category": "Card",
-      "line": 1073,
+      "line": 1069,
       "name": "MTG Familiar",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AEFeinstein/mtg-familiar",
@@ -9874,7 +9797,7 @@
     },
     {
       "category": "Educational",
-      "line": 1077,
+      "line": 1073,
       "name": "Braincup",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SimonSchubert/Braincup",
@@ -9888,7 +9811,7 @@
     },
     {
       "category": "Educational",
-      "line": 1078,
+      "line": 1074,
       "name": "Digits",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/foxtrotdev/learn-digits",
@@ -9902,7 +9825,7 @@
     },
     {
       "category": "Educational",
-      "line": 1079,
+      "line": 1075,
       "name": "Everest",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mwageringel/everest",
@@ -9916,7 +9839,7 @@
     },
     {
       "category": "Educational",
-      "line": 1080,
+      "line": 1076,
       "name": "GCompris",
       "sourceHost": "invent.kde.org",
       "sourceUrl": "https://invent.kde.org/education/gcompris",
@@ -9930,7 +9853,7 @@
     },
     {
       "category": "Educational",
-      "line": 1081,
+      "line": 1077,
       "name": "Geoperion",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vulnerabbity/Geoperion",
@@ -9944,7 +9867,7 @@
     },
     {
       "category": "Educational",
-      "line": 1082,
+      "line": 1078,
       "name": "Mental Math",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/Mental-Math/MentalMath",
@@ -9958,7 +9881,7 @@
     },
     {
       "category": "Educational",
-      "line": 1083,
+      "line": 1079,
       "name": "Quick Calculation",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SubhamTyagi/quick-calculation",
@@ -9972,7 +9895,7 @@
     },
     {
       "category": "Educational",
-      "line": 1084,
+      "line": 1080,
       "name": "RUTMath",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/przemarbor/RUTMath",
@@ -9986,7 +9909,7 @@
     },
     {
       "category": "Educational",
-      "line": 1085,
+      "line": 1081,
       "name": "The Powder Toy",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/The-Powder-Toy/The-Powder-Toy",
@@ -9994,7 +9917,7 @@
     },
     {
       "category": "Educational",
-      "line": 1086,
+      "line": 1082,
       "name": "Tux Math",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/Afrikalan/tuxmath-android",
@@ -10008,7 +9931,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1090,
+      "line": 1086,
       "name": "Cemu",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SSimco/Cemu",
@@ -10016,7 +9939,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1091,
+      "line": 1087,
       "name": "Dolphin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/dolphin-emu/dolphin",
@@ -10030,7 +9953,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1092,
+      "line": 1088,
       "name": "Eden",
       "sourceHost": "git.eden-emu.dev",
       "sourceUrl": "https://git.eden-emu.dev/eden-emu/eden",
@@ -10038,7 +9961,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1093,
+      "line": 1089,
       "name": "J2ME Loader",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nikita36078/J2ME-Loader",
@@ -10052,7 +9975,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1094,
+      "line": 1090,
       "name": "Lemuroid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Swordfish90/Lemuroid",
@@ -10066,7 +9989,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1095,
+      "line": 1091,
       "name": "PPSSPP",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/hrydgard/ppsspp",
@@ -10080,7 +10003,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1096,
+      "line": 1092,
       "name": "RetroArch",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/libretro/RetroArch",
@@ -10094,7 +10017,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1097,
+      "line": 1093,
       "name": "Vita3K",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Vita3K/Vita3K",
@@ -10102,7 +10025,7 @@
     },
     {
       "category": "Emulator",
-      "line": 1098,
+      "line": 1094,
       "name": "Winlator Ludashi",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/StevenMXZ/Winlator-Ludashi",
@@ -10110,7 +10033,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1102,
+      "line": 1098,
       "name": "Apple Flinger",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/ar-/apple-flinger",
@@ -10124,7 +10047,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1103,
+      "line": 1099,
       "name": "Ball2Box",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/dulvui/ball2box",
@@ -10138,7 +10061,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1104,
+      "line": 1100,
       "name": "Breakout 71",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/lecarore/breakout71",
@@ -10152,7 +10075,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1105,
+      "line": 1101,
       "name": "Burger Party",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/agateau/burgerparty",
@@ -10166,7 +10089,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1106,
+      "line": 1102,
       "name": "DekaDico",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/vivekthazhathattil/dekadico",
@@ -10180,7 +10103,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1107,
+      "line": 1103,
       "name": "Destination Sol",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MovingBlocks/DestinationSol",
@@ -10194,7 +10117,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1108,
+      "line": 1104,
       "name": "Dooz",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/yamin8000/Dooz",
@@ -10208,7 +10131,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1109,
+      "line": 1105,
       "name": "Endless Sky",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/thewierdnut/endless-mobile",
@@ -10222,7 +10145,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1110,
+      "line": 1106,
       "name": "Falling Blocks",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Sajeg/falling-blocks",
@@ -10236,7 +10159,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1111,
+      "line": 1107,
       "name": "Luanti",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/luanti-org/luanti",
@@ -10250,7 +10173,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1112,
+      "line": 1108,
       "name": "Pocket Broomball",
       "sourceHost": "codeberg.org",
       "sourceUrl": "https://codeberg.org/dulvui/pocket-broomball",
@@ -10264,7 +10187,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1113,
+      "line": 1109,
       "name": "Quinb",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/deepdaikon/Quinb",
@@ -10278,7 +10201,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1114,
+      "line": 1110,
       "name": "Space Vertex Multiplayer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/smart-fun/spacevertex",
@@ -10292,7 +10215,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1115,
+      "line": 1111,
       "name": "WordleSolver",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/billthefarmer/wordlesolver",
@@ -10306,7 +10229,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1116,
+      "line": 1112,
       "name": "Xeonjia",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/deepdaikon/Xeonjia",
@@ -10320,7 +10243,7 @@
     },
     {
       "category": "Miscellaneous",
-      "line": 1117,
+      "line": 1113,
       "name": "Zoysii",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/deepdaikon/Zoysii",
@@ -10334,7 +10257,7 @@
     },
     {
       "category": "Music",
-      "line": 1121,
+      "line": 1117,
       "name": "Beat Feet",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/beat-feet/beat-feet",
@@ -10348,7 +10271,7 @@
     },
     {
       "category": "Music",
-      "line": 1122,
+      "line": 1118,
       "name": "CDLC Player",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/tilk/cdlc_player",
@@ -10362,7 +10285,7 @@
     },
     {
       "category": "Music",
-      "line": 1123,
+      "line": 1119,
       "name": "PianOli",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nicolasbrailo/PianOli",
@@ -10376,7 +10299,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1127,
+      "line": 1123,
       "name": "Block Puzzle Stone Wars",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/SoltauFintel/blockpuzzle",
@@ -10390,7 +10313,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1128,
+      "line": 1124,
       "name": "Flowit",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Flowit-Game/Flowit",
@@ -10404,7 +10327,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1129,
+      "line": 1125,
       "name": "Gauguin",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/meikpiep/gauguin",
@@ -10418,7 +10341,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1130,
+      "line": 1126,
       "name": "LibreSudoku",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/kaajjo/LibreSudoku",
@@ -10432,7 +10355,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1131,
+      "line": 1127,
       "name": "Minesweeper: Antimine",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lucasnlm/antimine-android",
@@ -10446,7 +10369,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1132,
+      "line": 1128,
       "name": "Minute Maze",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/ygingras/minute-maze",
@@ -10460,7 +10383,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1133,
+      "line": 1129,
       "name": "Open Sudoku",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/opensudoku/opensudoku",
@@ -10474,7 +10397,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1134,
+      "line": 1130,
       "name": "Puzzle Games",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/sidhant947/puzzle",
@@ -10488,7 +10411,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1135,
+      "line": 1131,
       "name": "Quiet Grid",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lendl/quiet-grid",
@@ -10502,7 +10425,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1136,
+      "line": 1132,
       "name": "Simon Tatham's Puzzles",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/chrisboyle/sgtpuzzles",
@@ -10516,7 +10439,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1137,
+      "line": 1133,
       "name": "Simple Sudoku Game",
       "sourceHost": "git.harrault.fr",
       "sourceUrl": "https://git.harrault.fr/android/org.benoitharrault.sudoku",
@@ -10530,7 +10453,7 @@
     },
     {
       "category": "Puzzle",
-      "line": 1138,
+      "line": 1134,
       "name": "Sudoku",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/TheSunCat/Sudoku",
@@ -10544,7 +10467,7 @@
     },
     {
       "category": "Racing",
-      "line": 1142,
+      "line": 1138,
       "name": "Lato",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/ar-/lato",
@@ -10558,7 +10481,7 @@
     },
     {
       "category": "Racing",
-      "line": 1143,
+      "line": 1139,
       "name": "Pixel Wheels",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/agateau/pixelwheels",
@@ -10572,7 +10495,7 @@
     },
     {
       "category": "Racing",
-      "line": 1144,
+      "line": 1140,
       "name": "SuperTuxKart",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/supertuxkart/stk-code",
@@ -10586,7 +10509,7 @@
     },
     {
       "category": "Retro",
-      "line": 1148,
+      "line": 1144,
       "name": "Super Retro Mega Wars",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/retrowars/retrowars",
@@ -10600,7 +10523,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1152,
+      "line": 1148,
       "name": "Chip Defense",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/ochadenas/cpudefense",
@@ -10614,7 +10537,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1153,
+      "line": 1149,
       "name": "Feudal Tactics",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Sesu8642/FeudalTactics",
@@ -10628,7 +10551,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1154,
+      "line": 1150,
       "name": "Mindustry",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Anuken/Mindustry",
@@ -10642,7 +10565,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1155,
+      "line": 1151,
       "name": "OpenTTD",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/n-ice-community/commandergenius",
@@ -10656,7 +10579,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1156,
+      "line": 1152,
       "name": "Planes",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/xxxcucus/planes",
@@ -10670,7 +10593,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1157,
+      "line": 1153,
       "name": "Revengate",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/ygingras/revengate",
@@ -10684,7 +10607,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1158,
+      "line": 1154,
       "name": "Shattered Pixel Dungeon",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/00-Evan/shattered-pixel-dungeon",
@@ -10698,7 +10621,7 @@
     },
     {
       "category": "Strategy",
-      "line": 1159,
+      "line": 1155,
       "name": "UnCiv",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/yairm210/UnCiv",
@@ -10712,7 +10635,7 @@
     },
     {
       "category": "Word",
-      "line": 1163,
+      "line": 1159,
       "name": "CrossWords",
       "sourceHost": "xwords.sourceforge.io",
       "sourceUrl": "https://xwords.sourceforge.io/source.php",
@@ -10726,7 +10649,7 @@
     },
     {
       "category": "Word",
-      "line": 1164,
+      "line": 1160,
       "name": "Forkyz",
       "sourceHost": "gitlab.com",
       "sourceUrl": "https://gitlab.com/Hague/forkyz",
@@ -10740,7 +10663,7 @@
     },
     {
       "category": "Word",
-      "line": 1165,
+      "line": 1161,
       "name": "Gurgle",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/billthefarmer/gurgle",
@@ -10754,7 +10677,7 @@
     },
     {
       "category": "Word",
-      "line": 1166,
+      "line": 1162,
       "name": "Lexica",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/lexica/lexica",
@@ -10768,7 +10691,7 @@
     },
     {
       "category": "Word",
-      "line": 1167,
+      "line": 1163,
       "name": "Word Tracer",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/plhosk/wordtracer",
@@ -10782,7 +10705,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1173,
+      "line": 1169,
       "name": "APatch",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/bmax121/APatch",
@@ -10796,7 +10719,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1174,
+      "line": 1170,
       "name": "KernelSU",
       "sourceHost": "kernelsu.org",
       "sourceUrl": "https://kernelsu.org",
@@ -10810,7 +10733,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1175,
+      "line": 1171,
       "name": "Magisk",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/topjohnwu/Magisk",
@@ -10829,7 +10752,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1176,
+      "line": 1172,
       "name": "OrangeFox Recovery",
       "sourceHost": "orangefox.download",
       "sourceUrl": "https://orangefox.download",
@@ -10837,7 +10760,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1177,
+      "line": 1173,
       "name": "Pitch Black Recovery Project",
       "sourceHost": "pitchblackrecovery.com",
       "sourceUrl": "https://pitchblackrecovery.com",
@@ -10845,7 +10768,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1178,
+      "line": 1174,
       "name": "SKYHAWK Recovery Project",
       "sourceHost": "skyhawkrecovery.github.io",
       "sourceUrl": "https://skyhawkrecovery.github.io",
@@ -10853,7 +10776,7 @@
     },
     {
       "category": "Rooting and Recovery",
-      "line": 1179,
+      "line": 1175,
       "name": "TWRP",
       "sourceHost": "twrp.me",
       "sourceUrl": "https://twrp.me",
@@ -10861,7 +10784,7 @@
     },
     {
       "category": "Tools",
-      "line": 1185,
+      "line": 1181,
       "name": "ACVTool",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/pilgun/acvtool",
@@ -10869,7 +10792,7 @@
     },
     {
       "category": "Tools",
-      "line": 1186,
+      "line": 1182,
       "name": "APK Editor Studio",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/kefir500/apk-editor-studio",
@@ -10877,7 +10800,7 @@
     },
     {
       "category": "Tools",
-      "line": 1187,
+      "line": 1183,
       "name": "APK2Url",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/n0mi1k/apk2url",
@@ -10885,7 +10808,7 @@
     },
     {
       "category": "Tools",
-      "line": 1188,
+      "line": 1184,
       "name": "APKLab",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/APKLab/APKLab",
@@ -10893,7 +10816,7 @@
     },
     {
       "category": "Tools",
-      "line": 1189,
+      "line": 1185,
       "name": "Apktool",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/iBotPeaches/Apktool",
@@ -10901,7 +10824,7 @@
     },
     {
       "category": "Tools",
-      "line": 1190,
+      "line": 1186,
       "name": "APKToolGUI",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/AndnixSH/APKToolGUI",
@@ -10909,7 +10832,7 @@
     },
     {
       "category": "Tools",
-      "line": 1191,
+      "line": 1187,
       "name": "NodeLook",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/nodelook/android",
@@ -10928,7 +10851,7 @@
     },
     {
       "category": "Tools",
-      "line": 1192,
+      "line": 1188,
       "name": "Shizuku",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/RikkaApps/Shizuku",
@@ -10936,7 +10859,7 @@
     },
     {
       "category": "Tools",
-      "line": 1193,
+      "line": 1189,
       "name": "Universal Android Debloater GUI",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation",
@@ -10944,7 +10867,7 @@
     },
     {
       "category": "Tutorials and Guides",
-      "line": 1199,
+      "line": 1195,
       "name": "Android App Permissions by IzzySoft",
       "sourceHost": "android.izzysoft.de",
       "sourceUrl": "https://android.izzysoft.de/applists/perms",
@@ -10952,7 +10875,7 @@
     },
     {
       "category": "Tutorials and Guides",
-      "line": 1200,
+      "line": 1196,
       "name": "Android Debloat List",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/MuntashirAkon/android-debloat-list",
@@ -10960,7 +10883,7 @@
     },
     {
       "category": "Tutorials and Guides",
-      "line": 1201,
+      "line": 1197,
       "name": "Open Android Projects",
       "sourceHost": "",
       "sourceUrl": "doc/OpenAndroidProjects.md",
@@ -10968,7 +10891,7 @@
     },
     {
       "category": "Tutorials and Guides",
-      "line": 1202,
+      "line": 1198,
       "name": "OTA on Rooted Device",
       "sourceHost": "",
       "sourceUrl": "doc/Install-Rooted-OTA.md",
@@ -10976,7 +10899,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1208,
+      "line": 1204,
       "name": "Awesome F-Droid Apps",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/moneytoo/awesome-fdroid",
@@ -10984,7 +10907,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1209,
+      "line": 1205,
       "name": "Awesome Shizuku Apps",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/timschneeb/awesome-shizuku",
@@ -10992,7 +10915,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1210,
+      "line": 1206,
       "name": "CellularPrivacy: Recommendations",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/CellularPrivacy/Android-IMSI-Catcher-Detector",
@@ -11000,7 +10923,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1211,
+      "line": 1207,
       "name": "F-Droid",
       "sourceHost": "f-droid.org",
       "sourceUrl": "https://f-droid.org",
@@ -11008,7 +10931,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1212,
+      "line": 1208,
       "name": "Fossdroid",
       "sourceHost": "fossdroid.com",
       "sourceUrl": "https://fossdroid.com",
@@ -11016,7 +10939,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1213,
+      "line": 1209,
       "name": "Guardian Project",
       "sourceHost": "guardianproject.info",
       "sourceUrl": "https://guardianproject.info",
@@ -11024,7 +10947,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1214,
+      "line": 1210,
       "name": "IzzyOnDroid F-Droid Repository",
       "sourceHost": "apt.izzysoft.de",
       "sourceUrl": "https://apt.izzysoft.de/fdroid",
@@ -11032,7 +10955,7 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1215,
+      "line": 1211,
       "name": "List of free and open-source Android applications",
       "sourceHost": "en.wikipedia.org",
       "sourceUrl": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_Android_applications",
@@ -11040,14 +10963,14 @@
     },
     {
       "category": "Getting more apps",
-      "line": 1216,
+      "line": 1212,
       "name": "OpenApk",
       "sourceHost": "github.com",
       "sourceUrl": "https://github.com/mobilenetworkltd/openapk",
       "storeLinks": []
     }
   ],
-  "entryCount": 779,
+  "entryCount": 775,
   "schemaVersion": 1,
   "source": "README.md"
 }

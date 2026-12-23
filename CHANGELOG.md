@@ -20,6 +20,10 @@
 - New entries now need at least six months of active development before they're listed.
 - Apps hosted on Codeberg and GitLab now show stars, forks and their latest release date, which only GitHub apps had before.
 - The catalog now records each repository's ID, so a link that starts leading to somebody else's project gets caught.
+- Reviewed the 18 apps that F-Droid or IzzyOnDroid flag for tracking or closed-source parts. Ten stay because you can turn the tracking off or the app needs it to work, and `contributor_check.py` lists the reason for each.
+- Removed Money Manager Ex, Odysee, SystemUI Tuner and Wikipedia, which collect usage data you can't turn off or only ship with a closed-source library.
+- Took the IzzyOnDroid button off ArchiveTune, Aves, NetGuard and Nova Video Player, because that build has closed-source parts or crash tracking. The last three keep their F-Droid button.
+- New entries are now checked for a repository that's at least six months old.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 

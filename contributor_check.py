@@ -5,6 +5,7 @@ from __future__ import annotations
 
 from argparse import ArgumentParser
 from dataclasses import dataclass
+from datetime import date, datetime, timezone
 import json
 import re
 import subprocess
@@ -13,11 +14,25 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 from catalog_check import AppEntry, README, parse_entries, validate_duplicate_packages
-from source_health import SourceTarget, classify
+from source_health import HealthResult, SourceTarget, classify_all, known_repository_ids
 
 
 TRUST_METADATA = Path("catalog-trust.json")
 BLOCKED_ANTI_FEATURES = {"KnownVuln", "NonFreeComp", "Tracking"}
+# Apps that stay listed after a manual review, by package ID. Each one covers only the anti-features named here.
+REVIEWED_ANTI_FEATURES = {
+    "ch.protonvpn.android": ({"Tracking"}, "usage statistics and crash reports can be turned off in settings"),
+    "com.aurora.store": ({"Tracking"}, "it can't list or update Google Play apps without asking Google's servers"),
+    "com.carriez.flutter_hbb": ({"Tracking"}, "setting your own server sends the data there instead of to RustDesk"),
+    "com.github.andreyasadchy.xtra": ({"Tracking"}, "the stream proxy can be turned off in settings"),
+    "com.nahnah.florid": ({"Tracking"}, "telemetry can be turned off in settings"),
+    "com.tailscale.ipn": ({"Tracking"}, "client logging can be turned off in settings"),
+    "dev.marchello.sharik": ({"Tracking"}, "it asks before tracking, and refusing works"),
+    "it.feio.android.omninotes.foss": ({"Tracking"}, "anonymous statistics and error reports can be turned off in settings"),
+    "net.osmand.plus": ({"Tracking"}, "the installation ID can be turned off in settings"),
+    "org.mozilla.fennec_fdroid": ({"Tracking"}, "the F-Droid build is compiled with Mozilla's telemetry off"),
+}
+MINIMUM_AGE_DAYS = 183
 
 
 @dataclass(frozen=True)
@@ -98,19 +113,29 @@ def check_metadata(entry: AppEntry, trust: dict[str, dict[str, object]]) -> list
 
         anti_features = package.get("antiFeatures")
         if isinstance(anti_features, list):
-            blocked = sorted(str(item) for item in anti_features if str(item) in BLOCKED_ANTI_FEATURES)
+            reviewed, reason = REVIEWED_ANTI_FEATURES.get(str(package_id), (set(), ""))
+            blocked = sorted(set(map(str, anti_features)) & BLOCKED_ANTI_FEATURES - reviewed)
             if blocked:
                 findings.append(
                     Finding("ERROR", entry.line_number, entry.name, f"{package_id} has blocked anti-features: {', '.join(blocked)}")
                 )
             elif anti_features:
+                note = f" (reviewed: {reason})" if reason else ""
+                names = ", ".join(map(str, anti_features))
                 findings.append(
-                    Finding("WARN", entry.line_number, entry.name, f"{package_id} has anti-features: {', '.join(map(str, anti_features))}")
+                    Finding("WARN", entry.line_number, entry.name, f"{package_id} has anti-features: {names}{note}")
                 )
     return findings
 
 
+def is_own_guide(entry: AppEntry) -> bool:
+    """The guides in doc/ are listed by their path in this repository."""
+    return entry.source_url.startswith("doc/") and Path(entry.source_url).is_file()
+
+
 def check_source_url(entry: AppEntry) -> list[Finding]:
+    if is_own_guide(entry):
+        return []
     parsed = urlparse(entry.source_url)
     if parsed.scheme not in {"http", "https"} or not parsed.netloc:
         return [Finding("ERROR", entry.line_number, entry.name, "source URL must be an absolute HTTP(S) URL")]
@@ -119,22 +144,45 @@ def check_source_url(entry: AppEntry) -> list[Finding]:
     return []
 
 
-def check_source_health(entry: AppEntry, timeout: float, stale_days: int) -> list[Finding]:
-    result = classify(SourceTarget(entry.source_url, (entry.name,), (entry.line_number,)), timeout, stale_days)
-    if result.status in {"archived", "missing", "moved"}:
-        return [Finding("ERROR", entry.line_number, entry.name, f"source is {result.status}: {result.detail}")]
-    if result.status in {"rate-limited", "stale"}:
-        return [Finding("WARN", entry.line_number, entry.name, f"source is {result.status}: {result.detail}")]
+def check_age(entry: AppEntry, created: str | None) -> list[Finding]:
+    if created is None:
+        message = "no repository creation date found; check the six-month rule by hand"
+        return [Finding("WARN", entry.line_number, entry.name, message)]
+    if (datetime.now(timezone.utc).date() - date.fromisoformat(created)).days >= MINIMUM_AGE_DAYS:
+        return []
+    message = f"repository was created on {created}, less than six months ago; if the project moved there, link its older home in the pull request"
+    return [Finding("ERROR", entry.line_number, entry.name, message)]
+
+
+def check_source_health(entry: AppEntry, result: HealthResult) -> list[Finding]:
+    message = f"source is {result.status}: {result.detail}"
+    if result.status in {"archived", "missing", "moved", "replaced"}:
+        return [Finding("ERROR", entry.line_number, entry.name, message)]
+    if result.status in {"rate-limited", "stale", "unreachable"}:
+        return [Finding("WARN", entry.line_number, entry.name, message)]
     return []
+
+
+def source_results(entries: list[AppEntry], timeout: float, stale_days: int) -> dict[str, HealthResult]:
+    known_ids = known_repository_ids()
+    targets = {
+        entry.source_url: SourceTarget(entry.source_url, (entry.name,), (entry.line_number,), known_ids.get(entry.source_url))
+        for entry in entries
+        if urlparse(entry.source_url).scheme in {"http", "https"}
+    }
+    return {result.url: result for result in classify_all(list(targets.values()), timeout, stale_days)}
 
 
 def check_entries(entries: list[AppEntry], trust: dict[str, dict[str, object]], skip_network: bool, timeout: float, stale_days: int) -> list[Finding]:
     findings: list[Finding] = []
+    results = {} if skip_network else source_results(entries, timeout, stale_days)
     for entry in entries:
         findings.extend(check_source_url(entry))
         findings.extend(check_metadata(entry, trust))
-        if not skip_network:
-            findings.extend(check_source_health(entry, timeout, stale_days))
+        result = results.get(entry.source_url)
+        if result is not None:
+            findings.extend(check_source_health(entry, result))
+            findings.extend(check_age(entry, result.created))
     return findings
 
 
@@ -168,4 +216,6 @@ def main() -> int:
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     raise SystemExit(main())

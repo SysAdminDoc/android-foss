@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-GPLv3-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android-3ddc84.svg)](https://www.android.com/)
 
-Browse 779 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
+Browse 775 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
 
 [**Browse the live catalog**](https://sysadmindoc.github.io/android-foss/) · [Read how the evidence works](#how-to-read-the-catalog) · [Contribute an app](CONTRIBUTING.md)
 
@@ -299,7 +299,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Infinity for Reddit**](https://github.com/Docile-Alligator/Infinity-For-Reddit)
 * [**Jerboa**](https://github.com/LemmyNet/jerboa) <sup>**[[F-Droid](https://f-droid.org/packages/com.jerboa)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.jerboa)]**</sup>
 * [**OctoDroid**](https://github.com/slapperwan/gh4a) <sup>**[[F-Droid](https://f-droid.org/packages/com.gh4a)]**</sup>
-* [**Odysee**](https://github.com/OdyseeTeam/odysee-android-floss) <sup>**[[F-Droid](https://f-droid.org/packages/com.odysee.floss)]**</sup>
 * [**PixelDroid**](https://gitlab.shinice.net/pixeldroid/PixelDroid) <sup>**[[F-Droid](https://f-droid.org/packages/org.pixeldroid.app)]**</sup>
 * [**RedReader**](https://github.com/QuantumBadger/RedReader) <sup>**[[F-Droid](https://f-droid.org/packages/org.quantumbadger.redreader)]**</sup>
 * [**Squawker**](https://github.com/j-fbriere/squawker) <sup>**[[F-Droid](https://f-droid.org/packages/org.ca.squawker)]**</sup>
@@ -440,7 +439,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Currencies**](https://github.com/sal0max/currencies) <sup>**[[F-Droid](https://f-droid.org/packages/de.salomax.currencies)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/de.salomax.currencies)]**</sup>
 * [**Gem Wallet**](https://github.com/gemwalletcom/wallet) <sup>**[[F-Droid](https://f-droid.org/packages/com.gemwallet.android)]**</sup>
 * [**GreenStash**](https://github.com/Pool-Of-Tears/GreenStash) <sup>**[[F-Droid](https://f-droid.org/packages/com.starry.greenstash)]**</sup>
-* [**Money Manager Ex**](https://github.com/moneymanagerex/android-money-manager-ex) <sup>**[[F-Droid](https://f-droid.org/packages/com.money.manager.ex)]**</sup>
 * [**My Expenses**](https://github.com/mtotschnig/MyExpenses) <sup>**[[F-Droid](https://f-droid.org/packages/org.totschnig.myexpenses)]**</sup>
 * [**Oinkoin**](https://github.com/emavgl/oinkoin) <sup>**[[F-Droid](https://f-droid.org/packages/com.github.emavgl.piggybankpro)]**</sup>
 * [**Recurring Expense Tracker**](https://github.com/DennisBauer/RecurringExpenseTracker) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/de.dbauer.expensetracker)]**</sup>
@@ -452,7 +450,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**De1984**](https://github.com/dorumrr/de1984) <sup>**[[F-Droid](https://f-droid.org/packages/io.github.dorumrr.de1984)]**</sup>
 * [**Karma Firewall**](https://github.com/StarGW-net/karma-firewall) <sup>**[[F-Droid](https://f-droid.org/packages/net.stargw.fok)]**</sup>
 * [**LANShield**](https://github.com/DistriNet/LANShield) <sup>**[[F-Droid](https://f-droid.org/packages/org.distrinet.lanshield)]**</sup>
-* [**NetGuard**](https://github.com/M66B/NetGuard) <sup>**[[F-Droid](https://f-droid.org/packages/eu.faircode.netguard)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/eu.faircode.netguard)]**</sup>
+* [**NetGuard**](https://github.com/M66B/NetGuard) <sup>**[[F-Droid](https://f-droid.org/packages/eu.faircode.netguard)]**</sup>
 * [**Rethink DNS + Firewall**](https://github.com/celzero/rethink-app) <sup>**[[F-Droid](https://f-droid.org/packages/com.celzero.bravedns)]**</sup>
 
 ### • Flashcard
@@ -504,7 +502,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ### • Image Viewer & Gallery
 
-* [**Aves**](https://github.com/deckerst/aves) <sup>**[[F-Droid](https://f-droid.org/packages/deckers.thibault.aves.libre)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/deckers.thibault.aves)]**</sup>
+* [**Aves**](https://github.com/deckerst/aves) <sup>**[[F-Droid](https://f-droid.org/packages/deckers.thibault.aves.libre)]**</sup>
 * [**Ente Photos**](https://github.com/ente/ente) <sup>**[[F-Droid](https://f-droid.org/packages/io.ente.photos.fdroid)]**</sup>
 * [**Fossify Gallery**](https://github.com/FossifyOrg/Gallery) <sup>**[[F-Droid](https://f-droid.org/packages/org.fossify.gallery)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.fossify.gallery)]**</sup>
 * [**Immich**](https://github.com/immich-app/immich) <sup>**[[F-Droid](https://f-droid.org/packages/app.alextran.immich)]**</sup>
@@ -685,7 +683,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ### • Music & Radio Streaming Player
 
-* [**ArchiveTune**](https://github.com/rukamori/ArchiveTune) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/moe.koiverse.archivetune)]**</sup>
+* [**ArchiveTune**](https://github.com/rukamori/ArchiveTune)
 * [**Bloomee**](https://github.com/HemantKArya/BloomeeTunes) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/ls.bloomee.musicplayer)]**</sup>
 * [**Deutsia Radio**](https://github.com/deutsia/deutsia-radio) <sup>**[[F-Droid](https://f-droid.org/packages/com.opensource.i2pradio)]**</sup>
 * [**Echo Music**](https://github.com/EchoMusicApp/Echo-Music)
@@ -830,7 +828,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**PSLab**](https://github.com/fossasia/pslab-app) <sup>**[[F-Droid](https://f-droid.org/packages/io.pslab)]**</sup>
 * [**Sky Map**](https://github.com/sky-map-team/stardroid) <sup>**[[F-Droid](https://f-droid.org/packages/com.google.android.stardroid)]**</sup>
 * [**Snow**](https://github.com/sahej-dev/Snow) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.sahej.snow)]**</sup>
-* [**Wikipedia**](https://github.com/wikimedia/apps-android-wikipedia) <sup>**[[F-Droid](https://f-droid.org/packages/org.wikipedia)]**</sup>
 
 ### • SMS
 
@@ -894,7 +891,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Permission Pilot**](https://github.com/d4rken-org/permission-pilot) <sup>**[[F-Droid](https://f-droid.org/packages/eu.darken.myperm)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/eu.darken.myperm)]**</sup>
 * [**ReVanced Manager**](https://github.com/ReVanced/revanced-manager)
 * [**SuperFreezZ**](https://gitlab.com/SuperFreezZ/SuperFreezZ) <sup>**[[F-Droid](https://f-droid.org/packages/superfreeze.tool.android)]**</sup>
-* [**SystemUI Tuner**](https://github.com/zacharee/Tweaker) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.zacharee1.systemuituner)]**</sup>
 * [**TaskManager**](https://github.com/RohitKushvaha01/TaskManager) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.rk.taskmanager)]**</sup>
 * [**Treble Info**](https://gitlab.com/TrebleInfo/TrebleInfo) <sup>**[[F-Droid](https://f-droid.org/packages/tk.hack5.treblecheck)]**</sup>
 * [**Universal Installer**](https://github.com/pass-with-high-score/universal-installer) <sup>**[[F-Droid](https://f-droid.org/packages/app.pwhs.universalinstaller)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/app.pwhs.universalinstaller)]**</sup>
@@ -1001,7 +997,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**mpv for Android**](https://github.com/mpv-android/mpv-android) <sup>**[[F-Droid](https://f-droid.org/packages/is.xyz.mpv)]**</sup>
 * [**mpvExtended**](https://github.com/marlboro-advance/mpvex) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/app.marlboroadvance.mpvex)]**</sup>
 * [**Next Player**](https://github.com/anilbeesetti/nextplayer) <sup>**[[F-Droid](https://f-droid.org/packages/dev.anilbeesetti.nextplayer)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/dev.anilbeesetti.nextplayer)]**</sup>
-* [**Nova Video Player**](https://github.com/nova-video-player/aos-AVP) <sup>**[[F-Droid](https://f-droid.org/packages/org.courville.nova)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.courville.nova)]**</sup>
+* [**Nova Video Player**](https://github.com/nova-video-player/aos-AVP) <sup>**[[F-Droid](https://f-droid.org/packages/org.courville.nova)]**</sup>
 * [**VLC**](https://www.videolan.org/vlc/download-android.html) <sup>**[[F-Droid](https://f-droid.org/packages/org.videolan.vlc)]**</sup>
 
 ### • VPN

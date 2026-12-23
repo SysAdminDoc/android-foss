@@ -21,7 +21,7 @@ Entries are sorted alphabetically.
 If a package is available on [**F-Droid**](https://f-droid.org/), link it using the `https://f-droid.org/packages/<App ID>` URL.
 If it isn't listed yet, consider suggesting an F-Droid submission to the project's developers.
 
-Link [**IzzyOnDroid**](https://apt.izzysoft.de/fdroid/) packages using `https://apt.izzysoft.de/packages/<App ID>` only when they aren't marked with *NonFreeComp*.
+Link [**IzzyOnDroid**](https://apt.izzysoft.de/fdroid/) packages using `https://apt.izzysoft.de/packages/<App ID>` only when they aren't marked with *NonFreeComp* or *Tracking*.
 
 If the package is available on both, link F-Droid first, IzzyOnDroid second.
 
@@ -36,8 +36,16 @@ developer-verification status. This helps users in regions where certified Andro
 devices enforce developer verification starting September 30, 2026.
 
 Before submitting README catalog changes, run `python contributor_check.py`. It checks
-changed entries for source URL shape, metadata evidence, blocked anti-features, and
-source health without requiring maintainers to inspect every field manually.
+changed entries for source URL shape, metadata evidence, blocked anti-features, source
+health, and repository age without requiring maintainers to inspect every field manually.
+
+The six-month rule goes by the date the repository was created. If a project is older than
+its current repository, say where it lived before in the pull request.
+
+An app marked *Tracking*, *NonFreeComp*, or *KnownVuln* fails the check. A few apps stay
+listed after a manual review, mostly because the tracking can be turned off. Each one is in
+`REVIEWED_ANTI_FEATURES` in `contributor_check.py` with the reason. To propose another,
+add it there and explain how a user avoids the problem.
 
 *Examples:*
 

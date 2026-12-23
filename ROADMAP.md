@@ -38,21 +38,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Acceptance: permissions capped below Android 13 aren't counted; notifications and legacy storage alone don't trigger the warning; each card can show the plain names of its permissions and anti-features by mouse, touch and keyboard.
   Complexity: M
 
-- [ ] P1 — Settle the 19 listed apps that carry a blocked anti-feature
-  Why: `contributor_check.py` rejects Tracking and NonFreeComp on new edits while 19 existing entries have them.
-  Evidence: measured: Aurora Store, Florid, Fennec, Odysee, Sharik, Money Manager Ex, NetGuard, Aves, OsmAnd~, Xtra, RustDesk, ArchiveTune, Omni-Notes, AirGuard, Wikipedia, SystemUI Tuner, Nova Video Player, ProtonVPN, Tailscale; `CONTRIBUTING.md` criteria 3 and 4
-  Recommend: keep each app that passes a manual review in a short exceptions list with a one-line reason, because the label also covers behavior a user can turn off and removing all 19 would drop well-known privacy tools. Remove any app that fails the review. If exceptions aren't wanted, remove all 19.
-  Touches: `contributor_check.py`, `test_contributor_check.py`, `README.md`, `CONTRIBUTING.md`
-  Acceptance: `python contributor_check.py --all --skip-network` reports zero errors, and each exception has a written reason.
-  Complexity: M
-
-- [ ] P1 — Check the six-month age rule automatically
-  Why: the rule is written down but every submission is checked by hand.
-  Evidence: offa/android-foss #787, where the maintainer asked for automation; `CONTRIBUTING.md` criterion 9
-  Touches: `contributor_check.py`, `test_contributor_check.py`, `CONTRIBUTING.md`
-  Acceptance: a changed entry whose GitHub, GitLab or Codeberg repository is under six months old gets an error with its creation date; a host with no date gets a warning.
-  Complexity: M
-
 - [ ] P1 — Fix store-button contrast in the light theme
   Why: the button text is harder to read than the accessibility minimum allows.
   Evidence: measured, 4.09:1 on 33 elements with axe-core 4.14.1; WCAG 1.4.3 requires 4.5:1. White text on the same color measures 4.66:1.
