@@ -31,6 +31,10 @@ API_ROOTS = {
 # The repository isn't public any more: not found, gone, or taken down.
 GONE_CODES = {404, 410, 451}
 NETWORK_ERRORS = (OSError, HTTPException)
+# What reading a reply raises when it isn't shaped the way the API documents.
+UNREADABLE = (AttributeError, LookupError, TypeError, ValueError)
+# Every public repository has these. Without them the reply was cut short.
+REQUIRED = ("repositoryId", "archived", "stars", "forks", "sourceCreated", "sourceUpdated")
 LONGEST_WAIT = 90
 GITHUB_GRAPHQL = "https://api.github.com/graphql"
 GITHUB_BATCH = 25
@@ -201,7 +205,7 @@ def gitlab_details(repos: list[SourceRepo], timeout: float) -> dict[str, dict[st
         nodes = {node["fullPath"].casefold(): node for node in reply["data"]["projects"]["nodes"]}
         records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
         return {url: gitlab_record(node) for url, node in records.items() if node}
-    except (AttributeError, KeyError, TypeError) as error:
+    except UNREADABLE as error:
         raise ValueError(f"GitLab sent an unreadable reply: {str(reply)[:200]}") from error
 
 
@@ -301,15 +305,18 @@ def fetch_repo_metadata(
             raise details
         if details is None:
             details = repo_details(repo, token, timeout)
+        absent = [field for field in REQUIRED if details[field] is None]
+        if absent:
+            raise ValueError(f"the reply had no {', '.join(absent)}")
         if known_id is not None and details["repositoryId"] != known_id:
             # The old ID stays on record, so this is reported every time until someone checks the link.
             return empty, f"replaced: repository ID was {known_id}, is now {details['repositoryId']}"
         release = {} if "latestReleaseTag" in details else latest_release(repo, token, timeout)
     except RepoMissing as error:
         return empty, f"missing: {error}"
-    except (*NETWORK_ERRORS, ValueError) as error:
+    except (*NETWORK_ERRORS, *UNREADABLE) as error:
         # A rate limit or an outage says nothing about the repository, so the last good record stays.
-        return previous or empty, f"unchecked: {error}"
+        return previous or empty, f"unchecked: {type(error).__name__}: {error}"
     found = {**details, **release, "available": True}
     record = {key: found.get(key, value) for key, value in empty.items()}
     return record, "archived" if record["archived"] else None
@@ -352,7 +359,7 @@ def batch_details(
         for future in as_completed(futures):
             try:
                 found.update(future.result())
-            except (*NETWORK_ERRORS, ValueError) as error:
+            except (*NETWORK_ERRORS, *UNREADABLE) as error:
                 limited = rate_limited(error)
                 print(f"batch request failed{'' if limited else ', asking one by one'}: {error}", file=sys.stderr)
                 if limited:

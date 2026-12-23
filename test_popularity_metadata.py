@@ -117,6 +117,28 @@ class PopularityMetadataTests(unittest.TestCase):
             with patch("popularity_metadata.request_json", return_value=(200, reply)), patch("builtins.print"):
                 self.assertEqual({}, batch_details([repo], None, 1.0))
 
+    def test_reply_cut_short_is_reported_and_keeps_the_last_good_record(self) -> None:
+        previous = {"repositoryId": 12, "stars": 99, "available": True}
+        project = {"id": "gid://gitlab/Project/12", "fullPath": "group/app"}
+        gitlab = [{"data": {"projects": {"nodes": [node]}}} for node in (project, {**project, "id": "5"}, {**project, "id": ""})]
+        replies = {
+            "https://gitlab.com/group/app": gitlab,
+            "https://codeberg.org/group/app": [{"id": 12}, [], None, "busy"],
+            GITHUB_URL: [{"id": 12}, [], None, "busy"],
+        }
+        for url, bodies in replies.items():
+            for body in bodies:
+                with (
+                    self.subTest(url=url, body=body),
+                    patch("popularity_metadata.github_token", return_value="token"),
+                    patch("popularity_metadata.load_repos", return_value=[source_repo(url)]),
+                    patch("popularity_metadata.request_json", return_value=(200, body)),
+                    patch("builtins.print"),
+                ):
+                    metadata, problems = build_metadata(None, 1, 1.0, {url: previous})
+                    self.assertTrue(problems[url].startswith("unchecked"), problems)
+                    self.assertEqual(previous, metadata["sources"][url])
+
     def test_missing_github_cli_means_signed_out(self) -> None:
         with patch("popularity_metadata.subprocess.run", side_effect=FileNotFoundError):
             self.assertIsNone(github_token())
