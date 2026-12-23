@@ -2,6 +2,8 @@
 
 Date: 2026-12-22 — replaces all prior research.
 
+The findings below describe the site before the work they led to. All of that work was finished the same day and is listed under Unreleased in `CHANGELOG.md`.
+
 Confidence labels: **Verified** (measured here or read on the cited page), **Likely** (follows from verified facts), **Assumption**, **Needs live validation**.
 
 ## Executive Summary
