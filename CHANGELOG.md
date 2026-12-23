@@ -27,6 +27,7 @@
 - Fixed the whole app list disappearing when the store details or the star counts failed to load. The apps now stay, with a note saying what's missing.
 - Fixed the page getting stuck on "Loading" in browsers that block site storage.
 - Fixed the page breaking for a few minutes after an update, when the browser ran the new page with an old script.
+- Opening the page no longer deletes the offline copies of other sites hosted at the same address.
 - Made the store buttons and small gray text easier to read in the light theme.
 - Screen readers now hear which app each source and store link belongs to.
 - App cards now show the store's own summary, and search looks inside it, so "shopping" finds shopping lists whatever they're called. Search also ignores accents and word order.

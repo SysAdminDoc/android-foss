@@ -166,6 +166,18 @@ class LoadingTests(PageTest):
         self.assertEqual(len(CATALOG), self.count())
         self.assertTrue(self.names())
 
+    def test_numbers_in_place_of_text_never_hide_the_list(self) -> None:
+        fields = ("name", "category", "sourceHost", "sourceUrl", "added")
+        broken = [{**entry, field: 5} for entry, field in zip(CATALOG, fields)]
+        self.serve("catalog.json", {"entries": [*broken, *CATALOG[len(fields):]]})
+        dates = ({"sourcePushed": 5}, {"sourceUpdated": 5, "sourcePushed": None})
+        self.serve("catalog-popularity.json", {"sources": {entry["sourceUrl"]: date for entry, date in zip(CATALOG, dates)}})
+        for order in ("name", "category", "updated", "added", "stars"):
+            with self.subTest(order=order):
+                self.open(f"?sort={order}")
+                self.assertEqual(len(CATALOG), self.count())
+                self.assertTrue(self.names())
+
     def test_values_of_the_wrong_kind_only_cost_their_own_app(self) -> None:
         source = {"name": "Odd", "category": "Tools", "sourceHost": "example.test", "sourceUrl": "https://example.test/odd", "storeLinks": []}
         store = {"store": "F-Droid", "packageId": "org.odd", "url": "https://example.test"}
@@ -246,11 +258,13 @@ class OfflineTests(PageTest):
     def test_copies_stored_by_the_released_version_are_cleared(self) -> None:
         self.page.evaluate("""async () => {
             await (await caches.open('android-foss-v0.0.16')).put('?q=old', new Response('old'));
+            await (await caches.open('another-site-v1')).put('?q=theirs', new Response('theirs'));
             await (await navigator.serviceWorker.ready).unregister();
         }""")
         self.start_worker()
         self.page.wait_for_timeout(200)
         self.assertNotIn("?q=old", self.cached_addresses())
+        self.assertIn("?q=theirs", self.cached_addresses())
 
     def test_scripts_are_checked_for_updates_on_every_visit(self) -> None:
         PagesHandler.asked.clear()

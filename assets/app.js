@@ -109,7 +109,7 @@
 
 	function daysSince(value) {
 		if (!value) return null;
-		const parsed = Date.parse(`${value.slice(0, 10)}T00:00:00Z`);
+		const parsed = Date.parse(`${String(value).slice(0, 10)}T00:00:00Z`);
 		if (Number.isNaN(parsed)) return null;
 		return Math.max(0, Math.floor((Date.now() - parsed) / 86400000));
 	}
@@ -186,8 +186,11 @@
 
 		return {
 			...entry,
+			name: String(entry.name),
+			category: String(entry.category),
+			sourceHost: String(entry.sourceHost || ''),
 			index,
-			categoryLabel: categoryLabel(entry.category),
+			categoryLabel: String(categoryLabel(entry.category)),
 			stores,
 			packageIds,
 			packages,

@@ -1,5 +1,6 @@
 // Changing this name clears everything the previous worker stored, old script versions included.
 const CACHE_NAME = 'android-foss-v0.0.16-3';
+const CACHE_PREFIX = 'android-foss-';
 const HOME = new URL('./', self.location).href;
 const CORE_ASSETS = [
 	'./',
@@ -57,7 +58,8 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
 	event.waitUntil(
 		caches.keys()
-			.then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))))
+			// Other sites on this address keep their copies in the same place.
+			.then(keys => Promise.all(keys.filter(key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME).map(key => caches.delete(key))))
 			.then(() => self.clients.claim())
 	);
 });
