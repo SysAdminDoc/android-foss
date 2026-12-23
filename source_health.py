@@ -23,6 +23,7 @@ from popularity_metadata import (
     SourceRepo,
     batch_details,
     date_only,
+    error_message,
     github_token,
     load_previous,
     rate_limited,
@@ -123,7 +124,7 @@ def classify_error(target: SourceTarget, error: Exception, service: str) -> Heal
         return HealthResult(target.url, "unreachable", f"{service} request failed: {error}", target.names, target.lines)
     if rate_limited(error):
         status = "rate-limited"
-    elif error.code in GONE_CODES or (error.code == 403 and service == "GitHub API"):
+    elif error.code in GONE_CODES or (error.code == 403 and "access blocked" in error_message(error).lower()):
         status = "missing"
     else:
         status = "unreachable"

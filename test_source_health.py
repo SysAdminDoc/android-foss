@@ -4,6 +4,8 @@
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+from io import BytesIO
+import json
 import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
@@ -111,7 +113,13 @@ class SourceHealthTests(unittest.TestCase):
             self.assertEqual(expected, opened.call_args.args[0].get_header("Authorization"))
 
     def test_outages_and_rate_limits_are_not_missing(self) -> None:
+        def refused(message: str) -> HTTPError:
+            return HTTPError("", 403, "Forbidden", {"X-RateLimit-Remaining": "4990"}, BytesIO(json.dumps({"message": message}).encode()))
+
         cases = {
+            refused("You have exceeded a secondary rate limit."): "rate-limited",
+            refused("Repository access blocked"): "missing",
+            refused("Something else"): "unreachable",
             HTTPError("", 403, "Forbidden", {"X-RateLimit-Remaining": "0"}, None): "rate-limited",
             HTTPError("", 403, "Forbidden", {"Retry-After": "600"}, None): "rate-limited",
             HTTPError("", 451, "Unavailable", {}, None): "missing",

@@ -70,7 +70,11 @@ class RepoMissing(Exception):
 
 
 def github_token() -> str | None:
-    result = subprocess.run(["gh", "auth", "token"], check=False, capture_output=True, text=True)
+    """The GitHub CLI's token, or None to carry on signed out when the CLI isn't there or isn't signed in."""
+    try:
+        result = subprocess.run(["gh", "auth", "token"], check=False, capture_output=True, text=True)
+    except OSError:
+        return None
     if result.returncode != 0:
         return None
     token = result.stdout.strip()
@@ -90,10 +94,24 @@ def source_repo(source_url: str) -> SourceRepo | None:
     return SourceRepo(source_url, host, name)
 
 
+def error_message(error: HTTPError) -> str:
+    """What the API said went wrong. The reply can only be read once, so it's kept on the error."""
+    if not hasattr(error, "api_message"):
+        try:
+            reply = json.loads(error.read()) if error.fp else {}
+        except NETWORK_ERRORS + (ValueError,):
+            reply = {}
+        error.api_message = str(reply.get("message") or "") if isinstance(reply, dict) else ""
+    return error.api_message
+
+
 def rate_limited(error: Exception) -> bool:
     if not isinstance(error, HTTPError) or error.code not in {403, 429}:
         return False
-    return error.code == 429 or error.headers.get("X-RateLimit-Remaining") == "0" or "Retry-After" in error.headers
+    if error.code == 429 or error.headers.get("X-RateLimit-Remaining") == "0" or "Retry-After" in error.headers:
+        return True
+    # GitHub's burst limit can answer 403 with hourly requests to spare, and only the message says so.
+    return "rate limit" in error_message(error).lower()
 
 
 def retry_delay(error: Exception) -> float | None:
@@ -179,9 +197,10 @@ def gitlab_details(repos: list[SourceRepo], timeout: float) -> dict[str, dict[st
     """Records for up to GITLAB_BATCH projects by source URL. One GitLab doesn't return is left out."""
     query = {"query": GITLAB_QUERY, "variables": {"paths": [repo.api_name for repo in repos]}}
     _, reply = request_json(API_ROOTS["gitlab.com"], None, timeout, query)
-    if not reply.get("data"):
+    projects = (reply.get("data") or {}).get("projects")
+    if not projects:
         raise ValueError(f"GitLab returned no data: {reply.get('errors')}")
-    nodes = {node["fullPath"].casefold(): node for node in reply["data"]["projects"]["nodes"]}
+    nodes = {node["fullPath"].casefold(): node for node in projects["nodes"]}
     records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
     return {url: gitlab_record(node) for url, node in records.items() if node}
 

@@ -14,6 +14,7 @@ from popularity_metadata import (
     build_metadata,
     date_only,
     fetch_repo_metadata,
+    github_token,
     latest_release,
     repo_details,
     send_twice,
@@ -108,6 +109,16 @@ class PopularityMetadataTests(unittest.TestCase):
         record = found["https://gitlab.com/group/app"]
         self.assertEqual((12, "v2", "2026-03-04"), (record["repositoryId"], record["latestReleaseTag"], record["latestReleaseDate"]))
         self.assertTrue(record["releaseHasApk"])
+
+    def test_batch_without_projects_falls_back_to_single_requests(self) -> None:
+        repo = source_repo("https://gitlab.com/group/app")
+        for reply in ({"data": {"projects": None}, "errors": ["timeout"]}, {"data": None}):
+            with patch("popularity_metadata.request_json", return_value=(200, reply)), patch("builtins.print"):
+                self.assertEqual({}, batch_details([repo], None, 1.0))
+
+    def test_missing_github_cli_means_signed_out(self) -> None:
+        with patch("popularity_metadata.subprocess.run", side_effect=FileNotFoundError):
+            self.assertIsNone(github_token())
 
     def test_release_without_an_apk_is_not_an_android_download(self) -> None:
         release = {"tag_name": "v3", "assets": [{"name": "tool.jar"}, {"name": "tool.apk.sig"}]}
