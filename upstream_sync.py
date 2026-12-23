@@ -13,6 +13,7 @@ from catalog_dates import app_identities, index_by_identity, look_up
 
 UPSTREAM_URL = "https://github.com/offa/android-foss.git"
 UPSTREAM = "upstream/master"
+STORES = ("F-Droid", "IzzyOnDroid")
 
 
 def git(*arguments: str) -> str:
@@ -28,16 +29,19 @@ def counterparts(entries: list[AppEntry], others: list[AppEntry]) -> list[AppEnt
 
 
 def details(entry: AppEntry) -> dict[str, str]:
+    """Each store counts on its own, so a dead link dropped here doesn't hide a change to the other one."""
+    packages = {store: [link.package_id for link in entry.store_links if link.store == store] for store in STORES}
     return {
         "name": entry.name,
         "source": entry.source_url,
-        "stores": ", ".join(f"{link.store} {link.package_id}" for link in entry.store_links) or "none",
+        **{store: ", ".join(found) or "none" for store, found in packages.items()},
     }
 
 
-def differences(old: AppEntry, new: AppEntry) -> list[str]:
+def differences(old: AppEntry, new: AppEntry) -> dict[str, str]:
+    """The fields upstream changed, with their new values."""
     before, after = details(old), details(new)
-    return [f"{field} {before[field]} -> {after[field]}" for field in before if before[field] != after[field]]
+    return {field: after[field] for field in before if before[field] != after[field]}
 
 
 def compare(base_text: str, upstream_text: str, fork_text: str) -> dict[str, list[str]]:
@@ -53,8 +57,11 @@ def compare(base_text: str, upstream_text: str, fork_text: str) -> dict[str, lis
             report["Left out here on purpose"].append(new.name)
         changes = differences(old, new)
         if changes:
-            status = "left out here on purpose" if not here else "already the same here" if not differences(here, new) else "NOT APPLIED"
-            report["Changed upstream"].append(f"{new.name}: {'; '.join(changes)}: {status}")
+            before, ours = details(old), details(here) if here else {}
+            waiting = [field for field, value in changes.items() if ours.get(field) != value]
+            status = "left out here on purpose" if not here else f"NOT APPLIED ({', '.join(waiting)})" if waiting else "already the same here"
+            shown = "; ".join(f"{field} {before[field]} -> {value}" for field, value in changes.items())
+            report["Changed upstream"].append(f"{new.name}: {shown}: {status}")
 
     for old, new, here in zip(base, counterparts(base, upstream), counterparts(base, fork)):
         if not new:

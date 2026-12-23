@@ -18,11 +18,11 @@ Identity = tuple[str, str]
 
 
 def app_identities(name: str, source: str, packages: list[str]) -> list[Identity]:
-    """The ways to recognize an app after a rename or a move, most reliable first."""
+    """The ways to recognize an app after a rename or a move, most reliable first. "A: B" and "A - B" are one name."""
     return [
         *(("package", package) for package in packages),
         ("source", source.rstrip("/").casefold()),
-        ("name", name.casefold()),
+        ("name", re.sub(r"[\s:\u2013\u2014-]+", " ", name.casefold())),
     ]
 
 
