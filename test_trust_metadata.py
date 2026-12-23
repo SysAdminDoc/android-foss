@@ -7,7 +7,15 @@ import unittest
 
 from catalog_check import AppEntry, StoreLink
 from contributor_check import trust_packages
-from trust_metadata import RepoIndex, build_catalog, manifest_permissions, missing_packages, normalize_index, package_metadata
+from trust_metadata import (
+    RepoIndex,
+    build_catalog,
+    manifest_permissions,
+    missing_packages,
+    normalize_index,
+    offered_version,
+    package_metadata,
+)
 
 
 class TrustMetadataTests(unittest.TestCase):
@@ -20,6 +28,7 @@ class TrustMetadataTests(unittest.TestCase):
                     "license": "GPL-3.0-only",
                     "lastUpdated": 1780528236000,
                     "antiFeatures": ["NonFreeNet"],
+                    "suggestedVersionCode": "5",
                     "sourceCode": "https://example.test/source",
                     "localized": {
                         "de": {"summary": "Beispiel"},
@@ -47,8 +56,17 @@ class TrustMetadataTests(unittest.TestCase):
                             ["android.permission.READ_EXTERNAL_STORAGE", 33],
                             ["android.permission.ACCESS_FINE_LOCATION", 32],
                             ["android.permission.WRITE_EXTERNAL_STORAGE", 28],
+                            ["android.permission.health.READ_STEPS", None],
+                            ["org.example.app.INTERNAL", None],
                         ],
                         "uses-permission-sdk-23": [["android.permission.CAMERA", None]],
+                    },
+                    {
+                        # A test build that the store doesn't offer.
+                        "packageName": "org.example.app",
+                        "versionCode": 6,
+                        "minSdkVersion": 34,
+                        "uses-permission": [["android.permission.RECORD_AUDIO", None]],
                     },
                 ]
             },
@@ -67,11 +85,11 @@ class TrustMetadataTests(unittest.TestCase):
 
         self.assertEqual(["KnownVuln", "NonFreeNet"], package["antiFeatures"])
         # Permissions capped below Android 13 (API 33) are never granted there, so they don't count.
-        self.assertEqual(4, package["permissionCount"])
-        self.assertEqual(["android.permission.CAMERA"], package["sensitivePermissions"])
+        self.assertEqual(6, package["permissionCount"])
+        self.assertEqual(["android.permission.CAMERA", "android.permission.health.READ_STEPS"], package["sensitivePermissions"])
         self.assertEqual(
-            ["android.permission.POST_NOTIFICATIONS", "android.permission.READ_EXTERNAL_STORAGE"],
-            package["routinePermissions"],
+            ["android.permission.INTERNET", "android.permission.POST_NOTIFICATIONS", "android.permission.READ_EXTERNAL_STORAGE"],
+            package["otherPermissions"],
         )
         self.assertEqual(26, package["minSdk"])
         self.assertEqual({"en": "An example app", "es": "Una app de ejemplo"}, package["summary"])
@@ -114,6 +132,15 @@ class TrustMetadataTests(unittest.TestCase):
         )
 
         self.assertEqual([entry.store_links[1]], missing_packages([entry], fdroid, izzy))
+
+    def test_store_version_wins_over_a_test_build(self) -> None:
+        old, new = {"versionCode": 3}, {"versionCode": 9}
+        self.assertEqual(old, offered_version({"suggestedVersionCode": "3"}, [new, old]))
+        self.assertEqual(old, offered_version({}, [{**new, "releaseChannels": ["Beta"]}, old]))
+        # A store can suggest a version it hasn't built yet, or name one that's gone. The closest one counts then.
+        self.assertEqual(new, offered_version({"suggestedVersionCode": "12"}, [new, old]))
+        self.assertEqual(new, offered_version({"suggestedVersionCode": "2"}, [new, old]))
+        self.assertIsNone(offered_version({}, []))
 
     def test_v2_index_metadata_is_supported(self) -> None:
         data = {

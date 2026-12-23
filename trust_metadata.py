@@ -23,36 +23,51 @@ IZZY_INDEX = "https://apt.izzysoft.de/fdroid/repo/index-v1.json"
 OUTPUT = Path("catalog-trust.json")
 USER_AGENT = "android-foss-trust-metadata/0.1"
 
+# Permissions that open personal data, cost money or reach into other apps. Android asks for most of them at run time,
+# and the rest need a special setting, root or a computer. Everything else an app asks for is named without a warning.
 SENSITIVE_PERMISSIONS = {
     "android.permission.ACCESS_BACKGROUND_LOCATION",
     "android.permission.ACCESS_COARSE_LOCATION",
     "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_MEDIA_LOCATION",
+    "android.permission.ACCESS_SUPERUSER",
+    "android.permission.ACTIVITY_RECOGNITION",
+    "android.permission.ANSWER_PHONE_CALLS",
+    "android.permission.BODY_SENSORS",
+    "android.permission.BODY_SENSORS_BACKGROUND",
     "android.permission.CALL_PHONE",
     "android.permission.CAMERA",
+    "android.permission.GET_ACCOUNTS",
     "android.permission.MANAGE_EXTERNAL_STORAGE",
+    "android.permission.PACKAGE_USAGE_STATS",
+    "android.permission.PROCESS_OUTGOING_CALLS",
+    "android.permission.QUERY_ALL_PACKAGES",
     "android.permission.READ_CALENDAR",
     "android.permission.READ_CALL_LOG",
+    "android.permission.READ_CELL_BROADCASTS",
     "android.permission.READ_CONTACTS",
+    "android.permission.READ_LOGS",
     "android.permission.READ_MEDIA_AUDIO",
     "android.permission.READ_MEDIA_IMAGES",
     "android.permission.READ_MEDIA_VIDEO",
+    "android.permission.READ_PHONE_NUMBERS",
     "android.permission.READ_PHONE_STATE",
     "android.permission.READ_SMS",
-    "android.permission.RECORD_AUDIO",
+    "android.permission.RECEIVE_MMS",
     "android.permission.RECEIVE_SMS",
+    "android.permission.RECEIVE_WAP_PUSH",
+    "android.permission.RECORD_AUDIO",
+    "android.permission.REQUEST_INSTALL_PACKAGES",
     "android.permission.SEND_SMS",
     "android.permission.SYSTEM_ALERT_WINDOW",
     "android.permission.WRITE_CALENDAR",
+    "android.permission.WRITE_CALL_LOG",
     "android.permission.WRITE_CONTACTS",
+    "android.permission.WRITE_SECURE_SETTINGS",
     "android.permission.WRITE_SETTINGS",
 }
-
-# Worth naming on a card, but too common to be a warning on their own.
-ROUTINE_PERMISSIONS = {
-    "android.permission.POST_NOTIFICATIONS",
-    "android.permission.READ_EXTERNAL_STORAGE",
-    "android.permission.WRITE_EXTERNAL_STORAGE",
-}
+HEALTH_DATA = "android.permission.health."
+ANDROID_PERMISSIONS = ("android.permission.", "com.android.")
 
 # A permission whose maxSdkVersion is lower than this is never granted on Android 13 or newer.
 OLDEST_COUNTED_SDK = 33
@@ -112,10 +127,19 @@ def normalize_index(name: str, source: str, data: Any) -> RepoIndex:
     return RepoIndex(name, source, timestamp if isinstance(timestamp, int) else None, apps, index_versions(data.get("packages")))
 
 
-def latest_version(versions: list[dict[str, Any]]) -> dict[str, Any] | None:
-    if not versions:
-        return None
-    return max(versions, key=lambda item: int(item.get("versionCode") or item.get("manifest", {}).get("versionCode") or 0))
+def version_code(version: dict[str, Any]) -> int:
+    return int(version.get("versionCode") or version.get("manifest", {}).get("versionCode") or 0)
+
+
+def offered_version(app: dict[str, Any], versions: list[dict[str, Any]]) -> dict[str, Any] | None:
+    """The version the store installs. Newer test builds can sit next to it: index-v1 names the suggested version code,
+    index-v2 puts the test builds in a release channel."""
+    suggested = int(app.get("suggestedVersionCode") or 0)
+    offered = [
+        version for version in versions
+        if not version.get("releaseChannels") and (not suggested or version_code(version) <= suggested)
+    ]
+    return max(offered or versions, key=version_code, default=None)
 
 
 def anti_features(app: dict[str, Any], version: dict[str, Any] | None) -> list[str]:
@@ -202,9 +226,9 @@ def package_metadata(
     app = repo.apps.get(package_id)
     if app is None:
         return None
-    version = latest_version(repo.versions.get(package_id, []))
+    version = offered_version(app, repo.versions.get(package_id, []))
     permissions = manifest_permissions(version)
-    sensitive = [permission for permission in permissions if permission in SENSITIVE_PERMISSIONS]
+    sensitive = [name for name in permissions if name in SENSITIVE_PERMISSIONS or name.startswith(HEALTH_DATA)]
     source_available = bool(version and (version.get("srcname") or version.get("src")))
 
     return {
@@ -217,7 +241,8 @@ def package_metadata(
         "antiFeatures": anti_features(app, version),
         "permissionCount": len(permissions),
         "sensitivePermissions": sensitive,
-        "routinePermissions": [permission for permission in permissions if permission in ROUTINE_PERMISSIONS],
+        # Permissions that apps define for each other are only counted.
+        "otherPermissions": [name for name in permissions if name.startswith(ANDROID_PERMISSIONS) and name not in sensitive],
         "minSdk": min_sdk(version),
         "summary": summaries(app),
         "sourceArchive": source_available,

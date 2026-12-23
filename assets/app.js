@@ -19,7 +19,7 @@
 		23: '6.0', 24: '7.0', 25: '7.1', 26: '8.0', 27: '8.1', 28: '9', 29: '10', 30: '11', 31: '12', 32: '12L', 33: '13', 34: '14',
 		35: '15', 36: '16', 37: '17',
 	};
-	const ANDROID_CHOICES = [36, 35, 34, 33, 31, 30, 29, 28, 26, 24, 23, 21];
+	const ANDROID_CHOICES = Object.keys(ANDROID_VERSIONS).filter(level => level >= 14).reverse();
 	const LICENSE_FAMILIES = [
 		['agpl', /^AGPL-/],
 		['weak', /^(LGPL|MPL)-/],
@@ -123,8 +123,10 @@
 	}
 
 	function permissionLabel(permission) {
-		const name = permission.replace('android.permission.', '');
-		return text.permissions[name] || name.replaceAll('_', ' ').toLowerCase();
+		if (permission.startsWith('android.permission.health.')) return text.healthData;
+		const name = permission.split('.').at(-1);
+		// FOREGROUND_SERVICE_CAMERA and the like only say what the background work is for.
+		return text.permissions[name.replace(/^(FOREGROUND_SERVICE)_.+/, '$1')] || text.unnamedPermission(name);
 	}
 
 	function antiFeatureLabel(name) {
@@ -132,7 +134,7 @@
 	}
 
 	function buildIndexes(trustData, popularityData) {
-		const packages = Object.values(trustData?.entries || {}).flatMap(entry => entry.packages || []);
+		const packages = Object.values(trustData?.entries || {}).flatMap(entry => entry?.packages || []).filter(Boolean);
 		return {
 			packages: new Map(packages.map(item => [`${item.store} ${item.packageId}`, item])),
 			sources: new Map(Object.entries(popularityData?.sources || {}).map(([url, source]) => [normalizeUrl(url), source])),
@@ -192,8 +194,10 @@
 			minSdk: minSdks.length ? Math.min(...minSdks) : null,
 			antiFeatures: unique(packages.flatMap(item => item.antiFeatures || [])),
 			sensitivePermissions: unique(packages.flatMap(item => item.sensitivePermissions || [])),
-			routinePermissions: unique(packages.flatMap(item => item.routinePermissions || [])),
+			otherPermissions: unique(packages.flatMap(item => item.otherPermissions || [])),
 			permissionCount: Math.max(0, ...packages.map(item => item.permissionCount || 0)),
+			appPermissionCount: Math.max(0, ...packages.map(item =>
+				(item.permissionCount || 0) - (item.sensitivePermissions || []).length - (item.otherPermissions || []).length)),
 			reproduciblePackage,
 			sourceArchive: packages.some(item => item.sourceArchive === true),
 			noAntiFeatures: packages.length > 0 && packages.every(item => !item.antiFeatures || item.antiFeatures.length === 0),
@@ -226,7 +230,9 @@
 	}
 
 	function fillExcludeFilter() {
-		const counts = new Map();
+		// An anti-feature named in the address keeps its box even when no store details loaded, so the address survives a refresh.
+		const requested = (new URL(window.location.href).searchParams.get('exclude') || '').split(',');
+		const counts = new Map(requested.filter(name => Object.hasOwn(text.antiFeatures, name)).map(name => [name, 0]));
 		for (const name of state.items.flatMap(item => item.antiFeatures)) counts.set(name, (counts.get(name) || 0) + 1);
 		const names = [...counts.keys()].sort((left, right) => counts.get(right) - counts.get(left));
 		for (const name of names) {
@@ -302,7 +308,7 @@
 		if (mode === 'updated') {
 			return String(right.updated.date || '').localeCompare(String(left.updated.date || '')) || left.name.localeCompare(right.name);
 		}
-		if (mode === 'added') return right.added.localeCompare(left.added) || left.index - right.index;
+		if (mode === 'added') return String(right.added || '').localeCompare(String(left.added || '')) || left.index - right.index;
 		if (mode === 'stars') {
 			return Number(right.popularity?.stars || -1) - Number(left.popularity?.stars || -1) || left.name.localeCompare(right.name);
 		}
@@ -465,24 +471,25 @@
 	}
 
 	function permissionSignal(item) {
-		const { sensitivePermissions: sensitive, routinePermissions: routine } = item;
-		const content = [[text.sensitiveList, sensitive], [text.routineList, routine]]
+		if (!item.permissionCount) return null;
+		const { sensitivePermissions: sensitive, otherPermissions: other, appPermissionCount } = item;
+		const content = [[text.sensitiveList, sensitive], [text.otherList, other]]
 			.filter(([, names]) => names.length)
 			.map(([title, names]) => {
 				const line = makeElement('p');
-				line.append(makeElement('strong', '', `${title}: `), names.map(permissionLabel).join(', '));
+				if (sensitive.length) line.append(makeElement('strong', '', `${title}: `));
+				line.append(unique(names.map(permissionLabel)).join(', '));
 				return line;
 			});
-		if (!content.length) return null;
-		content.push(makeElement('p', '', text.permissionTotal(item.permissionCount)));
+		if (appPermissionCount) content.push(makeElement('p', '', text.appPermissions(appPermissionCount)));
 		return sensitive.length
 			? makeSignalDetails('warning', text.sensitivePermissions(sensitive.length), item, content)
-			: makeSignalDetails('', text.routinePermissions, item, content);
+			: makeSignalDetails('', text.permissionCount(item.permissionCount), item, content);
 	}
 
 	function cardSignals(item) {
 		const signals = item.antiFeatures.map(name => makeSignal(antiFeatureLabel(name), 'warning'));
-		if (elements.sort.value === 'added') signals.unshift(makeSignal(text.addedToList(item.added), 'info'));
+		if (elements.sort.value === 'added' && item.added) signals.unshift(makeSignal(text.addedToList(item.added), 'info'));
 		if (item.noAntiFeatures) signals.push(makeSignal(text.noAntiFeatures, 'good'));
 		const permissions = permissionSignal(item);
 		if (permissions) signals.push(permissions);
@@ -667,7 +674,7 @@
 			const trustData = optionalData(trustResult);
 			const popularityData = optionalData(popularityResult);
 			showMissingData(trustData, popularityData);
-			const entries = Array.isArray(catalogData.entries) ? catalogData.entries : [];
+			const entries = Array.isArray(catalogData.entries) ? catalogData.entries.filter(entry => entry?.name) : [];
 			const indexes = buildIndexes(trustData, popularityData);
 			state.items = entries.map((entry, index) => prepareItem(entry, indexes, index));
 			fillFilters();
