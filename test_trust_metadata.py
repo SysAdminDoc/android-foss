@@ -6,7 +6,7 @@ from __future__ import annotations
 import unittest
 
 from catalog_check import AppEntry, StoreLink
-from trust_metadata import RepoIndex, build_catalog, normalize_index
+from trust_metadata import RepoIndex, build_catalog, manifest_permissions, normalize_index
 
 
 class TrustMetadataTests(unittest.TestCase):
@@ -22,19 +22,26 @@ class TrustMetadataTests(unittest.TestCase):
                     "sourceCode": "https://example.test/source",
                 }
             ],
-            "packages": [
-                {
-                    "packageName": "org.example.app",
-                    "versionCode": 5,
-                    "src": {"name": "org.example.app_5_src.tar.gz"},
-                    "manifest": {
-                        "usesPermission": [
-                            {"name": "android.permission.INTERNET"},
-                            {"name": "android.permission.CAMERA"},
-                        ]
+            "packages": {
+                "org.example.app": [
+                    {
+                        "packageName": "org.example.app",
+                        "versionCode": 4,
+                        "uses-permission": [["android.permission.READ_SMS", None]],
                     },
-                }
-            ],
+                    {
+                        "packageName": "org.example.app",
+                        "versionCode": 5,
+                        "srcname": "org.example.app_5_src.tar.gz",
+                        "antiFeatures": ["KnownVuln"],
+                        "uses-permission": [
+                            ["android.permission.INTERNET", None],
+                            ["android.permission.WRITE_EXTERNAL_STORAGE", 28],
+                        ],
+                        "uses-permission-sdk-23": [["android.permission.CAMERA", None]],
+                    },
+                ]
+            },
         }
         fdroid = normalize_index("F-Droid", "fdroid.json", data)
         izzy = RepoIndex("IzzyOnDroid", "izzy.json", None, {}, {})
@@ -48,8 +55,12 @@ class TrustMetadataTests(unittest.TestCase):
         catalog = build_catalog([entry], fdroid, izzy, verify=False, timeout=1.0)
         package = catalog["entries"]["Example"]["packages"][0]
 
-        self.assertEqual(["NonFreeNet"], package["antiFeatures"])
-        self.assertEqual(["android.permission.CAMERA"], package["sensitivePermissions"])
+        self.assertEqual(["KnownVuln", "NonFreeNet"], package["antiFeatures"])
+        self.assertEqual(3, package["permissionCount"])
+        self.assertEqual(
+            ["android.permission.CAMERA", "android.permission.WRITE_EXTERNAL_STORAGE"],
+            package["sensitivePermissions"],
+        )
         self.assertEqual("2026-06-03", package["lastUpdated"])
         self.assertTrue(package["sourceArchive"])
 
@@ -79,6 +90,7 @@ class TrustMetadataTests(unittest.TestCase):
 
         self.assertIn("org.example.app", repo.apps)
         self.assertEqual(1, len(repo.versions["org.example.app"]))
+        self.assertEqual(["android.permission.RECORD_AUDIO"], manifest_permissions(repo.versions["org.example.app"][0]))
 
 
 if __name__ == "__main__":

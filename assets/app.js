@@ -328,7 +328,8 @@
 		}
 		if (item.sensitivePermissions.length) {
 			signals.append(makeSignal(`${item.sensitivePermissions.length} sensitive permission${item.sensitivePermissions.length === 1 ? '' : 's'}`, 'warning'));
-		} else if (item.reproducible) {
+		}
+		if (item.reproducible) {
 			signals.append(makeSignal('Reproducible verified', 'good'));
 		}
 		if (item.latestUpdate) signals.append(makeSignal(`Updated ${item.latestUpdate}`, 'info'));

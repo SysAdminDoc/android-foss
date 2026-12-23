@@ -69,21 +69,16 @@ def fetch_json(source: str, timeout: float) -> Any:
 
 
 def index_versions(packages: Any) -> dict[str, list[dict[str, Any]]]:
+    """Map each package to its versions: a list in index-v1, a "versions" object in index-v2."""
     by_package: dict[str, list[dict[str, Any]]] = {}
-    if isinstance(packages, list):
-        for item in packages:
-            if not isinstance(item, dict):
-                continue
-            package_name = item.get("packageName")
-            if isinstance(package_name, str):
-                by_package.setdefault(package_name, []).append(item)
-    elif isinstance(packages, dict):
-        for package_name, package_data in packages.items():
-            if not isinstance(package_data, dict):
-                continue
-            versions = package_data.get("versions", {})
-            if isinstance(versions, dict):
-                by_package[package_name] = [version for version in versions.values() if isinstance(version, dict)]
+    if not isinstance(packages, dict):
+        return by_package
+    for package_name, package_data in packages.items():
+        versions: Any = package_data
+        if isinstance(package_data, dict):
+            versions = list((package_data.get("versions") or {}).values())
+        if isinstance(versions, list):
+            by_package[package_name] = [version for version in versions if isinstance(version, dict)]
     return by_package
 
 
@@ -127,14 +122,14 @@ def anti_features(app: dict[str, Any], version: dict[str, Any] | None) -> list[s
 def manifest_permissions(version: dict[str, Any] | None) -> list[str]:
     if not version:
         return []
-    manifest = version.get("manifest", {})
-    permissions = manifest.get("usesPermission") if isinstance(manifest, dict) else None
-    names: list[str] = []
-    if isinstance(permissions, list):
-        for permission in permissions:
-            if isinstance(permission, dict) and isinstance(permission.get("name"), str):
-                names.append(permission["name"])
-    return sorted(set(names), key=str.casefold)
+    # index-v1 lists [name, maxSdkVersion] pairs on the version, index-v2 lists objects in its manifest.
+    manifest = version.get("manifest") or {}
+    names: set[str] = set()
+    for key in ("uses-permission", "uses-permission-sdk-23"):
+        names.update(permission[0] for permission in version.get(key) or [])
+    for key in ("usesPermission", "usesPermissionSdk23"):
+        names.update(permission["name"] for permission in manifest.get(key) or [])
+    return sorted(names, key=str.casefold)
 
 
 def millis_to_date(value: Any) -> str | None:
@@ -171,7 +166,7 @@ def package_metadata(
     version = latest_version(repo.versions.get(package_id, []))
     permissions = manifest_permissions(version)
     sensitive = [permission for permission in permissions if permission in SENSITIVE_PERMISSIONS]
-    source_available = bool(version and isinstance(version.get("src"), dict))
+    source_available = bool(version and (version.get("srcname") or version.get("src")))
 
     item: dict[str, Any] = {
         "store": store,

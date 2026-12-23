@@ -1245,7 +1245,7 @@ without editing the catalog. `bash check.sh` runs the structural catalog checker
 `python -m unittest test_source_health.py` for the offline source-health classifier
 tests.
 
-Run `python trust_metadata.py` to refresh `catalog-trust.json` from the F-Droid and
+Run `python trust_metadata.py --verify-reproducible` to refresh `catalog-trust.json` from the F-Droid and
 IzzyOnDroid indexes. The browser view loads that sidecar when present and displays
 store, anti-feature, sensitive-permission, update, source-archive, and optional
 reproducible-build indicators on app cards.

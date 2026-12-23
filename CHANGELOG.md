@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 552, 634 and 519 apps.
+- Fixed seven apps that were labeled "No listed anti-features" even though their current release is flagged by F-Droid or IzzyOnDroid.
+- App cards now show the reproducible build badge next to the permission count instead of dropping it.
 - Added 39 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
 - Removed 23 apps that were archived, abandoned or taken down upstream.
 - New entries now need at least six months of active development before they're listed.
