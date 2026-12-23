@@ -3,6 +3,7 @@
 
 	const APP_VERSION = '0.0.16';
 	const PAGE_SIZE = 24;
+	const THEME_KEY = 'android-foss-theme';
 	const formatter = new Intl.NumberFormat();
 	const compactFormatter = new Intl.NumberFormat(undefined, {
 		notation: 'compact',
@@ -42,6 +43,7 @@
 		grid: document.querySelector('#catalog-grid'),
 		empty: document.querySelector('#empty-state'),
 		status: document.querySelector('#status'),
+		dataNotice: document.querySelector('#data-notice'),
 		resultCount: document.querySelector('#result-count'),
 		resultSummary: document.querySelector('#result-summary'),
 		loadMore: document.querySelector('#load-more'),
@@ -340,6 +342,7 @@
 
 		const actions = makeElement('div', 'card-actions');
 		const sourceLink = makeElement('a', 'button source-button', 'View source');
+		sourceLink.append(makeElement('span', 'sr-only', ` for ${item.name}`));
 		sourceLink.href = safeExternalUrl(item.sourceUrl);
 		sourceLink.rel = 'noreferrer';
 		sourceLink.target = '_blank';
@@ -347,6 +350,7 @@
 
 		for (const storeLink of item.storeLinks || []) {
 			const link = makeElement('a', 'button store-button', storeLink.store);
+			link.append(makeElement('span', 'sr-only', ` for ${item.name}`));
 			link.href = safeExternalUrl(storeLink.url);
 			link.rel = 'noreferrer';
 			link.target = '_blank';
@@ -398,6 +402,22 @@
 		elements.resultSummary.textContent = 'Catalog data is unavailable.';
 	}
 
+	function optionalData(result) {
+		if (result.status === 'fulfilled') return result.value;
+		console.warn('Optional data did not load:', result.reason);
+		return null;
+	}
+
+	function showMissingData(trustData, popularityData) {
+		const missing = [];
+		if (!trustData) missing.push('permissions, anti-features and store update dates');
+		if (!popularityData) missing.push('stars and source release dates');
+		elements.dataNotice.hidden = missing.length === 0;
+		elements.dataNotice.textContent = missing.length
+			? `Some details didn't load, so ${missing.join(', ')} are missing. The app list is complete. Refresh the page to try again.`
+			: '';
+	}
+
 	async function fetchJson(path) {
 		const response = await fetch(path, { cache: 'no-store' });
 		if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
@@ -415,7 +435,19 @@
 		document.documentElement.dataset.theme = theme;
 		elements.theme.value = selection;
 		elements.metaTheme.content = theme === 'light' ? '#f3f8f5' : '#07110f';
-		localStorage.setItem('android-foss-theme', selection);
+		try {
+			window.localStorage.setItem(THEME_KEY, selection);
+		} catch {
+			// Storage is blocked. The choice still holds for this visit.
+		}
+	}
+
+	function savedTheme() {
+		try {
+			return window.localStorage.getItem(THEME_KEY);
+		} catch {
+			return null;
+		}
 	}
 
 	function registerEvents() {
@@ -446,11 +478,16 @@
 
 	async function loadCatalog() {
 		try {
-			const [catalogData, trustData, popularityData] = await Promise.all([
+			const [catalogResult, trustResult, popularityResult] = await Promise.allSettled([
 				fetchJson('catalog.json'),
 				fetchJson('catalog-trust.json'),
 				fetchJson('catalog-popularity.json'),
 			]);
+			if (catalogResult.status === 'rejected') throw catalogResult.reason;
+			const catalogData = catalogResult.value;
+			const trustData = optionalData(trustResult);
+			const popularityData = optionalData(popularityResult);
+			showMissingData(trustData, popularityData);
 			const entries = Array.isArray(catalogData.entries) ? catalogData.entries : [];
 			state.items = entries.map((entry, index) => prepareItem(entry, trustData, popularityData, index));
 
@@ -479,7 +516,7 @@
 	}
 
 	applyLocale();
-	applyTheme(localStorage.getItem('android-foss-theme') || 'dark');
+	applyTheme(savedTheme());
 	registerEvents();
 	loadCatalog();
 

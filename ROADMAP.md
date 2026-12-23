@@ -6,30 +6,7 @@ Actionable work only. Historical and completed roadmap material is archived in C
 
 Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced against the current site or data on 2026-12-22.
 
-### P0
-
-- [ ] P0 — Keep the app list working when trust or popularity data fails to load
-  Why: one failed optional file hides all 784 apps.
-  Evidence: measured, a 503 on `catalog-trust.json` or `catalog-popularity.json` gives zero cards; MDN `Promise.allSettled`
-  Touches: `assets/app.js` (`loadCatalog`, `showError`)
-  Acceptance: with either optional file blocked, all apps are listed and searchable and a visible note says which signals are missing; with `catalog.json` blocked, the error message still shows.
-  Complexity: S
-
-- [ ] P0 — Load the catalog when the browser blocks site storage
-  Why: an uncaught storage error stops startup before the catalog is requested.
-  Evidence: measured, a throwing `localStorage` leaves "Loading" on screen for good; MDN `Window.localStorage` (`SecurityError`)
-  Touches: `assets/app.js` (`applyTheme`, startup lines)
-  Acceptance: with `localStorage` throwing on read and write, the catalog loads and the theme menu still changes the theme for that visit.
-  Complexity: S
-
 ### P1
-
-- [ ] P1 — Run the real page in the frontend tests
-  Why: `test_frontend.py` only reads files, so both P0 failures passed every check.
-  Evidence: measured, no test executes `assets/app.js`
-  Touches: `test_frontend.py` or a new `test_app_behavior.py`, `CLAUDE.md` check list
-  Acceptance: a test loads the page and covers normal load, a failed optional file, blocked storage, a search and one filter; undoing either P0 fix makes it fail.
-  Complexity: M
 
 - [ ] P1 — Name permissions and anti-features on cards, and stop flagging routine or expired ones
   Why: a bare count can't be judged, and 177 of the 550 permission warnings are only for notifications or legacy storage.
@@ -37,20 +14,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Touches: `trust_metadata.py` (`manifest_permissions`, `SENSITIVE_PERMISSIONS`), `assets/app.js` (`prepareItem`, `createCard`), `test_trust_metadata.py`
   Acceptance: permissions capped below Android 13 aren't counted; notifications and legacy storage alone don't trigger the warning; each card can show the plain names of its permissions and anti-features by mouse, touch and keyboard.
   Complexity: M
-
-- [ ] P1 — Fix store-button contrast in the light theme
-  Why: the button text is harder to read than the accessibility minimum allows.
-  Evidence: measured, 4.09:1 on 33 elements with axe-core 4.14.1; WCAG 1.4.3 requires 4.5:1. White text on the same color measures 4.66:1.
-  Touches: `assets/styles.css` (`.card-actions .store-button`)
-  Acceptance: axe-core reports zero contrast violations in both themes at desktop and 360-pixel widths, including the hover state.
-  Complexity: S
-
-- [ ] P1 — Give each card link a name that includes the app
-  Why: a screen reader's link list reads "View source" 24 times with no way to tell them apart.
-  Evidence: measured; WCAG 2.4.4
-  Touches: `assets/app.js` (`createCard`)
-  Acceptance: every card link's accessible name starts with its visible text and includes the app name, and axe-core reports no label mismatch.
-  Complexity: S
 
 ### P2
 

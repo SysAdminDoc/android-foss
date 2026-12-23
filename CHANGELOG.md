@@ -24,6 +24,10 @@
 - Removed Money Manager Ex, Odysee, SystemUI Tuner and Wikipedia, which collect usage data you can't turn off or only ship with a closed-source library.
 - Took the IzzyOnDroid button off ArchiveTune, Aves, NetGuard and Nova Video Player, because that build has closed-source parts or crash tracking. The last three keep their F-Droid button.
 - New entries are now checked for a repository that's at least six months old.
+- Fixed the whole app list disappearing when the store details or the star counts failed to load. The apps now stay, with a note saying what's missing.
+- Fixed the page getting stuck on "Loading" in browsers that block site storage.
+- Made the store buttons and small gray text easier to read in the light theme.
+- Screen readers now hear which app each source and store link belongs to.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 

@@ -1,4 +1,5 @@
 import json
+import re
 import struct
 import unittest
 from html.parser import HTMLParser
@@ -33,6 +34,17 @@ def png_size(path):
     return struct.unpack(">II", header[16:24])
 
 
+def luminance(color):
+    channels = [int(color[at : at + 2], 16) / 255 for at in (1, 3, 5)]
+    channels = [value / 12.92 if value <= 0.03928 else ((value + 0.055) / 1.055) ** 2.4 for value in channels]
+    return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2]
+
+
+def contrast(first, second):
+    lighter, darker = sorted((luminance(first), luminance(second)), reverse=True)
+    return (lighter + 0.05) / (darker + 0.05)
+
+
 class FrontendTests(unittest.TestCase):
     def test_catalog_coverage_matches_marketing_copy(self):
         catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
@@ -63,6 +75,18 @@ class FrontendTests(unittest.TestCase):
         self.assertEqual(["assets/styles.css"], parser.stylesheets)
         for relative_path in parser.scripts + parser.stylesheets:
             self.assertTrue((ROOT / relative_path).is_file(), relative_path)
+
+    def test_text_colors_are_readable_in_both_themes(self):
+        styles = (ROOT / "assets/styles.css").read_text(encoding="utf-8")
+        dark, light = re.findall(r"^:root[^{]*\{(.*?)^\}", styles, re.MULTILINE | re.DOTALL)
+        for theme, block in (("dark", dark), ("light", light)):
+            colors = dict(re.findall(r"--([a-z-]+): (#[0-9a-f]{6});", block))
+            pairs = [("accent-text", "accent"), ("accent-text", "accent-strong"), ("cyan-text", "cyan")]
+            for text in ("text", "muted", "subtle", "accent-strong", "cyan", "warning", "danger"):
+                pairs += [(text, surface) for surface in ("bg", "bg-soft", "surface", "surface-strong", "surface-hover")]
+            for text, surface in pairs:
+                with self.subTest(theme=theme, text=text, surface=surface):
+                    self.assertGreaterEqual(contrast(colors[text], colors[surface]), 4.5)
 
     def test_manifest_and_icons_are_installable(self):
         manifest = json.loads((ROOT / "manifest.webmanifest").read_text(encoding="utf-8"))

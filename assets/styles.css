@@ -16,6 +16,7 @@
 	--accent-strong: #16e28b;
 	--accent-text: #03110c;
 	--cyan: #18c8e7;
+	--cyan-text: #031216;
 	--warning: #f6c76b;
 	--danger: #ff8d8d;
 	--focus: #6ee7ff;
@@ -34,13 +35,14 @@
 	--surface-hover: #edf7f1;
 	--text: #10251d;
 	--muted: #536b62;
-	--subtle: #6e827a;
+	--subtle: #5c7067;
 	--border: rgba(21, 67, 49, 0.16);
 	--border-strong: rgba(21, 67, 49, 0.28);
 	--accent: #007f49;
 	--accent-strong: #006c3d;
 	--accent-text: #ffffff;
-	--cyan: #007f9b;
+	--cyan: #00718a;
+	--cyan-text: #ffffff;
 	--warning: #956000;
 	--danger: #a42828;
 	--focus: #007c96;
@@ -534,6 +536,13 @@ img {
 	color: var(--danger);
 }
 
+.status.notice {
+	margin-top: 0;
+	border-color: color-mix(in srgb, var(--warning) 50%, var(--border));
+	background: color-mix(in srgb, var(--warning) 10%, var(--surface));
+	color: var(--text);
+}
+
 .catalog-grid {
 	display: grid;
 	grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -664,11 +673,11 @@ img {
 .card-actions .store-button {
 	border-color: var(--cyan);
 	background: var(--cyan);
-	color: #031216;
+	color: var(--cyan-text);
 }
 
 .card-actions .store-button:hover {
-	background: color-mix(in srgb, var(--cyan) 86%, white);
+	background: color-mix(in srgb, var(--cyan) 86%, var(--text));
 }
 
 .card-actions .single-action {
