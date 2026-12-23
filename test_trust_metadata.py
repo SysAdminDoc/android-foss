@@ -7,7 +7,7 @@ import unittest
 
 from catalog_check import AppEntry, StoreLink
 from contributor_check import trust_packages
-from trust_metadata import RepoIndex, build_catalog, manifest_permissions, missing_packages, normalize_index
+from trust_metadata import RepoIndex, build_catalog, manifest_permissions, missing_packages, normalize_index, package_metadata
 
 
 class TrustMetadataTests(unittest.TestCase):
@@ -21,6 +21,11 @@ class TrustMetadataTests(unittest.TestCase):
                     "lastUpdated": 1780528236000,
                     "antiFeatures": ["NonFreeNet"],
                     "sourceCode": "https://example.test/source",
+                    "localized": {
+                        "de": {"summary": "Beispiel"},
+                        "en-US": {"summary": "An example\n app"},
+                        "es": {"summary": "Una app de ejemplo"},
+                    },
                 }
             ],
             "packages": {
@@ -33,10 +38,14 @@ class TrustMetadataTests(unittest.TestCase):
                     {
                         "packageName": "org.example.app",
                         "versionCode": 5,
+                        "minSdkVersion": 26,
                         "srcname": "org.example.app_5_src.tar.gz",
                         "antiFeatures": ["KnownVuln"],
                         "uses-permission": [
                             ["android.permission.INTERNET", None],
+                            ["android.permission.POST_NOTIFICATIONS", None],
+                            ["android.permission.READ_EXTERNAL_STORAGE", 33],
+                            ["android.permission.ACCESS_FINE_LOCATION", 32],
                             ["android.permission.WRITE_EXTERNAL_STORAGE", 28],
                         ],
                         "uses-permission-sdk-23": [["android.permission.CAMERA", None]],
@@ -57,11 +66,15 @@ class TrustMetadataTests(unittest.TestCase):
         package = catalog["entries"]["Example"]["packages"][0]
 
         self.assertEqual(["KnownVuln", "NonFreeNet"], package["antiFeatures"])
-        self.assertEqual(3, package["permissionCount"])
+        # Permissions capped below Android 13 (API 33) are never granted there, so they don't count.
+        self.assertEqual(4, package["permissionCount"])
+        self.assertEqual(["android.permission.CAMERA"], package["sensitivePermissions"])
         self.assertEqual(
-            ["android.permission.CAMERA", "android.permission.WRITE_EXTERNAL_STORAGE"],
-            package["sensitivePermissions"],
+            ["android.permission.POST_NOTIFICATIONS", "android.permission.READ_EXTERNAL_STORAGE"],
+            package["routinePermissions"],
         )
+        self.assertEqual(26, package["minSdk"])
+        self.assertEqual({"en": "An example app", "es": "Una app de ejemplo"}, package["summary"])
         self.assertEqual("2026-06-03", package["lastUpdated"])
         self.assertTrue(package["sourceArchive"])
 
@@ -111,13 +124,19 @@ class TrustMetadataTests(unittest.TestCase):
                         "license": "Apache-2.0",
                         "lastUpdated": 1780528236000,
                         "sourceCode": "https://example.test/source",
+                        "summary": {"en-US": "An example app"},
                     },
                     "versions": {
                         "abc": {
                             "manifest": {
                                 "versionCode": 10,
-                                "usesPermission": [{"name": "android.permission.RECORD_AUDIO"}],
+                                "usesSdk": {"minSdkVersion": 24, "targetSdkVersion": 35},
+                                "usesPermission": [
+                                    {"name": "android.permission.RECORD_AUDIO"},
+                                    {"name": "android.permission.READ_CONTACTS", "maxSdkVersion": 32},
+                                ],
                             },
+                            "src": {"name": "/org.example.app_10_src.tar.gz"},
                             "antiFeatures": {"Tracking": {}},
                         }
                     },
@@ -129,6 +148,12 @@ class TrustMetadataTests(unittest.TestCase):
         self.assertIn("org.example.app", repo.apps)
         self.assertEqual(1, len(repo.versions["org.example.app"]))
         self.assertEqual(["android.permission.RECORD_AUDIO"], manifest_permissions(repo.versions["org.example.app"][0]))
+
+        package = package_metadata("F-Droid", "org.example.app", repo)
+        self.assertEqual(24, package["minSdk"])
+        self.assertEqual({"en": "An example app"}, package["summary"])
+        self.assertEqual(["Tracking"], package["antiFeatures"])
+        self.assertTrue(package["sourceArchive"])
 
 
 if __name__ == "__main__":

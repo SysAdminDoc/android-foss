@@ -30,11 +30,9 @@ SENSITIVE_PERMISSIONS = {
     "android.permission.CALL_PHONE",
     "android.permission.CAMERA",
     "android.permission.MANAGE_EXTERNAL_STORAGE",
-    "android.permission.POST_NOTIFICATIONS",
     "android.permission.READ_CALENDAR",
     "android.permission.READ_CALL_LOG",
     "android.permission.READ_CONTACTS",
-    "android.permission.READ_EXTERNAL_STORAGE",
     "android.permission.READ_MEDIA_AUDIO",
     "android.permission.READ_MEDIA_IMAGES",
     "android.permission.READ_MEDIA_VIDEO",
@@ -46,9 +44,19 @@ SENSITIVE_PERMISSIONS = {
     "android.permission.SYSTEM_ALERT_WINDOW",
     "android.permission.WRITE_CALENDAR",
     "android.permission.WRITE_CONTACTS",
-    "android.permission.WRITE_EXTERNAL_STORAGE",
     "android.permission.WRITE_SETTINGS",
 }
+
+# Worth naming on a card, but too common to be a warning on their own.
+ROUTINE_PERMISSIONS = {
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+}
+
+# A permission whose maxSdkVersion is lower than this is never granted on Android 13 or newer.
+OLDEST_COUNTED_SDK = 33
+SUMMARY_LOCALES = {"en": ("en-US", "en-GB", "en"), "es": ("es-ES", "es", "es-419", "es-MX", "es-US")}
 
 
 @dataclass(frozen=True)
@@ -125,12 +133,43 @@ def manifest_permissions(version: dict[str, Any] | None) -> list[str]:
         return []
     # index-v1 lists [name, maxSdkVersion] pairs on the version, index-v2 lists objects in its manifest.
     manifest = version.get("manifest") or {}
-    names: set[str] = set()
+    declared: list[tuple[str, Any]] = []
     for key in ("uses-permission", "uses-permission-sdk-23"):
-        names.update(permission[0] for permission in version.get(key) or [])
+        declared.extend((permission[0], permission[1]) for permission in version.get(key) or [])
     for key in ("usesPermission", "usesPermissionSdk23"):
-        names.update(permission["name"] for permission in manifest.get(key) or [])
-    return sorted(names, key=str.casefold)
+        declared.extend((permission["name"], permission.get("maxSdkVersion")) for permission in manifest.get(key) or [])
+    active = {name for name, max_sdk in declared if max_sdk is None or int(max_sdk) >= OLDEST_COUNTED_SDK}
+    return sorted(active, key=str.casefold)
+
+
+def min_sdk(version: dict[str, Any] | None) -> int | None:
+    if not version:
+        return None
+    uses_sdk = (version.get("manifest") or {}).get("usesSdk") or {}
+    value = version.get("minSdkVersion") or uses_sdk.get("minSdkVersion")
+    return int(value) if value else None
+
+
+def summaries(app: dict[str, Any]) -> dict[str, str]:
+    """English and Spanish store summaries: per locale in index-v1, one localized object in index-v2."""
+    texts: dict[str, Any] = {
+        locale: details.get("summary")
+        for locale, details in (app.get("localized") or {}).items()
+        if isinstance(details, dict)
+    }
+    if isinstance(app.get("summary"), dict):
+        texts.update(app["summary"])
+    elif app.get("summary"):
+        texts.setdefault("en", app["summary"])
+
+    found: dict[str, str] = {}
+    for language, locales in SUMMARY_LOCALES.items():
+        for locale in locales:
+            text = " ".join(str(texts.get(locale) or "").split())
+            if text:
+                found[language] = text
+                break
+    return found
 
 
 def millis_to_date(value: Any) -> str | None:
@@ -178,6 +217,9 @@ def package_metadata(
         "antiFeatures": anti_features(app, version),
         "permissionCount": len(permissions),
         "sensitivePermissions": sensitive,
+        "routinePermissions": [permission for permission in permissions if permission in ROUTINE_PERMISSIONS],
+        "minSdk": min_sdk(version),
+        "summary": summaries(app),
         "sourceArchive": source_available,
         "reproducible": reproducible,
     }
