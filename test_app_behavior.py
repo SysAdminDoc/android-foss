@@ -184,14 +184,16 @@ class LoadingTests(PageTest):
         odd = [
             {key: value for key, value in source.items() if key != "category"},
             {**source, "storeLinks": {}}, {**source, "storeLinks": [None]}, {**source, "replaces": "WhatsApp"},
+            None, {**source, "name": {"toString": 1}}, {**source, "added": {"toString": 1}},
         ]
         readable = {**source, "name": "Readable", "storeLinks": [store]}
         self.serve("catalog.json", {"entries": [*odd, readable, *CATALOG]})
         package = {**store, "sensitivePermissions": [7], "permissionCount": 1}
         self.serve("catalog-trust.json", {"generatedAt": "soon", "entries": {"Odd": {"packages": [package]}, **TRUST}})
         self.serve("catalog-popularity.json", {"sources": {source["sourceUrl"]: {"latestReleaseDate": 20260101}}})
-        self.open("?sort=updated")
-        self.assertEqual(len(CATALOG) + 1, self.count())
+        for order in ("updated", "added"):
+            self.open(f"?sort={order}")
+            self.assertEqual(len(CATALOG) + 1, self.count())
         self.search("Readable")
         expect(self.page.locator('.catalog-card[data-name="Readable"]')).to_contain_text("1 less common one")
 

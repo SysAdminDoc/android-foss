@@ -189,6 +189,7 @@
 			name: String(entry.name),
 			category: String(entry.category),
 			sourceHost: String(entry.sourceHost || ''),
+			added: String(entry.added || ''),
 			index,
 			categoryLabel: String(categoryLabel(entry.category)),
 			stores,
@@ -233,7 +234,7 @@
 			try {
 				return [prepareItem(entry, indexes, index)];
 			} catch (error) {
-				console.error(`Left out ${entry.name}:`, error);
+				console.error('Left out an entry:', entry, error);
 				return [];
 			}
 		});
