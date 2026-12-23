@@ -21,7 +21,7 @@ Browse 784 free and open-source Android apps without wading through a wall of li
 
 ## How to read the catalog
 
-Store metadata and repository activity can help you narrow a long list. They cannot prove that an app is safe or private. Review source, permissions, release notes, and signing details before installing anything important.
+Store metadata and repository activity can help you narrow a long list. They can't prove that an app is safe or private. Review source, permissions, release notes, and signing details before installing anything important.
 
 > [!CAUTION]
 > **Free and open-source Android is under threat.** New developer verification rules can restrict ordinary sideloading and third-party store installs. Read the current guidance and [Keep Android Open](https://keepandroidopen.org/).
