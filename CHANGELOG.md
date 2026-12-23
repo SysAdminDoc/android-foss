@@ -47,6 +47,7 @@
 - Every app now has the date it joined the list, going back to 2017. Sort by "Recently added" to see what's new.
 - Added an Atom feed with the 50 newest apps.
 - Search for a proprietary app, like Google Maps or WhatsApp, to see what can replace it. 133 of them are covered, and each card names the apps it's an alternative to.
+- Added `upstream_sync.py`, which lists the apps added, removed or changed in the upstream list since the last merge. It marks the ones left out here on purpose and doesn't edit anything.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 

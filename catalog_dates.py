@@ -7,6 +7,7 @@ from collections import Counter
 from datetime import date
 import re
 import subprocess
+from typing import Any
 
 
 # Older versions of the list used "-" bullets and other F-Droid address formats.
@@ -31,8 +32,8 @@ def shared_identities(apps: list[list[Identity]]) -> set[Identity]:
     return {identity for identity, count in counts.items() if count > 1}
 
 
-def carry_dates(apps: list[list[Identity]], known: dict[Identity, str], default: str | None) -> list[str | None]:
-    """Give each app the date of the earlier app it matches."""
+def look_up(apps: list[list[Identity]], known: dict[Identity, Any], default: Any = None) -> list[Any]:
+    """Give each app the value stored for the app it matches in another version of the list."""
     shared = shared_identities(apps)
     return [
         next((known[identity] for identity in app if identity in known and identity not in shared), default)
@@ -40,9 +41,9 @@ def carry_dates(apps: list[list[Identity]], known: dict[Identity, str], default:
     ]
 
 
-def dates_by_identity(apps: list[list[Identity]], dates: list[str]) -> dict[Identity, str]:
+def index_by_identity(apps: list[list[Identity]], values: list[Any]) -> dict[Identity, Any]:
     shared = shared_identities(apps)
-    return {identity: date for app, date in zip(apps, dates) for identity in app if identity not in shared}
+    return {identity: value for app, value in zip(apps, values) for identity in app if identity not in shared}
 
 
 def readme_versions() -> list[tuple[str, str]]:
@@ -78,18 +79,18 @@ def dates_from_versions(versions: list[tuple[str, str]]) -> dict[Identity, str]:
             app_identities(match["name"], match["source"], PACKAGE_RE.findall(match["rest"]))
             for match in ENTRY_RE.finditer(text)
         ]
-        known = dates_by_identity(apps, carry_dates(apps, known, day))
+        known = index_by_identity(apps, look_up(apps, known, day))
     return known
 
 
 def join_dates(apps: list[list[Identity]], known: dict[Identity, str]) -> list[str]:
     """Known dates first, then the git history, then today for an app that isn't committed yet."""
-    dates = carry_dates(apps, known, None)
+    dates = look_up(apps, known)
     if None not in dates:
         return dates
     try:
         history = dates_from_versions(readme_versions())
     except (OSError, subprocess.CalledProcessError):
         history = {}
-    found = carry_dates(apps, history, date.today().isoformat())
+    found = look_up(apps, history, date.today().isoformat())
     return [known_date or found_date for known_date, found_date in zip(dates, found)]

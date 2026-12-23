@@ -11,7 +11,7 @@ import sys
 from urllib.parse import urlparse
 
 from catalog_check import README, AppEntry, parse_entries, validate_duplicate_packages
-from catalog_dates import app_identities, dates_by_identity, join_dates
+from catalog_dates import app_identities, index_by_identity, join_dates
 from catalog_pages import render_feed, render_page
 
 
@@ -98,7 +98,7 @@ def add_join_dates(entries: list[dict], previous: list[dict]) -> None:
         ]
 
     dated = [item for item in previous if "added" in item]
-    known = dates_by_identity(identities(dated), [item["added"] for item in dated])
+    known = index_by_identity(identities(dated), [item["added"] for item in dated])
     for entry, day in zip(entries, join_dates(identities(entries), known)):
         entry["added"] = day
 

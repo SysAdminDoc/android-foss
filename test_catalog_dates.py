@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 
 import catalog_dates
-from catalog_dates import app_identities, carry_dates, dates_from_versions, join_dates
+from catalog_dates import app_identities, look_up, dates_from_versions, join_dates
 
 
 def app(name: str, source: str, *packages: str) -> list:
@@ -35,7 +35,7 @@ VERSIONS = [
 
 class CatalogDatesTests(unittest.TestCase):
     def test_dates_survive_renames_moves_and_old_formats(self) -> None:
-        dates = carry_dates([
+        dates = look_up([
             [("name", "new name")],
             [("name", "gone")],
             [("package", "org.shared.mail")],
@@ -48,12 +48,12 @@ class CatalogDatesTests(unittest.TestCase):
         known = dates_from_versions(VERSIONS[:1])
         apps = [app("Mail", "shared/repo", "org.shared.mail"), app("Calendar", "shared/repo", "org.shared.calendar")]
 
-        self.assertEqual(["2018-01-01", None], carry_dates(apps, known, None))
+        self.assertEqual(["2018-01-01", None], look_up(apps, known, None))
 
     def test_app_listed_twice_keeps_its_date(self) -> None:
         known = dates_from_versions(VERSIONS[:1])
 
-        self.assertEqual(["2018-01-01"] * 2, carry_dates([app("Gone", "gone/app")] * 2, known, None))
+        self.assertEqual(["2018-01-01"] * 2, look_up([app("Gone", "gone/app")] * 2, known, None))
 
     def test_history_is_read_only_for_unknown_apps(self) -> None:
         listed, committed, fresh = app("Mail", "shared/repo"), app("Gone", "gone/app"), app("Fresh", "fresh/app")
