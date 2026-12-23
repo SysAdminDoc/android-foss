@@ -98,16 +98,16 @@
 		return Object.values(sources).find(source => normalizeUrl(source.sourceUrl) === target) || null;
 	}
 
-	function trustEntry(entry, trustData) {
-		const entries = trustData && trustData.entries ? trustData.entries : {};
-		const named = entries[entry.name];
-		if (named && normalizeUrl(named.sourceUrl) === normalizeUrl(entry.sourceUrl)) return named;
-		return Object.values(entries).find(candidate => normalizeUrl(candidate.sourceUrl) === normalizeUrl(entry.sourceUrl)) || named || null;
+	function trustPackages(entry, trustData) {
+		const entries = trustData && trustData.entries ? Object.values(trustData.entries) : [];
+		const packages = entries.flatMap(candidate => candidate.packages || []);
+		return (entry.storeLinks || [])
+			.map(link => packages.find(item => item.store === link.store && item.packageId === link.packageId))
+			.filter(Boolean);
 	}
 
 	function prepareItem(entry, trustData, popularityData, index) {
-		const trust = trustEntry(entry, trustData);
-		const packages = trust && Array.isArray(trust.packages) ? trust.packages : [];
+		const packages = trustPackages(entry, trustData);
 		const stores = unique((entry.storeLinks || []).map(link => link.store));
 		const packageIds = unique([
 			...(entry.storeLinks || []).map(link => link.packageId),

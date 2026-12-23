@@ -2,11 +2,12 @@
 
 ## Unreleased
 
+- Fixed apps that share a name, such as the two called Messages, showing each other's permissions and flags.
 - Updated 68 source links that had moved to a new owner, name or host, so none of them depend on an old redirect. Syncthing-Lite and DroidFS were broken and work again.
 - Renamed five apps to match the stores: Chocola (was CuteMusic), Vanilla (CuteCalc), Quinio (Quire), Flex (Flexify) and Stratum (AuthenticatorPro).
 - Removed eight apps whose projects are archived or gone: Aniyomi, another.im, Discreet Launcher, NekoBox, OpenTune, PrivacyBlur, ReTerminal and Trekarta.
 - Refreshed store details, stars and release dates for the whole catalog.
-- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 548, 630 and 516 apps.
+- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 550, 632 and 518 apps.
 - Fixed seven apps that were labeled "No listed anti-features" even though their current release is flagged by F-Droid or IzzyOnDroid.
 - App cards now show the reproducible build badge next to the permission count instead of dropping it.
 - Added 39 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.

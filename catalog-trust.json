@@ -2513,26 +2513,26 @@
       "sourceUrl": "https://codeberg.org/comaps/comaps"
     },
     "Coffee": {
-      "line": 633,
+      "line": 632,
       "packages": [
         {
           "antiFeatures": [],
-          "lastUpdated": "2026-12-03",
-          "license": "GPL-3.0-only",
-          "packageId": "com.openappslabs.coffee",
-          "permissionCount": 8,
-          "repository": "IzzyOnDroid",
-          "reproducible": null,
+          "lastUpdated": "2026-08-11",
+          "license": "Apache-2.0",
+          "packageId": "com.github.muellerma.coffee",
+          "permissionCount": 7,
+          "repository": "F-Droid",
+          "reproducible": true,
           "sensitivePermissions": [
             "android.permission.POST_NOTIFICATIONS",
             "android.permission.WRITE_SETTINGS"
           ],
-          "sourceArchive": false,
-          "sourceCode": "https://github.com/OpenAppsLabs/Coffee",
-          "store": "IzzyOnDroid"
+          "sourceArchive": true,
+          "sourceCode": "https://github.com/mueller-ma/Coffee",
+          "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/OpenAppsLabs/Coffee"
+      "sourceUrl": "https://github.com/mueller-ma/Coffee"
     },
     "Compass": {
       "line": 567,
@@ -9618,22 +9618,24 @@
       "sourceUrl": "https://github.com/meshenger-app/meshenger-android"
     },
     "Messages": {
-      "line": 845,
+      "line": 844,
       "packages": [
         {
           "antiFeatures": [],
-          "lastUpdated": "2026-12-13",
+          "lastUpdated": "2026-11-06",
           "license": "GPL-3.0-only",
-          "packageId": "com.anindra.messages",
-          "permissionCount": 23,
+          "packageId": "org.prauga.messages",
+          "permissionCount": 42,
           "repository": "F-Droid",
           "reproducible": true,
           "sensitivePermissions": [
-            "android.permission.ACCESS_COARSE_LOCATION",
-            "android.permission.ACCESS_FINE_LOCATION",
+            "android.permission.CALL_PHONE",
             "android.permission.POST_NOTIFICATIONS",
             "android.permission.READ_CONTACTS",
             "android.permission.READ_EXTERNAL_STORAGE",
+            "android.permission.READ_MEDIA_AUDIO",
+            "android.permission.READ_MEDIA_IMAGES",
+            "android.permission.READ_MEDIA_VIDEO",
             "android.permission.READ_PHONE_STATE",
             "android.permission.READ_SMS",
             "android.permission.RECEIVE_SMS",
@@ -9642,11 +9644,11 @@
             "android.permission.WRITE_EXTERNAL_STORAGE"
           ],
           "sourceArchive": true,
-          "sourceCode": "https://github.com/an1ndra/Messages",
+          "sourceCode": "https://github.com/PVOT-OSS/Messages",
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/an1ndra/Messages"
+      "sourceUrl": "https://github.com/PVOT-OSS/Messages"
     },
     "Metadata Remover": {
       "line": 504,
@@ -17851,6 +17853,59 @@
       ],
       "sourceUrl": "https://github.com/woheller69/audiometry"
     },
+    "https://github.com/OpenAppsLabs/Coffee": {
+      "line": 633,
+      "packages": [
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-03",
+          "license": "GPL-3.0-only",
+          "packageId": "com.openappslabs.coffee",
+          "permissionCount": 8,
+          "repository": "IzzyOnDroid",
+          "reproducible": null,
+          "sensitivePermissions": [
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.WRITE_SETTINGS"
+          ],
+          "sourceArchive": false,
+          "sourceCode": "https://github.com/OpenAppsLabs/Coffee",
+          "store": "IzzyOnDroid"
+        }
+      ],
+      "sourceUrl": "https://github.com/OpenAppsLabs/Coffee"
+    },
+    "https://github.com/an1ndra/Messages": {
+      "line": 845,
+      "packages": [
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-13",
+          "license": "GPL-3.0-only",
+          "packageId": "com.anindra.messages",
+          "permissionCount": 23,
+          "repository": "F-Droid",
+          "reproducible": true,
+          "sensitivePermissions": [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            "android.permission.ACCESS_FINE_LOCATION",
+            "android.permission.POST_NOTIFICATIONS",
+            "android.permission.READ_CONTACTS",
+            "android.permission.READ_EXTERNAL_STORAGE",
+            "android.permission.READ_PHONE_STATE",
+            "android.permission.READ_SMS",
+            "android.permission.RECEIVE_SMS",
+            "android.permission.RECORD_AUDIO",
+            "android.permission.SEND_SMS",
+            "android.permission.WRITE_EXTERNAL_STORAGE"
+          ],
+          "sourceArchive": true,
+          "sourceCode": "https://github.com/an1ndra/Messages",
+          "store": "F-Droid"
+        }
+      ],
+      "sourceUrl": "https://github.com/an1ndra/Messages"
+    },
     "jtx Board": {
       "line": 719,
       "packages": [
@@ -18235,7 +18290,7 @@
       "sourceUrl": "https://github.com/bfabiszewski/ulogger-android"
     }
   },
-  "generatedAt": "2026-12-23T01:43:34Z",
+  "generatedAt": "2026-12-23T01:46:45Z",
   "schemaVersion": 1,
   "sources": {
     "fdroid": {

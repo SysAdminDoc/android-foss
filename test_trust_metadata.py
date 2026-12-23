@@ -6,6 +6,7 @@ from __future__ import annotations
 import unittest
 
 from catalog_check import AppEntry, StoreLink
+from contributor_check import trust_packages
 from trust_metadata import RepoIndex, build_catalog, manifest_permissions, normalize_index
 
 
@@ -63,6 +64,27 @@ class TrustMetadataTests(unittest.TestCase):
         )
         self.assertEqual("2026-06-03", package["lastUpdated"])
         self.assertTrue(package["sourceArchive"])
+
+    def test_apps_sharing_a_name_keep_their_own_packages(self) -> None:
+        apps = {name: {"packageName": name, "license": "MIT"} for name in ("org.one.messages", "org.two.messages")}
+        fdroid = RepoIndex("F-Droid", "fdroid.json", None, apps, {})
+        izzy = RepoIndex("IzzyOnDroid", "izzy.json", None, {}, {})
+        entries = [
+            AppEntry(
+                line,
+                "Messages",
+                f"https://example.test/{name}",
+                (StoreLink("F-Droid", f"https://f-droid.org/packages/{name}", name, line, "Messages"),),
+            )
+            for line, name in enumerate(apps, start=1)
+        ]
+
+        trust = build_catalog(entries, fdroid, izzy, verify=False, timeout=1.0)["entries"]
+
+        self.assertEqual(
+            [["org.one.messages"], ["org.two.messages"]],
+            [[package["packageId"] for package in trust_packages(entry, trust)] for entry in entries],
+        )
 
     def test_v2_index_metadata_is_supported(self) -> None:
         data = {

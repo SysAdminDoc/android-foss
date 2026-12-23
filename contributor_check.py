@@ -73,6 +73,8 @@ def load_trust_metadata() -> dict[str, dict[str, object]]:
 
 def trust_packages(entry: AppEntry, trust: dict[str, dict[str, object]]) -> list[dict[str, object]]:
     metadata = trust.get(entry.name)
+    if isinstance(metadata, dict) and metadata.get("sourceUrl", entry.source_url) != entry.source_url:
+        metadata = trust.get(entry.source_url)
     packages = metadata.get("packages") if isinstance(metadata, dict) else None
     if not isinstance(packages, list):
         return []

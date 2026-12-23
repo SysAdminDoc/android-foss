@@ -206,7 +206,9 @@ def build_catalog(
             if metadata is not None:
                 packages.append(metadata)
         if packages:
-            output_entries[entry.name] = {
+            # Two different apps can share a name, so the later one is stored under its source URL.
+            key = entry.source_url if entry.name in output_entries else entry.name
+            output_entries[key] = {
                 "line": entry.line_number,
                 "sourceUrl": entry.source_url,
                 "packages": packages,
