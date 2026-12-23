@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added 38 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
+- Added 39 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
 - Removed 23 apps that were archived, abandoned or taken down upstream.
 - New entries now need at least six months of active development before they're listed.
 

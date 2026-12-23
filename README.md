@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-GPLv3-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android-3ddc84.svg)](https://www.android.com/)
 
-Browse 791 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
+Browse 792 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
 
 [**Browse the live catalog**](https://sysadmindoc.github.io/android-foss/) · [Read how the evidence works](#how-to-read-the-catalog) · [Contribute an app](CONTRIBUTING.md)
 
@@ -322,6 +322,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ### • Diary
 
+* [**AdventureLog Client**](https://github.com/DesarrolloAntonio/AdventureLog-Client)
 * [**Daily You**](https://github.com/Demizo/Daily_You) <sup>**[[F-Droid](https://f-droid.org/packages/com.demizo.daily_you)]**</sup>
 * [**Easy Diary**](https://github.com/hanjoongcho/aaf-easydiary) <sup>**[[F-Droid](https://f-droid.org/packages/me.blog.korn123.easydiary)]**</sup>
 
