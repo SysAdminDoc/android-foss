@@ -19,7 +19,7 @@ REPOSITORY_FILES = "https://github.com/SysAdminDoc/android-foss/blob/master/"
 ATOM = "http://www.w3.org/2005/Atom"
 FEED_LENGTH = 50
 # XML can't hold these at all, not even escaped.
-NOT_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
+NOT_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ud800-\udfff\ufffe\uffff]")
 
 PAGE = """<!doctype html>
 <html lang="en" data-theme="dark">

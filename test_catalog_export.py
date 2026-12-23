@@ -39,7 +39,7 @@ class CatalogExportTests(unittest.TestCase):
     def test_feed_stays_valid_when_a_summary_holds_a_control_character(self) -> None:
         entry = {"name": "App", "category": "Tools", "sourceUrl": "https://example.test/app", "added": "2026-01-02",
                  "storeLinks": [{"store": "F-Droid", "url": "https://example.test", "packageId": "org.app"}]}
-        feed = render_feed([entry], {("F-Droid", "org.app"): "Bad\x08 & good"})
+        feed = render_feed([entry], {("F-Droid", "org.app"): "Bad\x08\ud83d & good"})
         self.assertIn("Bad & good", [node.text for node in ET.fromstring(feed.encode()).iter()])
 
     def test_feed_lists_the_newest_apps_with_distinct_times_and_addresses(self) -> None:

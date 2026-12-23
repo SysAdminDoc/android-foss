@@ -197,10 +197,10 @@ def gitlab_details(repos: list[SourceRepo], timeout: float) -> dict[str, dict[st
     """Records for up to GITLAB_BATCH projects by source URL. One GitLab doesn't return is left out."""
     query = {"query": GITLAB_QUERY, "variables": {"paths": [repo.api_name for repo in repos]}}
     _, reply = request_json(API_ROOTS["gitlab.com"], None, timeout, query)
-    projects = (reply.get("data") or {}).get("projects")
-    if not projects:
-        raise ValueError(f"GitLab returned no data: {reply.get('errors')}")
-    nodes = {node["fullPath"].casefold(): node for node in projects["nodes"]}
+    try:
+        nodes = {node["fullPath"].casefold(): node for node in reply["data"]["projects"]["nodes"]}
+    except (AttributeError, KeyError, TypeError) as error:
+        raise ValueError(f"GitLab returned no data: {str(reply)[:200]}") from error
     records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
     return {url: gitlab_record(node) for url, node in records.items() if node}
 
