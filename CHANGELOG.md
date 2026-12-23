@@ -40,6 +40,9 @@
 - The page says when its store details and star counts were last checked.
 - The Spanish page is now fully in Spanish, including categories, permissions and error messages. It uses each app's Spanish summary when the store has one.
 - Fixed the two guides in the list, which had a dead source button.
+- Cut the logo the page loads from 326 KB to 11 KB.
+- Searching no longer fills the browser's offline storage with a copy of the page for every search. The page still opens offline from any search address.
+- The page now has a content security policy, so the browser refuses scripts, images and connections from anywhere else.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 

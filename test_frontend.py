@@ -97,6 +97,14 @@ class FrontendTests(unittest.TestCase):
         self.assertEqual((512, 512), png_size(icon_sizes["512x512"]))
         self.assertEqual((1024, 1024), png_size(ROOT / "assets/brand/android-foss-mark.png"))
 
+    def test_header_logo_is_small_and_sharp(self):
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        image = re.search(r'<img src="([^"]+)" alt="" width="(\d+)"', page)
+        logo = ROOT / image.group(1)
+        self.assertLess(logo.stat().st_size, 15_000)
+        self.assertGreaterEqual(png_size(logo)[0], 3 * int(image.group(2)))
+        self.assertIn(f'<link rel="preload" href="{image.group(1)}"', page)
+
     def test_brand_archive_preserves_selected_direction(self):
         concepts = ROOT / "assets" / "brand" / "concepts"
         selection = json.loads((concepts / "selection.json").read_text(encoding="utf-8"))

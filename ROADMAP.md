@@ -15,27 +15,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Acceptance: both links open a styled page listing every app by category that works with JavaScript off, and a test keeps it in step with `catalog.json`.
   Complexity: M
 
-- [ ] P2 — Replace the preloaded 326 KB logo with a small one
-  Why: a 42-pixel logo outweighs the three compressed data files together.
-  Evidence: measured on the live site, 326 KB against about 115 KB
-  Touches: `assets/brand/`, `index.html`, `sw.js`
-  Acceptance: the header image is under 15 KB, stays sharp on high-density screens, and the master artwork is still in the repository.
-  Complexity: S
-
-- [ ] P2 — Stop caching a copy of the page for every search
-  Why: the service worker stores each `?q=` address, so searches pile up on the device.
-  Evidence: `sw.js` caches every same-origin GET
-  Touches: `sw.js`
-  Acceptance: ten different searches leave one cached copy of the page, and any `?q=` address still opens offline.
-  Complexity: S
-
-- [ ] P2 — Add a content security policy
-  Why: it limits the damage if store-written text is ever rendered unsafely.
-  Evidence: MDN's CSP guide covers the meta tag for static pages; the site loads nothing from other hosts
-  Touches: `index.html`
-  Acceptance: a policy limited to the site's own files is in place, with no console violations on load, search, theme change or offline use.
-  Complexity: S
-
 ### P3
 
 - [ ] P3 — Add a "recently added" view and feed

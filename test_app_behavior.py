@@ -143,6 +143,58 @@ class LoadingTests(PageTest):
         self.assertEqual([], self.errors)
 
 
+class OfflineTests(PageTest):
+    service_workers = "allow"
+
+    def setUp(self) -> None:
+        super().setUp()
+        self.blocked: list[str] = []
+        self.page.expose_function("reportBlocked", lambda address: self.blocked.append(address))
+        self.page.add_init_script("addEventListener('securitypolicyviolation', event => reportBlocked(event.blockedURI))")
+        self.open()
+        self.page.evaluate("""async () => {
+            await navigator.serviceWorker.ready;
+            if (!navigator.serviceWorker.controller) {
+                await new Promise(done => navigator.serviceWorker.addEventListener('controllerchange', done, { once: true }));
+            }
+        }""")
+
+    def cached_addresses(self) -> list[str]:
+        keys = self.page.evaluate("""async () => {
+            const names = await caches.keys();
+            const requests = await Promise.all(names.map(async name => (await caches.open(name)).keys()));
+            return requests.flat().map(request => request.url);
+        }""")
+        return [key.removeprefix(site) for key in keys]
+
+    def test_searches_share_one_cached_page_that_opens_offline(self) -> None:
+        for number in range(10):
+            self.open(f"?q=search{number}")
+        self.open("index.html?q=signal")
+        pages = [name for name in self.cached_addresses() if "?" in name or "." not in name or name.startswith("index.html")]
+        self.assertEqual([""], pages)
+
+        self.context.set_offline(True)
+        self.open("?q=tailscale")
+        self.assertIn("Tailscale", self.names())
+
+    def test_content_policy_allows_the_page_and_nothing_else(self) -> None:
+        self.search("calendar")
+        self.page.locator("#theme-select").select_option("light")
+        self.context.set_offline(True)
+        self.open("?lang=es&q=calendar")
+        self.assertEqual([], self.blocked)
+        self.context.set_offline(False)
+
+        self.page.evaluate("""() => {
+            document.body.append(Object.assign(document.createElement('script'), { textContent: 'window.injected = true' }));
+            document.body.append(Object.assign(document.createElement('img'), { src: 'https://example.invalid/pixel.png' }));
+        }""")
+        self.page.wait_for_function("document.querySelector('img[src*=invalid]').complete")
+        self.assertIsNone(self.page.evaluate("window.injected ?? null"))
+        self.assertEqual(["https://example.invalid/pixel.png", "inline"], sorted(self.blocked))
+
+
 class FilterTests(PageTest):
     def test_search_finds_an_app_by_package(self) -> None:
         self.open()
