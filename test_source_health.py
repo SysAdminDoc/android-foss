@@ -8,11 +8,19 @@ import unittest
 from unittest.mock import patch
 from urllib.error import HTTPError
 
-from source_health import SourceTarget, classify_github, classify_http
+import source_health
+from popularity_metadata import RepoMissing
+from source_health import HealthResult, SourceTarget, classify, classify_github, classify_http
 
 
-def target(url: str = "https://github.com/example/project") -> SourceTarget:
-    return SourceTarget(url=url, names=("Example",), lines=(42,))
+def target(url: str = "https://github.com/example/project", repository_id: int | None = None) -> SourceTarget:
+    return SourceTarget(url=url, names=("Example",), lines=(42,), repository_id=repository_id)
+
+
+def details(url: str, **changes: object) -> dict[str, object]:
+    today = datetime.now(timezone.utc).date().isoformat()
+    record = {"url": url, "repositoryId": 7, "archived": False, "sourceCreated": "2020-01-02", "sourcePushed": today}
+    return {**record, **changes}
 
 
 class SourceHealthTests(unittest.TestCase):
@@ -67,6 +75,61 @@ class SourceHealthTests(unittest.TestCase):
             result = classify_http(target("https://old.example/project"), timeout=1.0)
 
         self.assertEqual("missing", result.status)
+
+    def test_archived_repository_that_moved_is_reported_as_archived(self) -> None:
+        data = {"id": 7, "html_url": "https://github.com/new-owner/project", "archived": True}
+        with patch("source_health.request_json", return_value=(200, "https://api.github.com/repositories/7", {}, data)):
+            alone = classify_github(target(), timeout=1.0, stale_days=730)
+        batched = classify(target(), 1.0, 730, "token", details("https://github.com/new-owner/project", archived=True))
+
+        for result in (alone, batched):
+            self.assertEqual("archived", result.status)
+            self.assertIn("https://github.com/new-owner/project", result.detail)
+            self.assertEqual("https://github.com/new-owner/project", result.final_url)
+
+    def test_different_repository_id_is_replaced_on_every_host(self) -> None:
+        for url in ("https://github.com/example/project", "https://codeberg.org/example/project", "https://gitlab.com/example/project"):
+            with self.subTest(url=url):
+                self.assertEqual("replaced", classify(target(url, 6), 1.0, 730, None, details(url)).status)
+                self.assertEqual("active", classify(target(url, 7), 1.0, 730, None, details(url)).status)
+
+    def test_replaced_repository_fails_the_run(self) -> None:
+        result = HealthResult("https://github.com/example/project", "replaced", "", ("Example",), (42,))
+        with (
+            patch("sys.argv", ["source_health.py"]),
+            patch("source_health.load_targets", return_value=[target()]),
+            patch("source_health.classify_all", return_value=[result]),
+            patch("builtins.print"),
+        ):
+            self.assertEqual(1, source_health.main())
+
+    def test_token_is_sent_only_when_there_is_one(self) -> None:
+        for token, expected in (("secret", "Bearer secret"), (None, None)):
+            with patch("source_health.urlopen", side_effect=HTTPError("", 404, "Not Found", {}, None)) as opened:
+                result = classify_github(target(), timeout=1.0, stale_days=730, token=token)
+            self.assertEqual("missing", result.status)
+            self.assertEqual(expected, opened.call_args.args[0].get_header("Authorization"))
+
+    def test_outages_and_rate_limits_are_not_missing(self) -> None:
+        cases = {
+            HTTPError("", 403, "Forbidden", {"X-RateLimit-Remaining": "0"}, None): "rate-limited",
+            HTTPError("", 403, "Forbidden", {"Retry-After": "600"}, None): "rate-limited",
+            HTTPError("", 451, "Unavailable", {}, None): "missing",
+            HTTPError("", 502, "Bad Gateway", {}, None): "unreachable",
+            ConnectionResetError("dropped"): "unreachable",
+        }
+        for error, status in cases.items():
+            with self.subTest(status=status), patch("source_health.request_json", side_effect=error):
+                self.assertEqual(status, classify_github(target(), timeout=1.0, stale_days=730).status)
+
+    def test_renamed_gitlab_project_is_found_through_its_old_page(self) -> None:
+        with (
+            patch("source_health.repo_details", side_effect=RepoMissing("not found")),
+            patch("source_health.request_url", return_value=(200, "https://gitlab.com/new/project", {})),
+        ):
+            result = classify(target("https://gitlab.com/old/project"), 1.0, 730)
+
+        self.assertEqual("moved", result.status)
 
 
 if __name__ == "__main__":

@@ -4,17 +4,32 @@
 from __future__ import annotations
 
 from argparse import ArgumentParser
-from concurrent.futures import ThreadPoolExecutor, as_completed
-from dataclasses import dataclass
+from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass, replace
 from datetime import datetime, timezone
 import json
 import sys
 from typing import Any
-from urllib.error import HTTPError, URLError
+from urllib.error import HTTPError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
 from catalog_check import README, parse_entries
+from popularity_metadata import (
+    GONE_CODES,
+    NETWORK_ERRORS,
+    OUTPUT as POPULARITY,
+    RepoMissing,
+    SourceRepo,
+    batch_details,
+    date_only,
+    github_token,
+    load_previous,
+    rate_limited,
+    repo_details,
+    send_twice,
+    source_repo,
+)
 
 
 USER_AGENT = "android-foss-source-health/0.1"
@@ -25,6 +40,7 @@ class SourceTarget:
     url: str
     names: tuple[str, ...]
     lines: tuple[int, ...]
+    repository_id: int | None = None
 
 
 @dataclass(frozen=True)
@@ -35,6 +51,7 @@ class HealthResult:
     names: tuple[str, ...]
     lines: tuple[int, ...]
     final_url: str | None = None
+    created: str | None = None
 
     def as_dict(self) -> dict[str, Any]:
         return {
@@ -44,7 +61,13 @@ class HealthResult:
             "names": self.names,
             "lines": self.lines,
             "final_url": self.final_url,
+            "created": self.created,
         }
+
+
+def known_repository_ids() -> dict[str, int | None]:
+    """The repository IDs catalog-popularity.json recorded, by source URL."""
+    return {url: record.get("repositoryId") for url, record in load_previous(POPULARITY).items()}
 
 
 def load_targets(limit: int | None, host: str | None) -> list[SourceTarget]:
@@ -63,8 +86,9 @@ def load_targets(limit: int | None, host: str | None) -> list[SourceTarget]:
         names.append(entry.name)
         lines.append(entry.line_number)
 
+    known_ids = known_repository_ids()
     targets = [
-        SourceTarget(url=url, names=tuple(names), lines=tuple(lines))
+        SourceTarget(url=url, names=tuple(names), lines=tuple(lines), repository_id=known_ids.get(url))
         for url, (names, lines) in sorted(grouped.items(), key=lambda item: item[0].casefold())
     ]
     if host:
@@ -72,16 +96,38 @@ def load_targets(limit: int | None, host: str | None) -> list[SourceTarget]:
     return targets[:limit] if limit else targets
 
 
-def request_json(url: str, timeout: float) -> tuple[int, str, dict[str, str], Any]:
-    request = Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": USER_AGENT})
-    with urlopen(request, timeout=timeout) as response:
-        return response.status, response.geturl(), dict(response.headers), json.load(response)
+def request_json(url: str, timeout: float, token: str | None = None) -> tuple[int, str, dict[str, str], Any]:
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": USER_AGENT}
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+
+    def send() -> tuple[int, str, dict[str, str], Any]:
+        with urlopen(Request(url, headers=headers), timeout=timeout) as response:
+            return response.status, response.geturl(), dict(response.headers), json.load(response)
+
+    return send_twice(send)
 
 
 def request_url(url: str, timeout: float, method: str) -> tuple[int, str, dict[str, str]]:
-    request = Request(url, method=method, headers={"User-Agent": USER_AGENT})
-    with urlopen(request, timeout=timeout) as response:
-        return response.status, response.geturl(), dict(response.headers)
+    def send() -> tuple[int, str, dict[str, str]]:
+        request = Request(url, method=method, headers={"User-Agent": USER_AGENT})
+        with urlopen(request, timeout=timeout) as response:
+            return response.status, response.geturl(), dict(response.headers)
+
+    return send_twice(send)
+
+
+def classify_error(target: SourceTarget, error: Exception, service: str) -> HealthResult:
+    """Only an answer from the host makes a source missing. An outage or a rate limit says nothing about it."""
+    if not isinstance(error, HTTPError):
+        return HealthResult(target.url, "unreachable", f"{service} request failed: {error}", target.names, target.lines)
+    if rate_limited(error):
+        status = "rate-limited"
+    elif error.code in GONE_CODES or (error.code == 403 and service == "GitHub API"):
+        status = "missing"
+    else:
+        status = "unreachable"
+    return HealthResult(target.url, status, f"{service} HTTP {error.code}", target.names, target.lines)
 
 
 def github_api_url(source_url: str) -> str | None:
@@ -95,43 +141,76 @@ def github_api_url(source_url: str) -> str | None:
     return f"https://api.github.com/repos/{owner}/{repo}"
 
 
-def classify_github(target: SourceTarget, timeout: float, stale_days: int) -> HealthResult | None:
+def classify_github(
+    target: SourceTarget,
+    timeout: float,
+    stale_days: int,
+    token: str | None = None,
+) -> HealthResult | None:
     api_url = github_api_url(target.url)
     if api_url is None:
         return None
 
     try:
-        _, final_url, headers, data = request_json(api_url, timeout)
-    except HTTPError as error:
-        if error.code == 403 and error.headers.get("X-RateLimit-Remaining") == "0":
-            return HealthResult(target.url, "rate-limited", "GitHub API rate limit reached", target.names, target.lines)
-        if error.code == 404:
-            return HealthResult(target.url, "missing", "GitHub repository returned 404", target.names, target.lines)
-        return HealthResult(target.url, "missing", f"GitHub API HTTP {error.code}", target.names, target.lines)
-    except (TimeoutError, URLError) as error:
-        return HealthResult(target.url, "missing", f"GitHub API request failed: {error}", target.names, target.lines)
-
-    if final_url.rstrip("/") != api_url.rstrip("/"):
-        return HealthResult(target.url, "moved", f"GitHub API redirected to {final_url}", target.names, target.lines, final_url)
+        _, final_url, _, data = request_json(api_url, timeout, token)
+    except NETWORK_ERRORS as error:
+        return classify_error(target, error, "GitHub API")
 
     html_url = str(data.get("html_url", "")).rstrip("/")
+    moved = None
     if html_url and html_url.casefold() != target.url.rstrip("/").casefold():
-        return HealthResult(target.url, "moved", f"GitHub canonical URL is {html_url}", target.names, target.lines, html_url)
+        moved = html_url
+    elif final_url.rstrip("/").casefold() != api_url.rstrip("/").casefold():
+        moved = final_url
+    result = judge(target, stale_days, data.get("id"), data.get("archived"), data.get("pushed_at"), moved)
+    return replace(result, created=date_only(data.get("created_at")))
 
-    if data.get("archived") is True:
-        return HealthResult(target.url, "archived", "GitHub repository is archived", target.names, target.lines, html_url)
 
-    pushed_at = data.get("pushed_at")
-    if isinstance(pushed_at, str):
-        pushed = datetime.fromisoformat(pushed_at.replace("Z", "+00:00"))
-        age_days = (datetime.now(timezone.utc) - pushed).days
-        if age_days >= stale_days:
-            return HealthResult(target.url, "stale", f"last pushed {age_days} days ago", target.names, target.lines, html_url)
-        return HealthResult(target.url, "active", f"last pushed {age_days} days ago", target.names, target.lines, html_url)
+def classify_forge(target: SourceTarget, repo: SourceRepo, timeout: float, stale_days: int) -> HealthResult:
+    """Codeberg and GitLab, asked through their APIs because GitLab limits plain page requests."""
+    try:
+        return judge_details(target, stale_days, repo_details(repo, None, timeout))
+    except RepoMissing:
+        # GitLab doesn't list a renamed project under its old name, but the old page still redirects.
+        return classify_http(target, timeout)
+    except (*NETWORK_ERRORS, ValueError) as error:
+        return classify_error(target, error, repo.host)
 
-    remaining = headers.get("X-RateLimit-Remaining")
-    detail = f"GitHub repository reachable; rate remaining {remaining}" if remaining else "GitHub repository reachable"
-    return HealthResult(target.url, "active", detail, target.names, target.lines, html_url)
+
+def judge_details(target: SourceTarget, stale_days: int, details: dict[str, Any]) -> HealthResult:
+    """Judge a record from popularity_metadata's repository lookups."""
+    old, new = source_repo(target.url), source_repo(details["url"])
+    moved = details["url"] if old and new and new.api_name.casefold() != old.api_name.casefold() else None
+    result = judge(target, stale_days, details["repositoryId"], details["archived"], details["sourcePushed"], moved)
+    return replace(result, created=details["sourceCreated"])
+
+
+def judge(
+    target: SourceTarget,
+    stale_days: int,
+    repository_id: int | None,
+    archived: bool | None,
+    pushed_at: str | None,
+    moved: str | None,
+) -> HealthResult:
+    def result(status: str, detail: str) -> HealthResult:
+        return HealthResult(target.url, status, detail, target.names, target.lines, moved or target.url)
+
+    if target.repository_id is not None and repository_id is not None and repository_id != target.repository_id:
+        return result("replaced", f"repository ID was {target.repository_id}, is now {repository_id}")
+    # Archived comes first: a moved repository that's archived needs replacing, not a new link.
+    if archived is True:
+        return result("archived", "repository is archived" + (f" and moved to {moved}" if moved else ""))
+    if moved:
+        return result("moved", f"now at {moved}")
+    if not pushed_at:
+        return result("active", "repository reachable")
+
+    pushed = datetime.fromisoformat(pushed_at.replace("Z", "+00:00"))
+    if pushed.tzinfo is None:
+        pushed = pushed.replace(tzinfo=timezone.utc)
+    age_days = (datetime.now(timezone.utc) - pushed).days
+    return result("stale" if age_days >= stale_days else "active", f"last pushed {age_days} days ago")
 
 
 def classify_http(target: SourceTarget, timeout: float) -> HealthResult:
@@ -140,16 +219,12 @@ def classify_http(target: SourceTarget, timeout: float) -> HealthResult:
     except HTTPError as error:
         if error.code in {405, 501}:
             return classify_http_get(target, timeout)
-        if error.code == 404:
-            return HealthResult(target.url, "missing", "HTTP 404", target.names, target.lines)
-        if error.code == 429:
-            return HealthResult(target.url, "rate-limited", "HTTP 429", target.names, target.lines)
         if error.code in {301, 302, 303, 307, 308}:
             location = error.headers.get("Location")
             return HealthResult(target.url, "moved", f"HTTP {error.code} to {location}", target.names, target.lines, location)
-        return HealthResult(target.url, "missing", f"HTTP {error.code}", target.names, target.lines)
-    except (TimeoutError, URLError) as error:
-        return HealthResult(target.url, "missing", f"request failed: {error}", target.names, target.lines)
+        return classify_error(target, error, "source")
+    except NETWORK_ERRORS as error:
+        return classify_error(target, error, "source")
 
     if status == 429:
         return HealthResult(target.url, "rate-limited", "HTTP 429", target.names, target.lines, final_url)
@@ -163,25 +238,42 @@ def classify_http(target: SourceTarget, timeout: float) -> HealthResult:
 def classify_http_get(target: SourceTarget, timeout: float) -> HealthResult:
     try:
         status, final_url, _ = request_url(target.url, timeout, "GET")
-    except HTTPError as error:
-        if error.code == 404:
-            return HealthResult(target.url, "missing", "HTTP 404", target.names, target.lines)
-        if error.code == 429:
-            return HealthResult(target.url, "rate-limited", "HTTP 429", target.names, target.lines)
-        return HealthResult(target.url, "missing", f"HTTP {error.code}", target.names, target.lines)
-    except (TimeoutError, URLError) as error:
-        return HealthResult(target.url, "missing", f"request failed: {error}", target.names, target.lines)
+    except NETWORK_ERRORS as error:
+        return classify_error(target, error, "source")
 
     if final_url.rstrip("/") != target.url.rstrip("/"):
         return HealthResult(target.url, "moved", f"redirected to {final_url}", target.names, target.lines, final_url)
     return HealthResult(target.url, "active", f"HTTP {status}", target.names, target.lines, final_url)
 
 
-def classify(target: SourceTarget, timeout: float, stale_days: int) -> HealthResult:
-    github = classify_github(target, timeout, stale_days)
+def classify(
+    target: SourceTarget,
+    timeout: float,
+    stale_days: int,
+    token: str | None = None,
+    details: dict[str, Any] | HTTPError | None = None,
+) -> HealthResult:
+    if isinstance(details, HTTPError):
+        return classify_error(target, details, "batch request")
+    if details is not None:
+        return judge_details(target, stale_days, details)
+    github = classify_github(target, timeout, stale_days, token)
     if github is not None:
         return github
+    repo = source_repo(target.url)
+    if repo is not None:
+        return classify_forge(target, repo, timeout, stale_days)
     return classify_http(target, timeout)
+
+
+def classify_all(targets: list[SourceTarget], timeout: float, stale_days: int, workers: int = 8) -> list[HealthResult]:
+    token = github_token()
+    # Hundreds of single requests trip GitHub's burst limit, even signed in.
+    known = batch_details([repo for target in targets if (repo := source_repo(target.url))], token, timeout)
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as executor:
+        return list(
+            executor.map(lambda target: classify(target, timeout, stale_days, token, known.get(target.url)), targets)
+        )
 
 
 def print_text(results: list[HealthResult]) -> None:
@@ -210,20 +302,16 @@ def main() -> int:
     args = parser.parse_args()
 
     targets = load_targets(args.limit, args.host)
-    results: list[HealthResult] = []
-    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as executor:
-        futures = [executor.submit(classify, target, args.timeout, args.stale_days) for target in targets]
-        for future in as_completed(futures):
-            results.append(future.result())
-
+    results = classify_all(targets, args.timeout, args.stale_days, args.workers)
     results.sort(key=lambda result: (result.status, result.url.casefold()))
     if args.json:
         print(json.dumps([result.as_dict() for result in results], indent=2))
     else:
         print_text(results)
 
-    return 0
+    return 1 if any(result.status == "replaced" for result in results) else 0
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
     raise SystemExit(main())

@@ -46,20 +46,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Acceptance: `python contributor_check.py --all --skip-network` reports zero errors, and each exception has a written reason.
   Complexity: M
 
-- [ ] P1 — Detect archived and replaced GitHub repositories
-  Why: a reused repository name can send users to a stranger's code, and nothing would notice.
-  Evidence: GitHub's repo-jacking guide; Boost Security's awesome-go findings; `popularity_metadata.py` stores neither the repository ID nor the archived flag
-  Touches: `popularity_metadata.py`, `source_health.py`, `catalog-popularity.json`, their tests
-  Acceptance: the JSON holds each repository's numeric ID and archived state; a changed ID at the same URL is reported as `replaced` and fails the run.
-  Complexity: M
-
-- [ ] P1 — Use the GitHub token in `source_health.py` and report archived before moved
-  Why: 648 GitHub repositories can't be checked at 60 anonymous requests an hour, and a moved repository hides that it's archived.
-  Evidence: GitHub REST rate-limit documentation; `classify_github` returns `moved` before it reads `archived`
-  Touches: `source_health.py`, `test_source_health.py`
-  Acceptance: a full run finishes with no GitHub rate-limit results when `gh` is signed in, still works signed out, and an archived repository that also moved is reported as archived with its new address.
-  Complexity: S
-
 - [ ] P1 — Check the six-month age rule automatically
   Why: the rule is written down but every submission is checked by hand.
   Evidence: offa/android-foss #787, where the maintainer asked for automation; `CONTRIBUTING.md` criterion 9
@@ -181,13 +167,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Evidence: measured, 694 apps have `minSdkVersion` in the store indexes; F-Droid 2.0's device filter
   Touches: `trust_metadata.py`, `assets/app.js`, `index.html`
   Acceptance: choosing an Android version hides apps that need a newer one, and cards show the requirement.
-  Complexity: M
-
-- [ ] P3 — Add activity data for Codeberg and GitLab apps
-  Why: 76 apps on those hosts show no stars, release or source date, so they rank lower in the default sort.
-  Evidence: measured, 39 Codeberg and 37 GitLab entries; `popularity_metadata.py` handles only github.com
-  Touches: `popularity_metadata.py`, `test_popularity_metadata.py`, `assets/app.js`
-  Acceptance: public repositories on both hosts have stars, release and last-activity dates, and a rate limit on one host doesn't fail the run.
   Complexity: M
 
 - [ ] P3 — Offer an Obtainium link for apps with no store listing

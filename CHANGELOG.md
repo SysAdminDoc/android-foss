@@ -18,6 +18,8 @@
 - Added 38 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
 - Removed 23 apps that were archived, abandoned or taken down upstream.
 - New entries now need at least six months of active development before they're listed.
+- Apps hosted on Codeberg and GitLab now show stars, forks and their latest release date, which only GitHub apps had before.
+- The catalog now records each repository's ID, so a link that starts leading to somebody else's project gets caught.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 
