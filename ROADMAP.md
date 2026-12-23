@@ -31,13 +31,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
   Acceptance: a test loads the page and covers normal load, a failed optional file, blocked storage, a search and one filter; undoing either P0 fix makes it fail.
   Complexity: M
 
-- [ ] P1 — Report store links whose package has left the store, and repair the 17 found
-  Why: `trust_metadata.py` skips missing packages without a word, so users get a dead button and no warnings.
-  Evidence: measured, 17 links return 404 and are absent from the live indexes: Infinity for Reddit, Openlib, SpotiFlyer, File Manager, OpenBoard, blabber.im, Manyverse, My Brain, PocketDhamma, Atomic: Periodic Table, Canta (now `io.github.samolego.canta`), Orgzly, Granular Volume, UpVPN, RadarWeather, RUTMath, APatch (F-Droid link only)
-  Touches: `trust_metadata.py`, `test_trust_metadata.py`, `README.md`, generated JSON
-  Acceptance: `python trust_metadata.py` lists every catalog package missing from its store index and exits non-zero; after the repairs it lists none.
-  Complexity: M
-
 - [ ] P1 — Name permissions and anti-features on cards, and stop flagging routine or expired ones
   Why: a bare count can't be judged, and 177 of the 550 permission warnings are only for notifications or legacy storage.
   Evidence: measured; Android `uses-permission` documentation (`maxSdkVersion`); F-Droid 2.1 alpha shows permissions in app details

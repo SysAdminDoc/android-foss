@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-GPLv3-yellow.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Android-3ddc84.svg)](https://www.android.com/)
 
-Browse 784 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
+Browse 779 free and open-source Android apps without wading through a wall of links. Search by category, store, source host, update age, and published trust metadata.
 
 [**Browse the live catalog**](https://sysadmindoc.github.io/android-foss/) · [Read how the evidence works](#how-to-read-the-catalog) · [Contribute an app](CONTRIBUTING.md)
 
@@ -227,7 +227,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Cromite**](https://github.com/uazo/cromite)
 * [**DuckDuckGo Privacy Browser**](https://github.com/duckduckgo/Android) <sup>**[[F-Droid](https://f-droid.org/packages/com.duckduckgo.mobile.android)]**</sup>
 * [**EinkBro**](https://github.com/plateaukao/einkbro) <sup>**[[F-Droid](https://f-droid.org/packages/info.plateaukao.einkbro)]**</sup>
-* [**Fennec**](https://hg.mozilla.org/releases/mozilla-esr68) <sup>**[[F-Droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid)]**</sup>
+* [**Fennec**](https://github.com/mozilla-firefox/firefox) <sup>**[[F-Droid](https://f-droid.org/packages/org.mozilla.fennec_fdroid)]**</sup>
 * [**FFUpdater**](https://github.com/Tobi823/ffupdater) <sup>**[[F-Droid](https://f-droid.org/packages/de.marmaro.krt.ffupdater)]**</sup>
 * [**FOSS Browser**](https://codeberg.org/Gaukler_Faun/FOSS_Browser) <sup>**[[F-Droid](https://f-droid.org/packages/de.baumann.browser)]**</sup>
 * [**Fulguris Web Browser**](https://github.com/Slion/Fulguris) <sup>**[[F-Droid](https://f-droid.org/packages/net.slions.fulguris.full.fdroid)]**</sup>
@@ -296,7 +296,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Fedilab**](https://codeberg.org/tom79/Fedilab) <sup>**[[F-Droid](https://f-droid.org/packages/fr.gouv.etalab.mastodon)]**</sup>
 * [**Hacki**](https://github.com/Livinglist/Hacki) <sup>**[[F-Droid](https://f-droid.org/packages/com.jiaqifeng.hacki)]**</sup>
 * [**Husky**](https://github.com/captainepoch/husky) <sup>**[[F-Droid](https://f-droid.org/packages/su.xash.husky)]**</sup>
-* [**Infinity for Reddit**](https://github.com/Docile-Alligator/Infinity-For-Reddit) <sup>**[[F-Droid](https://f-droid.org/packages/ml.docilealligator.infinityforreddit)]**</sup>
+* [**Infinity for Reddit**](https://github.com/Docile-Alligator/Infinity-For-Reddit)
 * [**Jerboa**](https://github.com/LemmyNet/jerboa) <sup>**[[F-Droid](https://f-droid.org/packages/com.jerboa)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.jerboa)]**</sup>
 * [**OctoDroid**](https://github.com/slapperwan/gh4a) <sup>**[[F-Droid](https://f-droid.org/packages/com.gh4a)]**</sup>
 * [**Odysee**](https://github.com/OdyseeTeam/odysee-android-floss) <sup>**[[F-Droid](https://f-droid.org/packages/com.odysee.floss)]**</sup>
@@ -378,9 +378,8 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**LibreTorrent**](https://github.com/proninyaroslav/libretorrent) <sup>**[[F-Droid](https://f-droid.org/packages/org.proninyaroslav.libretorrent)]**</sup>
 * [**Myne**](https://github.com/Pool-Of-Tears/Myne) <sup>**[[F-Droid](https://f-droid.org/packages/com.starry.myne)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.starry.myne)]**</sup>
 * [**Navit**](https://github.com/navit-gps/navit) <sup>**[[F-Droid](https://f-droid.org/packages/org.navitproject.navit)]**</sup>
-* [**Openlib**](https://github.com/dstark5/Openlib) <sup>**[[F-Droid](https://f-droid.org/packages/com.app.openlib)]**</sup>
+* [**Openlib**](https://github.com/dstark5/Openlib)
 * [**Seal**](https://github.com/JunkFood02/Seal) <sup>**[[F-Droid](https://f-droid.org/packages/com.junkfood.seal)]**</sup>
-* [**SpotiFlyer**](https://github.com/Shabinder/SpotiFlyer) <sup>**[[F-Droid](https://f-droid.org/packages/com.shabinder.spotiflyer)]**</sup>
 * [**TorrServe**](https://github.com/YouROK/TorrServe) <sup>**[[F-Droid](https://f-droid.org/packages/ru.yourok.torrserve)]**</sup>
 * [**YTDLnis**](https://github.com/deniscerri/ytdlnis) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.deniscerri.ytdl)]**</sup>
 
@@ -411,7 +410,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 * [**Amaze**](https://github.com/TeamAmaze/AmazeFileManager) <sup>**[[F-Droid](https://f-droid.org/packages/com.amaze.filemanager)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.amaze.filemanager)]**</sup>
 * [**Continuum Explorer Memories**](https://github.com/johakovi/Continuum-Explorer-Memories)
-* [**File Manager**](https://gitlab.com/axet/android-file-manager) <sup>**[[F-Droid](https://f-droid.org/packages/com.github.axet.filemanager)]**</sup>
+* [**File Manager**](https://gitlab.com/axet/android-file-manager)
 * [**Fossify File Manager**](https://github.com/FossifyOrg/File-Manager) <sup>**[[F-Droid](https://f-droid.org/packages/org.fossify.filemanager)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.fossify.filemanager)]**</sup>
 * [**Ghost Commander**](https://sourceforge.net/p/ghostcommander/svn/HEAD/tree) <sup>**[[F-Droid](https://f-droid.org/packages/com.ghostsq.commander)]**</sup>
 * [**Little File Explorer**](https://github.com/martinmimigames/little-file-explorer) <sup>**[[F-Droid](https://f-droid.org/packages/com.martinmimigames.simplefileexplorer)]**</sup>
@@ -438,7 +437,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 ### • Finance
 
 * [**Arru**](https://github.com/KSSidll/Arru) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.kssidll.arru)]**</sup>
-* [**CryptoTracker**](https://github.com/judemont/cryptotracker) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/jdm.apps.cryptotracker)]**</sup>
 * [**Currencies**](https://github.com/sal0max/currencies) <sup>**[[F-Droid](https://f-droid.org/packages/de.salomax.currencies)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/de.salomax.currencies)]**</sup>
 * [**Gem Wallet**](https://github.com/gemwalletcom/wallet) <sup>**[[F-Droid](https://f-droid.org/packages/com.gemwallet.android)]**</sup>
 * [**GreenStash**](https://github.com/Pool-Of-Tears/GreenStash) <sup>**[[F-Droid](https://f-droid.org/packages/com.starry.greenstash)]**</sup>
@@ -527,7 +525,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Indic Keyboard**](https://gitlab.com/indicproject/indic-keyboard) <sup>**[[F-Droid](https://f-droid.org/packages/org.smc.inputmethod.indic)]**</sup>
 * [**KryptEY**](https://github.com/amnesica/KryptEY) <sup>**[[F-Droid](https://f-droid.org/packages/com.amnesica.kryptey)]**</sup>
 * [**LeanType**](https://github.com/LeanBitLab/LeanType) <sup>**[[F-Droid](https://f-droid.org/packages/com.leanbitlab.leantype)]**</sup>
-* [**OpenBoard**](https://github.com/openboard-team/openboard) <sup>**[[F-Droid](https://f-droid.org/packages/org.dslul.openboard.inputmethod.latin)]**</sup>
 * [**Simple Keyboard**](https://github.com/rkkr/simple-keyboard) <sup>**[[F-Droid](https://f-droid.org/packages/rkr.simplekeyboard.inputmethod)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/rkr.simplekeyboard.inputmethod)]**</sup>
 * [**Stroke Input Method (筆畫輸入法)**](https://github.com/stroke-input/stroke-input-android) <sup>**[[F-Droid](https://f-droid.org/packages/io.github.yawnoc.strokeinput)]**</sup>
 * [**Thumb-Key**](https://github.com/dessalines/thumb-key) <sup>**[[F-Droid](https://f-droid.org/packages/com.dessalines.thumbkey)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.dessalines.thumbkey)]**</sup>
@@ -597,7 +594,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 ### • Messaging
 
 * [**ArcaneChat**](https://github.com/ArcaneChat/android) <sup>**[[F-Droid](https://f-droid.org/packages/chat.delta.lite)]**</sup>
-* [**blabber.im**](https://codeberg.org/kriztan/blabber.im) <sup>**[[F-Droid](https://f-droid.org/packages/de.pixart.messenger)]**</sup>
+* [**blabber.im**](https://codeberg.org/kriztan/blabber.im)
 * [**Briar**](https://code.briarproject.org/briar/briar) <sup>**[[F-Droid](https://f-droid.org/packages/org.briarproject.briar.android)]**</sup>
 * [**Conversations**](https://codeberg.org/iNPUTmice/Conversations) <sup>**[[F-Droid](https://f-droid.org/packages/eu.siacs.conversations)]**</sup>
     * [**Cheogram**](https://git.sr.ht/~singpolyma/cheogram-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.cheogram.android)]**</sup>
@@ -611,7 +608,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Jami**](https://git.jami.net/savoirfairelinux/jami-client-android) <sup>**[[F-Droid](https://f-droid.org/packages/cx.ring)]**</sup>
 * [**Jitsi Meet**](https://github.com/jitsi/jitsi-meet) <sup>**[[F-Droid](https://f-droid.org/packages/org.jitsi.meet)]**</sup>
 * [**Launch Chat**](https://github.com/vinaygopinath/launch-chat) <sup>**[[F-Droid](https://f-droid.org/packages/org.vinaygopinath.launchchat)]**</sup>
-* [**Manyverse**](https://gitlab.com/staltz/manyverse) <sup>**[[F-Droid](https://f-droid.org/packages/se.manyver)]**</sup>
 * [**Mastodon**](https://github.com/mastodon/mastodon-android) <sup>**[[F-Droid](https://f-droid.org/packages/org.joinmastodon.android)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.joinmastodon.android)]**</sup>
     * [**Moshidon**](https://github.com/LucasGGamerM/moshidon) <sup>**[[F-Droid](https://f-droid.org/packages/org.joinmastodon.android.moshinda)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/org.joinmastodon.android.moshinda)]**</sup>
 * [**Mercurygram**](https://github.com/Mercurygram/Mercurygram) <sup>**[[F-Droid](https://f-droid.org/packages/it.belloworld.mercurygram)]**</sup>
@@ -663,14 +659,14 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Helio**](https://github.com/helio-fm/helio-sequencer) <sup>**[[F-Droid](https://f-droid.org/packages/fm.helio)]**</sup>
 * [**Hexpress**](https://github.com/jmiskovic/hexpress) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.castlewrath.hexpress)]**</sup>
 * [**Liedgutverzeichnis**](https://codeberg.org/LiedgutDatenbank/Liedgutverzeichnis) <sup>**[[F-Droid](https://f-droid.org/packages/de.thefeiter.liedgutverzeichnis)]**</sup>
-* [**Metronome**](https://github.com/thetwom/toc2) <sup>**[[F-Droid](https://f-droid.org/packages/de.moekadu.metronome)]**</sup>
+* [**Metronome**](https://codeberg.org/thetwom/metronome) <sup>**[[F-Droid](https://f-droid.org/packages/de.moekadu.metronomenext)]**</sup>
 * [**Musekit**](https://codeberg.org/kwasow/Musekit) <sup>**[[F-Droid](https://f-droid.org/packages/com.kwasow.musekit)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.kwasow.musekit)]**</sup>
 * [**Noice**](https://github.com/trynoice/android-app) <sup>**[[F-Droid](https://f-droid.org/packages/com.github.ashutoshgngwr.noice)]**</sup>
 * [**Noten Learnen**](https://github.com/MelvilQ/noten-lernen) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/de.melvil.noten)]**</sup>
 * [**Practice Suite**](https://codeberg.org/Berker/practice_suite) <sup>**[[F-Droid](https://f-droid.org/packages/com.berkersen.practicesuite)]**</sup>
 * [**Rush**](https://github.com/shub39/Rush) <sup>**[[F-Droid](https://f-droid.org/packages/com.shub39.rush)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.shub39.rush)]**</sup>
 * [**Tack**](https://github.com/patzly/tack-android) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/xyz.zedler.patrick.tack)]**</sup>
-* [**Tuner**](https://github.com/thetwom/Tuner) <sup>**[[F-Droid](https://f-droid.org/packages/de.moekadu.tuner)]**</sup>
+* [**Tuner**](https://codeberg.org/thetwom/Tuner) <sup>**[[F-Droid](https://f-droid.org/packages/de.moekadu.tuner)]**</sup>
 
 ### • Music & Audio Player
 
@@ -722,7 +718,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Markor**](https://github.com/gsantner/markor) <sup>**[[F-Droid](https://f-droid.org/packages/net.gsantner.markor)]**</sup>
 * [**Memento**](https://github.com/mwarning/Memento) <sup>**[[F-Droid](https://f-droid.org/packages/de.mwarning.memento)]**</sup>
 * [**Moe Memos**](https://github.com/mudkipme/MoeMemosAndroid) <sup>**[[F-Droid](https://f-droid.org/packages/me.mudkip.moememos)]**</sup>
-* [**My Brain**](https://github.com/mhss1/MyBrain) <sup>**[[F-Droid](https://f-droid.org/packages/com.mhss.app.mybrain)]**</sup>
+* [**My Brain**](https://github.com/mhss1/MyBrain)
 * [**neutriNote**](https://github.com/appml/neutrinote) <sup>**[[F-Droid](https://f-droid.org/packages/com.appmindlab.nano)]**</sup>
 * [**Nextcloud Notes**](https://github.com/nextcloud/notes-android) <sup>**[[F-Droid](https://f-droid.org/packages/it.niedermann.owncloud.notes)]**</sup>
 * [**Notally**](https://github.com/OmGodse/Notally) <sup>**[[F-Droid](https://f-droid.org/packages/com.omgodse.notally)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.omgodse.notally)]**</sup>
@@ -776,7 +772,6 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ### • Privacy & Security
 
-* [**AirGuard: AirTag tracking protection**](https://github.com/seemoo-lab/AirGuard) <sup>**[[F-Droid](https://f-droid.org/packages/de.seemoo.at_tracking_detection)]**</sup>
 * [**AppVerifier BG**](https://github.com/RoundSalmon4/AppVerifierBG) <sup>**[[F-Droid](https://f-droid.org/packages/com.roundsalmon4.appverifier)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.roundsalmon4.appverifier)]**</sup>
 * [**Exodus**](https://github.com/Exodus-Privacy/exodus-android-app) <sup>**[[F-Droid](https://f-droid.org/packages/org.eu.exodus_privacy.exodusprivacy)]**</sup>
 * [**KyuubiMask**](https://github.com/soraiyu/KyuubiMask) <sup>**[[F-Droid](https://f-droid.org/packages/com.rtneg.kyuubimask)]**</sup>
@@ -805,7 +800,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Bhagavad Gita**](https://github.com/WirelessAlien/BhagavadGitaApp) <sup>**[[F-Droid](https://f-droid.org/packages/com.wirelessalien.android.bhagavadgita)]**</sup>
 * [**Dharmik**](https://github.com/shub39/Dharmik) <sup>**[[F-Droid](https://f-droid.org/packages/com.shub39.dharmik.online)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.shub39.dharmik.online)]**</sup>
 * [**Mizan**](https://github.com/Hotaro26/mizan)
-* [**PocketDhamma**](https://github.com/s4nj1th/pocket-dhamma) <sup>**[[F-Droid](https://f-droid.org/packages/com.s4nj1th.pocket_dhamma)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.s4nj1th.pocket_dhamma)]**</sup>
+* [**PocketDhamma**](https://github.com/s4nj1th/pocket-dhamma) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.s4nj1th.pocket_dhamma)]**</sup>
 
 ### • RSS Readers
 
@@ -826,7 +821,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ### • Science & Education
 
-* [**Atomic: Periodic Table**](https://github.com/JLindemann42/Atomic-Periodic-Table.Android) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.jlindemann.science)]**</sup>
+* [**Atomic: Periodic Table**](https://github.com/JLindemann42/Atomic-Periodic-Table.Android)
 * [**Brainf**](https://github.com/fredhappyface/android.brainf) <sup>**[[F-Droid](https://f-droid.org/packages/com.fredhappyface.brainf)]**</sup>
 * [**Bubble**](https://github.com/woheller69/level) <sup>**[[F-Droid](https://f-droid.org/packages/org.woheller69.level)]**</sup>
 * [**Git+ Coach**](https://github.com/vishal2376/git-coach) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.vishal2376.gitcoach)]**</sup>
@@ -880,7 +875,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**aShell You**](https://github.com/DP-Hridayan/aShellYou) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/in.hridayan.ashell)]**</sup>
 * [**Auditor**](https://github.com/GrapheneOS/Auditor)
 * [**AutoPie**](https://github.com/cryptrr/AutoPie)
-* [**Canta**](https://github.com/samolego/Canta) <sup>**[[F-Droid](https://f-droid.org/packages/org.samo_lego.canta)]**</sup>
+* [**Canta**](https://github.com/samolego/Canta) <sup>**[[F-Droid](https://f-droid.org/packages/io.github.samolego.canta)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/io.github.samolego.canta)]**</sup>
 * [**Captive Portal Controller**](https://github.com/MuntashirAkon/CaptivePortalController) <sup>**[[F-Droid](https://f-droid.org/packages/io.github.muntashirakon.captiveportalcontroller)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/io.github.muntashirakon.captiveportalcontroller)]**</sup>
 * [**CPU Info**](https://github.com/kamgurgul/cpu-info) <sup>**[[F-Droid](https://f-droid.org/packages/com.kgurgul.cpuinfo)]**</sup>
 * [**Dark theme**](https://github.com/phstudio2/Darktheme) <sup>**[[F-Droid](https://f-droid.org/packages/com.phstudio.darktheme)]**</sup>
@@ -890,7 +885,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Geto**](https://github.com/T31n/Geto) <sup>**[[F-Droid](https://f-droid.org/packages/com.android.geto)]**</sup>
 * [**Headwind MDM Agent**](https://github.com/h-mdm/hmdm-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.hmdm.launcher)]**</sup>
 * [**Inure App Manager (Trial)**](https://github.com/Hamza417/Inure) <sup>**[[F-Droid](https://f-droid.org/packages/app.simple.inure)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/app.simple.inure)]**</sup>
-* [**LibChecker**](https://github.com/zhaobozhen/LibChecker) <sup>**[[F-Droid](https://f-droid.org/packages/com.absinthe.libchecker)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.absinthe.libchecker)]**</sup>
+* [**LibChecker**](https://github.com/LibChecker/LibChecker) <sup>**[[F-Droid](https://f-droid.org/packages/com.absinthe.libchecker)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.absinthe.libchecker)]**</sup>
 * [**LogFox**](https://github.com/F0x1d/LogFox) <sup>**[[F-Droid](https://f-droid.org/packages/com.f0x1d.logfox)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.f0x1d.logfox)]**</sup>
 * [**Network Survey**](https://github.com/christianrowlands/android-network-survey) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.craxiom.networksurvey)]**</sup>
 * [**Nix-on-Droid**](https://github.com/nix-community/nix-on-droid) <sup>**[[F-Droid](https://f-droid.org/packages/com.termux.nix)]**</sup>
@@ -928,7 +923,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 * [**1List**](https://github.com/lolo-io/OneList) <sup>**[[F-Droid](https://f-droid.org/packages/com.lolo.io.onelist)]**</sup>
 * [**Everyday Tasks**](https://github.com/jenspfahl/EverydayTasks) <sup>**[[F-Droid](https://f-droid.org/packages/de.jepfa.personaltasklogger)]**</sup>
-* [**Orgzly**](https://github.com/orgzly/orgzly-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.orgzly)]**</sup>
+* [**Orgzly**](https://github.com/orgzly/orgzly-android)
 * [**PocketPlan**](https://github.com/RayLeaf-Studios/PocketPlan) <sup>**[[F-Droid](https://f-droid.org/packages/com.pocket_plan.j7_003)]**</sup>
 * [**Tasks.org**](https://github.com/tasks/tasks) <sup>**[[F-Droid](https://f-droid.org/packages/org.tasks)]**</sup>
 
@@ -947,7 +942,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**LinkSheet**](https://github.com/LinkSheet/LinkSheet) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/fe.linksheet)]**</sup>
 * [**Tarnhelm**](https://github.com/lz233/Tarnhelm) <sup>**[[F-Droid](https://f-droid.org/packages/cn.ac.lz233.tarnhelm)]**</sup>
 * [**Untracker**](https://github.com/zhanghai/Untracker) <sup>**[[F-Droid](https://f-droid.org/packages/me.zhanghai.android.untracker)]**</sup>
-* [**UntrackMe**](https://framagit.org/tom79/nitterizeme) <sup>**[[F-Droid](https://f-droid.org/packages/app.fedilab.nitterizeme)]**</sup>
+* [**UntrackMe**](https://codeberg.org/tom79/UntrackMe) <sup>**[[F-Droid](https://f-droid.org/packages/app.fedilab.nitterizeme)]**</sup>
 * [**URLCheck**](https://github.com/TrianguloY/URLCheck) <sup>**[[F-Droid](https://f-droid.org/packages/com.trianguloy.urlchecker)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.trianguloy.urlchecker)]**</sup>
 
 ### • Utilities
@@ -965,7 +960,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**DeadHash**](https://github.com/CodeDead/DeadHash-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.codedead.deadhash)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.codedead.deadhash)]**</sup>
 * [**droidVNC-NG**](https://github.com/bk138/droidVNC-NG) <sup>**[[F-Droid](https://f-droid.org/packages/net.christianbeier.droidvnc_ng)]**</sup>
 * [**EtchDroid**](https://github.com/EtchDroid/EtchDroid) <sup>**[[F-Droid](https://f-droid.org/packages/eu.depau.etchdroid)]**</sup>
-* [**Granular Volume: Quiet Dial**](https://github.com/Rzuss/granular-volume) <sup>**[[F-Droid](https://f-droid.org/packages/granularvolume.com)]**</sup>
+* [**Granular Volume: Quiet Dial**](https://github.com/Rzuss/granular-volume)
 * [**HexViewer**](https://github.com/Keidan/HexViewer) <sup>**[[F-Droid](https://f-droid.org/packages/fr.ralala.hexviewer)]**</sup>
 * [**InviZible Pro**](https://github.com/Gedsh/InviZible) <sup>**[[F-Droid](https://f-droid.org/packages/pan.alexander.tordnscrypt.stable)]**</sup>
 * [**Json List**](https://github.com/SJ14Apps/JsonList) <sup>**[[F-Droid](https://f-droid.org/packages/com.sjapps.jsonlist)]**</sup>
@@ -1021,7 +1016,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**ProtonVPN**](https://github.com/ProtonVPN/android-app) <sup>**[[F-Droid](https://f-droid.org/packages/ch.protonvpn.android)]**</sup>
 * [**Riseup VPN**](https://0xacab.org/leap/bitmask_android) <sup>**[[F-Droid](https://f-droid.org/packages/se.leap.riseupvpn)]**</sup>
 * [**Tailscale**](https://github.com/tailscale/tailscale-android) <sup>**[[F-Droid](https://f-droid.org/packages/com.tailscale.ipn)]**</sup>
-* [**UpVPN**](https://github.com/upvpn/upvpn-app) <sup>**[[F-Droid](https://f-droid.org/packages/app.upvpn.upvpn)]**</sup>
+* [**UpVPN**](https://github.com/upvpn/upvpn-app)
 * [**WG Tunnel**](https://github.com/wgtunnel/android) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.zaneschepke.wireguardautotunnel)]**</sup>
 * [**WireGuard**](https://git.zx2c4.com/wireguard-android)
 
@@ -1049,7 +1044,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Cirrus**](https://github.com/woheller69/omweather) <sup>**[[F-Droid](https://f-droid.org/packages/org.woheller69.omweather)]**</sup>
 * [**Clima**](https://codeberg.org/Lacerte/clima) <sup>**[[F-Droid](https://f-droid.org/packages/co.prestosole.clima)]**</sup>
 * [**Overmorrow Weather**](https://github.com/bmaroti9/Overmorrow) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.marotidev.Overmorrow)]**</sup>
-* [**RadarWeather**](https://github.com/woheller69/weather) <sup>**[[F-Droid](https://f-droid.org/packages/org.woheller69.weather)]**</sup>
+* [**RadarWeather**](https://github.com/woheller69/weather)
 * [**Rain**](https://github.com/darkmoonight/Rain) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/com.yoshi.rain)]**</sup>
 * [**Tiny Weather Forecast Germany**](https://codeberg.org/Starfish/TinyWeatherForecastGermany) <sup>**[[F-Droid](https://f-droid.org/packages/de.kaffeemitkoffein.tinyweatherforecastgermany)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/de.kaffeemitkoffein.tinyweatherforecastgermany)]**</sup>
 * [**Weather**](https://github.com/sunilpaulmathew/Weather) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/in.sunilpaulmathew.weatherwidget)]**</sup>
@@ -1086,7 +1081,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 * [**Geoperion**](https://github.com/vulnerabbity/Geoperion) <sup>**[[F-Droid](https://f-droid.org/packages/com.vulnerabbity.geoperion)]**</sup>
 * [**Mental Math**](https://codeberg.org/Mental-Math/MentalMath) <sup>**[[F-Droid](https://f-droid.org/packages/com.helddertierwelt.mentalmath)]**</sup>
 * [**Quick Calculation**](https://github.com/SubhamTyagi/quick-calculation) <sup>**[[F-Droid](https://f-droid.org/packages/io.github.subhamtyagi.quickcalculation)]**</sup>
-* [**RUTMath**](https://github.com/przemarbor/RUTMath) <sup>**[[F-Droid](https://f-droid.org/packages/com.hexbit.rutmath)]**</sup>
+* [**RUTMath**](https://github.com/przemarbor/RUTMath) <sup>**[[F-Droid](https://f-droid.org/packages/com.octbit.rutmath)]**</sup>
 * [**The Powder Toy**](https://github.com/The-Powder-Toy/The-Powder-Toy)
 * [**Tux Math**](https://gitlab.com/Afrikalan/tuxmath-android) <sup>**[[F-Droid](https://f-droid.org/packages/org.afrikalan.tuxmath)]**</sup>
 
@@ -1175,7 +1170,7 @@ Sources: [Android developer verification](https://developer.android.com/develope
 
 ## Rooting and Recovery
 
-* [**APatch**](https://github.com/bmax121/APatch) <sup>**[[F-Droid](https://f-droid.org/packages/me.bmax.apatch)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/me.bmax.apatch)]**</sup>
+* [**APatch**](https://github.com/bmax121/APatch) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/me.bmax.apatch)]**</sup>
 * [**KernelSU**](https://kernelsu.org) <sup>**[[IzzyOnDroid](https://apt.izzysoft.de/packages/me.weishu.kernelsu)]**</sup>
 * [**Magisk**](https://github.com/topjohnwu/Magisk) <sup>**[[F-Droid](https://f-droid.org/packages/com.topjohnwu.magisk)] [[IzzyOnDroid](https://apt.izzysoft.de/packages/com.topjohnwu.magisk)]**</sup>
 * [**OrangeFox Recovery**](https://orangefox.download)

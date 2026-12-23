@@ -1,8 +1,8 @@
 {
   "advisory": "Stars and release dates are discovery aids, not quality or safety guarantees.",
   "coverage": {
-    "available": 648,
-    "repositories": 648
+    "available": 643,
+    "repositories": 643
   },
   "schemaVersion": 1,
   "source": "GitHub REST API",
@@ -16,9 +16,9 @@
       "repository": "00-Evan/shattered-pixel-dungeon",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-19",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/00-Evan/shattered-pixel-dungeon",
-      "stars": 7001
+      "stars": 7003
     },
     "https://github.com/8VIM/8VIM": {
       "available": true,
@@ -81,9 +81,9 @@
       "repository": "AdAway/AdAway",
       "sourceHost": "github.com",
       "sourcePushed": "2026-11-11",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/AdAway/AdAway",
-      "stars": 9763
+      "stars": 9764
     },
     "https://github.com/Akylas/EnforceDoze": {
       "available": true,
@@ -226,7 +226,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/AndreyPavlenko/Fermata",
-      "stars": 1644
+      "stars": 1645
     },
     "https://github.com/AntennaPod/AntennaPod": {
       "available": true,
@@ -243,7 +243,7 @@
     },
     "https://github.com/Anthonyy232/Paperize": {
       "available": true,
-      "forks": 78,
+      "forks": 79,
       "latestReleaseDate": "2026-11-17",
       "latestReleaseTag": "v4.3.1",
       "openIssues": 10,
@@ -265,7 +265,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Anuken/Mindustry",
-      "stars": 30209
+      "stars": 30211
     },
     "https://github.com/Anxcye/anx-reader": {
       "available": true,
@@ -278,7 +278,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Anxcye/anx-reader",
-      "stars": 9501
+      "stars": 9504
     },
     "https://github.com/AppFuton/Futon": {
       "available": true,
@@ -315,9 +315,9 @@
       "repository": "Arcticons-Team/Arcticons",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-21",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Arcticons-Team/Arcticons",
-      "stars": 1687
+      "stars": 1688
     },
     "https://github.com/Arctosoft/Valv-Android": {
       "available": true,
@@ -343,7 +343,7 @@
       "sourcePushed": "2026-12-20",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Aryan-Raj3112/episteme",
-      "stars": 1675
+      "stars": 1676
     },
     "https://github.com/Aster-Privacy/Aster-Android": {
       "available": true,
@@ -629,7 +629,7 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/DP-Hridayan/aShellYou",
-      "stars": 2835
+      "stars": 2836
     },
     "https://github.com/DUpdateSystem/UpgradeAll": {
       "available": true,
@@ -913,9 +913,9 @@
       "repository": "Flow-Tube/Flow",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Flow-Tube/Flow",
-      "stars": 4270
+      "stars": 4271
     },
     "https://github.com/Flowit-Game/Flowit": {
       "available": true,
@@ -971,7 +971,7 @@
     },
     "https://github.com/FossifyOrg/Calculator": {
       "available": true,
-      "forks": 67,
+      "forks": 66,
       "latestReleaseDate": "2026-01-30",
       "latestReleaseTag": "1.4.0",
       "openIssues": 35,
@@ -1023,13 +1023,13 @@
     },
     "https://github.com/FossifyOrg/Contacts": {
       "available": true,
-      "forks": 95,
+      "forks": 96,
       "latestReleaseDate": "2026-01-30",
       "latestReleaseTag": "1.6.0",
-      "openIssues": 154,
+      "openIssues": 153,
       "repository": "FossifyOrg/Contacts",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/FossifyOrg/Contacts",
       "stars": 980
@@ -1153,7 +1153,7 @@
     },
     "https://github.com/FossifyOrg/Phone": {
       "available": true,
-      "forks": 265,
+      "forks": 266,
       "latestReleaseDate": "2026-02-03",
       "latestReleaseTag": "1.11.1",
       "openIssues": 181,
@@ -1227,7 +1227,7 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/GopeedLab/gopeed",
-      "stars": 30340
+      "stars": 30343
     },
     "https://github.com/GrapheneOS/Auditor": {
       "available": true,
@@ -1296,7 +1296,7 @@
     },
     "https://github.com/HeliBorg/HeliBoard": {
       "available": true,
-      "forks": 810,
+      "forks": 809,
       "latestReleaseDate": "2026-10-12",
       "latestReleaseTag": "v4.2",
       "openIssues": 913,
@@ -1305,7 +1305,7 @@
       "sourcePushed": "2026-11-15",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/HeliBorg/HeliBoard",
-      "stars": 6894
+      "stars": 6895
     },
     "https://github.com/HemantKArya/BloomeeTunes": {
       "available": true,
@@ -1364,13 +1364,13 @@
       "forks": 222,
       "latestReleaseDate": "2026-12-19",
       "latestReleaseTag": "6.0.0",
-      "openIssues": 216,
+      "openIssues": 218,
       "repository": "IacobIonut01/ReFra",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-19",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/IacobIonut01/ReFra",
-      "stars": 3172
+      "stars": 3173
     },
     "https://github.com/ImranR98/Obtainium": {
       "available": true,
@@ -1383,7 +1383,7 @@
       "sourcePushed": "2026-12-18",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/ImranR98/Obtainium",
-      "stars": 22962
+      "stars": 22964
     },
     "https://github.com/Imtiaz-Official/Smart-Edge": {
       "available": true,
@@ -1511,9 +1511,9 @@
       "repository": "JunkFood02/Seal",
       "sourceHost": "github.com",
       "sourcePushed": "2026-11-25",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/JunkFood02/Seal",
-      "stars": 31897
+      "stars": 31899
     },
     "https://github.com/KSSidll/Arru": {
       "available": true,
@@ -1621,16 +1621,16 @@
     },
     "https://github.com/LawnchairLauncher/lawnchair": {
       "available": true,
-      "forks": 1947,
+      "forks": 1946,
       "latestReleaseDate": "2018-07-23",
       "latestReleaseTag": "1.2.0.1884",
       "openIssues": 887,
       "repository": "LawnchairLauncher/lawnchair",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnchair",
-      "stars": 14248
+      "stars": 14249
     },
     "https://github.com/LawnchairLauncher/lawnicons": {
       "available": true,
@@ -1640,7 +1640,7 @@
       "openIssues": 76,
       "repository": "LawnchairLauncher/lawnicons",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnicons",
       "stars": 2208
@@ -1683,6 +1683,19 @@
       "sourceUpdated": "2026-12-16",
       "sourceUrl": "https://github.com/LemmyNet/jerboa",
       "stars": 1346
+    },
+    "https://github.com/LibChecker/LibChecker": {
+      "available": true,
+      "forks": 446,
+      "latestReleaseDate": "2026-11-08",
+      "latestReleaseTag": "2.5.5.1",
+      "openIssues": 19,
+      "repository": "LibChecker/LibChecker",
+      "sourceHost": "github.com",
+      "sourcePushed": "2026-12-18",
+      "sourceUpdated": "2026-12-22",
+      "sourceUrl": "https://github.com/LibChecker/LibChecker",
+      "stars": 7443
     },
     "https://github.com/LinkSheet/LinkSheet": {
       "available": true,
@@ -1728,10 +1741,10 @@
       "forks": 136,
       "latestReleaseDate": "2026-10-11",
       "latestReleaseTag": "v3.8.2",
-      "openIssues": 36,
+      "openIssues": 37,
       "repository": "Livinglist/Hacki",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/Livinglist/Hacki",
       "stars": 1659
@@ -1784,9 +1797,9 @@
       "repository": "M66B/NetGuard",
       "sourceHost": "github.com",
       "sourcePushed": "2026-08-01",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/M66B/NetGuard",
-      "stars": 4099
+      "stars": 4100
     },
     "https://github.com/Malopieds/InnerTune": {
       "available": true,
@@ -1910,7 +1923,7 @@
       "forks": 1718,
       "latestReleaseDate": "2026-12-18",
       "latestReleaseTag": "v14.2.0",
-      "openIssues": 181,
+      "openIssues": 182,
       "repository": "MetrolistGroup/Metrolist",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
@@ -2083,9 +2096,9 @@
       "repository": "NeoApplications/Neo-Store",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-06",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/NeoApplications/Neo-Store",
-      "stars": 5904
+      "stars": 5903
     },
     "https://github.com/Notely-Voice/NotelyVoice": {
       "available": true,
@@ -2161,9 +2174,9 @@
       "repository": "OpenAppsLabs/Jotter",
       "sourceHost": "github.com",
       "sourcePushed": "2026-11-26",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/OpenAppsLabs/Jotter",
-      "stars": 146
+      "stars": 147
     },
     "https://github.com/OuterTune/OuterTune": {
       "available": true,
@@ -2174,9 +2187,9 @@
       "repository": "OuterTune/OuterTune",
       "sourceHost": "github.com",
       "sourcePushed": "2026-10-12",
-      "sourceUpdated": "2026-12-21",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/OuterTune/OuterTune",
-      "stars": 5490
+      "stars": 5489
     },
     "https://github.com/OxygenCobalt/Auxio": {
       "available": true,
@@ -2427,7 +2440,7 @@
     },
     "https://github.com/RikkaApps/Shizuku": {
       "available": true,
-      "forks": 4120,
+      "forks": 4121,
       "latestReleaseDate": "2025-05-25",
       "latestReleaseTag": "v13.6.0",
       "openIssues": 615,
@@ -2436,7 +2449,7 @@
       "sourcePushed": "2025-06-18",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/RikkaApps/Shizuku",
-      "stars": 37555
+      "stars": 37562
     },
     "https://github.com/RohitKushvaha01/TaskManager": {
       "available": true,
@@ -2459,7 +2472,7 @@
       "openIssues": 2,
       "repository": "RoundSalmon4/AppVerifierBG",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/RoundSalmon4/AppVerifierBG",
       "stars": 144
@@ -2593,19 +2606,6 @@
       "sourceUpdated": "2026-12-20",
       "sourceUrl": "https://github.com/Sesu8642/FeudalTactics",
       "stars": 127
-    },
-    "https://github.com/Shabinder/SpotiFlyer": {
-      "available": true,
-      "forks": 819,
-      "latestReleaseDate": "2023-11-25",
-      "latestReleaseTag": "v3.6.4",
-      "openIssues": 571,
-      "repository": "Shabinder/SpotiFlyer",
-      "sourceHost": "github.com",
-      "sourcePushed": "2024-10-06",
-      "sourceUpdated": "2026-12-22",
-      "sourceUrl": "https://github.com/Shabinder/SpotiFlyer",
-      "stars": 11340
     },
     "https://github.com/SimonSchubert/Braincup": {
       "available": true,
@@ -2759,9 +2759,9 @@
       "repository": "SubhamTyagi/android-ocr",
       "sourceHost": "github.com",
       "sourcePushed": "2026-08-06",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/SubhamTyagi/android-ocr",
-      "stars": 632
+      "stars": 633
     },
     "https://github.com/SubhamTyagi/quick-calculation": {
       "available": true,
@@ -2800,7 +2800,7 @@
       "sourcePushed": "2026-12-21",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/Swordfish90/Lemuroid",
-      "stars": 4628
+      "stars": 4629
     },
     "https://github.com/SysAdminDoc/CallShield": {
       "available": true,
@@ -2826,7 +2826,7 @@
       "sourcePushed": "2026-11-24",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/T31n/Geto",
-      "stars": 1436
+      "stars": 1437
     },
     "https://github.com/T31n/YagniLauncher": {
       "available": true,
@@ -2876,9 +2876,9 @@
       "repository": "TeamAmaze/AmazeFileManager",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/TeamAmaze/AmazeFileManager",
-      "stars": 6529
+      "stars": 6528
     },
     "https://github.com/TeamAmaze/AmazeFileUtilities": {
       "available": true,
@@ -2904,7 +2904,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/TeamNewPipe/NewPipe",
-      "stars": 41561
+      "stars": 41562
     },
     "https://github.com/TechbeeAT/jtxBoard": {
       "available": true,
@@ -2928,9 +2928,9 @@
       "repository": "The-Powder-Toy/The-Powder-Toy",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-11",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/The-Powder-Toy/The-Powder-Toy",
-      "stars": 5463
+      "stars": 5464
     },
     "https://github.com/TheSunCat/Sudoku": {
       "available": true,
@@ -3041,7 +3041,7 @@
       "forks": 775,
       "latestReleaseDate": "2026-12-22",
       "latestReleaseTag": "continuous",
-      "openIssues": 333,
+      "openIssues": 332,
       "repository": "Vita3K/Vita3K",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
@@ -3441,7 +3441,7 @@
     },
     "https://github.com/anilbeesetti/nextplayer": {
       "available": true,
-      "forks": 441,
+      "forks": 440,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "v0.22.0",
       "openIssues": 548,
@@ -3450,7 +3450,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/anilbeesetti/nextplayer",
-      "stars": 5020
+      "stars": 5021
     },
     "https://github.com/ankidroid/Anki-Android": {
       "available": true,
@@ -3461,7 +3461,7 @@
       "repository": "ankidroid/Anki-Android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-21",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/ankidroid/Anki-Android",
       "stars": 12526
     },
@@ -3487,9 +3487,9 @@
       "repository": "anonfaded/FadCam",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/anonfaded/FadCam",
-      "stars": 2991
+      "stars": 2992
     },
     "https://github.com/anthonycr/Lightning-Browser": {
       "available": true,
@@ -3528,7 +3528,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/arslandaim-hub/PlayTube",
-      "stars": 169
+      "stars": 170
     },
     "https://github.com/arsvechkarev/Vault": {
       "available": true,
@@ -3682,9 +3682,9 @@
       "repository": "blokadaorg/blokada",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-20",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/blokadaorg/blokada",
-      "stars": 3273
+      "stars": 3274
     },
     "https://github.com/bmaroti9/Overmorrow": {
       "available": true,
@@ -3708,9 +3708,9 @@
       "repository": "bmax121/APatch",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/bmax121/APatch",
-      "stars": 8391
+      "stars": 8393
     },
     "https://github.com/boldtrn/graphhopper-maps-capacitor": {
       "available": true,
@@ -3740,7 +3740,7 @@
     },
     "https://github.com/breezy-weather/breezy-weather": {
       "available": true,
-      "forks": 469,
+      "forks": 470,
       "latestReleaseDate": "2026-12-16",
       "latestReleaseTag": "v6.2.3",
       "openIssues": 121,
@@ -3749,7 +3749,7 @@
       "sourcePushed": "2026-12-21",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/breezy-weather/breezy-weather",
-      "stars": 12509
+      "stars": 12511
     },
     "https://github.com/calcitem/Sanmill": {
       "available": true,
@@ -3801,7 +3801,7 @@
       "sourcePushed": "2026-12-17",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/celzero/rethink-app",
-      "stars": 6174
+      "stars": 6173
     },
     "https://github.com/chindaronit/Flux": {
       "available": true,
@@ -4007,9 +4007,9 @@
       "repository": "czy0729/Bangumi",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-21",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/czy0729/Bangumi",
-      "stars": 6362
+      "stars": 6361
     },
     "https://github.com/d4rken-org/permission-pilot": {
       "available": true,
@@ -4033,9 +4033,9 @@
       "repository": "d4rken-org/sdmaid-se",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-20",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/d4rken-org/sdmaid-se",
-      "stars": 8781
+      "stars": 8778
     },
     "https://github.com/darkmoonight/Rain": {
       "available": true,
@@ -4163,9 +4163,9 @@
       "repository": "devhyper/open-video-editor",
       "sourceHost": "github.com",
       "sourcePushed": "2026-11-16",
-      "sourceUpdated": "2026-12-20",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/devhyper/open-video-editor",
-      "stars": 750
+      "stars": 751
     },
     "https://github.com/devmil/PaperLaunch": {
       "available": true,
@@ -4204,7 +4204,7 @@
       "sourcePushed": "2026-12-21",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/dolphin-emu/dolphin",
-      "stars": 15999
+      "stars": 16001
     },
     "https://github.com/dorumrr/de1984": {
       "available": true,
@@ -4256,7 +4256,7 @@
       "sourcePushed": "2026-01-18",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/dstark5/Openlib",
-      "stars": 2564
+      "stars": 2565
     },
     "https://github.com/dubrowgn/wattz": {
       "available": true,
@@ -4273,16 +4273,16 @@
     },
     "https://github.com/duckduckgo/Android": {
       "available": true,
-      "forks": 1440,
+      "forks": 1439,
       "latestReleaseDate": "2026-12-14",
       "latestReleaseTag": "5.308.0",
       "openIssues": 225,
       "repository": "duckduckgo/Android",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourcePushed": "2026-12-23",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/duckduckgo/Android",
-      "stars": 4967
+      "stars": 4968
     },
     "https://github.com/dzianisv/opencode-mobile": {
       "available": true,
@@ -4328,20 +4328,20 @@
       "forks": 765,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "v26.12.3",
-      "openIssues": 661,
+      "openIssues": 662,
       "repository": "element-hq/element-x-android",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/element-hq/element-x-android",
       "stars": 2582
     },
     "https://github.com/emanuele-f/PCAPdroid": {
       "available": true,
-      "forks": 609,
+      "forks": 610,
       "latestReleaseDate": "2026-11-23",
       "latestReleaseTag": "v2.0.5",
-      "openIssues": 48,
+      "openIssues": 49,
       "repository": "emanuele-f/PCAPdroid",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-18",
@@ -4364,7 +4364,7 @@
     },
     "https://github.com/ente/ente": {
       "available": true,
-      "forks": 2015,
+      "forks": 2016,
       "latestReleaseDate": "2026-12-21",
       "latestReleaseTag": "locker-v1.0.15",
       "openIssues": 191,
@@ -4373,7 +4373,7 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/ente/ente",
-      "stars": 31266
+      "stars": 31269
     },
     "https://github.com/espeak-ng/espeak-ng": {
       "available": true,
@@ -4384,9 +4384,9 @@
       "repository": "espeak-ng/espeak-ng",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/espeak-ng/espeak-ng",
-      "stars": 7131
+      "stars": 7132
     },
     "https://github.com/etesync/android": {
       "available": true,
@@ -4510,13 +4510,13 @@
       "forks": 492,
       "latestReleaseDate": "2026-12-16",
       "latestReleaseTag": "10.3.1",
-      "openIssues": 557,
+      "openIssues": 556,
       "repository": "foobnix/LibreraReader",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/foobnix/LibreraReader",
-      "stars": 5181
+      "stars": 5182
     },
     "https://github.com/forzzzzz/Calculator-You": {
       "available": true,
@@ -4536,7 +4536,7 @@
       "forks": 873,
       "latestReleaseDate": "2026-11-04",
       "latestReleaseTag": "4.60.9",
-      "openIssues": 37,
+      "openIssues": 40,
       "repository": "fossasia/pslab-app",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
@@ -4598,7 +4598,7 @@
     },
     "https://github.com/gfddmw/Lightweight-SRT": {
       "available": true,
-      "forks": 2,
+      "forks": 3,
       "latestReleaseDate": "2026-12-08",
       "latestReleaseTag": "v0.9.0-android-int8-xnnpack",
       "openIssues": 1,
@@ -4637,7 +4637,7 @@
     },
     "https://github.com/godotengine/godot": {
       "available": true,
-      "forks": 28110,
+      "forks": 28109,
       "latestReleaseDate": "2026-12-10",
       "latestReleaseTag": "4.8-stable",
       "openIssues": 19271,
@@ -4646,7 +4646,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/godotengine/godot",
-      "stars": 122730
+      "stars": 122733
     },
     "https://github.com/gokadzev/Musify": {
       "available": true,
@@ -4783,10 +4783,10 @@
       "forks": 19,
       "latestReleaseDate": "2026-12-19",
       "latestReleaseTag": "v1.3.0",
-      "openIssues": 11,
+      "openIssues": 9,
       "repository": "hddq/restoid",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/hddq/restoid",
       "stars": 278
@@ -4841,7 +4841,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/hrydgard/ppsspp",
-      "stars": 15369
+      "stars": 15371
     },
     "https://github.com/iBotPeaches/Apktool": {
       "available": true,
@@ -4852,9 +4852,9 @@
       "repository": "iBotPeaches/Apktool",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-21",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/iBotPeaches/Apktool",
-      "stars": 27681
+      "stars": 27682
     },
     "https://github.com/iSoron/uhabits": {
       "available": true,
@@ -4893,7 +4893,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/iamr0s/Dhizuku",
-      "stars": 5270
+      "stars": 5274
     },
     "https://github.com/iamrasel/lunar-launcher": {
       "available": true,
@@ -4919,17 +4919,17 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/immich-app/immich",
-      "stars": 123626
+      "stars": 123636
     },
     "https://github.com/inventory69/simple-notes-sync": {
       "available": true,
       "forks": 32,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "v2.27.0",
-      "openIssues": 6,
+      "openIssues": 7,
       "repository": "inventory69/simple-notes-sync",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-21",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-22",
       "sourceUrl": "https://github.com/inventory69/simple-notes-sync",
       "stars": 258
@@ -5095,13 +5095,13 @@
       "forks": 8236,
       "latestReleaseDate": "2026-12-21",
       "latestReleaseTag": "stable/jitsi-meet_11653",
-      "openIssues": 232,
+      "openIssues": 234,
       "repository": "jitsi/jitsi-meet",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/jitsi/jitsi-meet",
-      "stars": 30483
+      "stars": 30485
     },
     "https://github.com/jmiskovic/hexpress": {
       "available": true,
@@ -5131,7 +5131,7 @@
     },
     "https://github.com/jqssun/android-titanium-browser": {
       "available": true,
-      "forks": 230,
+      "forks": 229,
       "latestReleaseDate": "2026-12-18",
       "latestReleaseTag": "v159.0.8154.112",
       "openIssues": 186,
@@ -5140,7 +5140,7 @@
       "sourcePushed": "2026-12-19",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/jqssun/android-titanium-browser",
-      "stars": 3537
+      "stars": 3536
     },
     "https://github.com/js-labs/WalkieTalkie": {
       "available": true,
@@ -5154,19 +5154,6 @@
       "sourceUpdated": "2026-11-15",
       "sourceUrl": "https://github.com/js-labs/WalkieTalkie",
       "stars": 164
-    },
-    "https://github.com/judemont/cryptotracker": {
-      "available": true,
-      "forks": 2,
-      "latestReleaseDate": "2025-06-14",
-      "latestReleaseTag": "v2.2.0",
-      "openIssues": 5,
-      "repository": "judemont/cryptotracker",
-      "sourceHost": "github.com",
-      "sourcePushed": "2025-08-16",
-      "sourceUpdated": "2026-10-28",
-      "sourceUrl": "https://github.com/judemont/cryptotracker",
-      "stars": 31
     },
     "https://github.com/kaajjo/LibreSudoku": {
       "available": true,
@@ -5222,16 +5209,16 @@
     },
     "https://github.com/keymapperorg/KeyMapper": {
       "available": true,
-      "forks": 289,
+      "forks": 290,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "v4.7.3",
       "openIssues": 195,
       "repository": "keymapperorg/KeyMapper",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/keymapperorg/KeyMapper",
-      "stars": 2958
+      "stars": 2959
     },
     "https://github.com/kitsumed/ShizuCallRecorder": {
       "available": true,
@@ -5261,7 +5248,7 @@
     },
     "https://github.com/komi-store/komi-store": {
       "available": true,
-      "forks": 951,
+      "forks": 952,
       "latestReleaseDate": "2026-10-24",
       "latestReleaseTag": "v1.9.4",
       "openIssues": 176,
@@ -5270,7 +5257,7 @@
       "sourcePushed": "2026-12-19",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/komi-store/komi-store",
-      "stars": 26293
+      "stars": 26307
     },
     "https://github.com/koofr/vault": {
       "available": true,
@@ -5296,7 +5283,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/koreader/koreader",
-      "stars": 31975
+      "stars": 31976
     },
     "https://github.com/krille-chan/fluffychat": {
       "available": true,
@@ -5326,7 +5313,7 @@
     },
     "https://github.com/laurent22/joplin": {
       "available": true,
-      "forks": 6587,
+      "forks": 6586,
       "latestReleaseDate": "2026-12-20",
       "latestReleaseTag": "v3.7.27",
       "openIssues": 680,
@@ -5387,20 +5374,20 @@
       "sourcePushed": "2026-12-16",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/libre-tube/LibreTube",
-      "stars": 13224
+      "stars": 13225
     },
     "https://github.com/libretro/RetroArch": {
       "available": true,
-      "forks": 2431,
+      "forks": 2432,
       "latestReleaseDate": "2025-11-20",
       "latestReleaseTag": "v1.22.2",
-      "openIssues": 2994,
+      "openIssues": 2995,
       "repository": "libretro/RetroArch",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/libretro/RetroArch",
-      "stars": 14896
+      "stars": 14897
     },
     "https://github.com/lichess-org/mobile": {
       "available": true,
@@ -5417,29 +5404,29 @@
     },
     "https://github.com/localsend/localsend": {
       "available": true,
-      "forks": 6188,
+      "forks": 6190,
       "latestReleaseDate": "2026-12-12",
       "latestReleaseTag": "v1.19.1",
-      "openIssues": 1177,
+      "openIssues": 1176,
       "repository": "localsend/localsend",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-14",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/localsend/localsend",
-      "stars": 105640
+      "stars": 105655
     },
     "https://github.com/logseq/logseq": {
       "available": true,
       "forks": 2931,
       "latestReleaseDate": "2026-12-04",
       "latestReleaseTag": "2.0.4",
-      "openIssues": 917,
+      "openIssues": 911,
       "repository": "logseq/logseq",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/logseq/logseq",
-      "stars": 46027
+      "stars": 46030
     },
     "https://github.com/lolo-io/OneList": {
       "available": true,
@@ -5459,7 +5446,7 @@
       "forks": 41,
       "latestReleaseDate": "2026-11-14",
       "latestReleaseTag": "v1.9.9",
-      "openIssues": 10,
+      "openIssues": 9,
       "repository": "luantak/FokusLauncher",
       "sourceHost": "github.com",
       "sourcePushed": "2026-11-29",
@@ -5478,7 +5465,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/luanti-org/luanti",
-      "stars": 14012
+      "stars": 14013
     },
     "https://github.com/lucasnlm/antimine-android": {
       "available": true,
@@ -5567,9 +5554,9 @@
       "repository": "markusfisch/BinaryEye",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/markusfisch/BinaryEye",
-      "stars": 2574
+      "stars": 2575
     },
     "https://github.com/markusfisch/PieLauncher": {
       "available": true,
@@ -5684,9 +5671,9 @@
       "repository": "mastodon/mastodon-android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/mastodon/mastodon-android",
-      "stars": 2098
+      "stars": 2099
     },
     "https://github.com/mateusz-bak/openreads": {
       "available": true,
@@ -5725,7 +5712,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/maxrave-dev/SimpMusic",
-      "stars": 15076
+      "stars": 15080
     },
     "https://github.com/meenbeese/Chronos": {
       "available": true,
@@ -5853,9 +5840,9 @@
       "repository": "mollyim/mollyim-android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-18",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/mollyim/mollyim-android",
-      "stars": 3914
+      "stars": 3915
     },
     "https://github.com/moneymanagerex/android-money-manager-ex": {
       "available": true,
@@ -5898,7 +5885,7 @@
     },
     "https://github.com/moonlight-stream/moonlight-android": {
       "available": true,
-      "forks": 2035,
+      "forks": 2034,
       "latestReleaseDate": "2026-09-12",
       "latestReleaseTag": "v12.2",
       "openIssues": 435,
@@ -5907,7 +5894,20 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/moonlight-stream/moonlight-android",
-      "stars": 7892
+      "stars": 7893
+    },
+    "https://github.com/mozilla-firefox/firefox": {
+      "available": true,
+      "forks": 1960,
+      "latestReleaseDate": null,
+      "latestReleaseTag": null,
+      "openIssues": 6,
+      "repository": "mozilla-firefox/firefox",
+      "sourceHost": "github.com",
+      "sourcePushed": "2026-12-23",
+      "sourceUpdated": "2026-12-23",
+      "sourceUrl": "https://github.com/mozilla-firefox/firefox",
+      "stars": 14219
     },
     "https://github.com/mpv-android/mpv-android": {
       "available": true,
@@ -5944,9 +5944,9 @@
       "repository": "msusman1/Amadz",
       "sourceHost": "github.com",
       "sourcePushed": "2026-10-14",
-      "sourceUpdated": "2026-12-13",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/msusman1/Amadz",
-      "stars": 109
+      "stars": 110
     },
     "https://github.com/mtotschnig/MyExpenses": {
       "available": true,
@@ -5966,7 +5966,7 @@
       "forks": 160,
       "latestReleaseDate": "2026-12-21",
       "latestReleaseTag": "2.2.0",
-      "openIssues": 89,
+      "openIssues": 90,
       "repository": "mudkipme/MoeMemosAndroid",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
@@ -5995,10 +5995,10 @@
       "openIssues": 168,
       "repository": "mullvad/mullvadvpn-app",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/mullvad/mullvadvpn-app",
-      "stars": 7941
+      "stars": 7942
     },
     "https://github.com/mumu-lhl/Ciyue": {
       "available": true,
@@ -6083,7 +6083,7 @@
       "forks": 194,
       "latestReleaseDate": "2026-12-05",
       "latestReleaseTag": "v0.5.9",
-      "openIssues": 219,
+      "openIssues": 220,
       "repository": "navit-gps/navit",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
@@ -6200,7 +6200,7 @@
       "forks": 7,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "v0.2.2",
-      "openIssues": 0,
+      "openIssues": 1,
       "repository": "nktnet1/middor",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
@@ -6288,7 +6288,7 @@
     },
     "https://github.com/oliexdev/openScale": {
       "available": true,
-      "forks": 616,
+      "forks": 617,
       "latestReleaseDate": "2026-12-12",
       "latestReleaseTag": "v3.1.5",
       "openIssues": 5,
@@ -6325,19 +6325,6 @@
       "sourceUrl": "https://github.com/open-keychain/open-keychain",
       "stars": 2647
     },
-    "https://github.com/openboard-team/openboard": {
-      "available": true,
-      "forks": 325,
-      "latestReleaseDate": "2022-08-05",
-      "latestReleaseTag": "v1.4.5",
-      "openIssues": 432,
-      "repository": "openboard-team/openboard",
-      "sourceHost": "github.com",
-      "sourcePushed": "2024-05-16",
-      "sourceUpdated": "2026-12-22",
-      "sourceUrl": "https://github.com/openboard-team/openboard",
-      "stars": 2768
-    },
     "https://github.com/opendocument-app/OpenDocument.droid": {
       "available": true,
       "forks": 47,
@@ -6362,7 +6349,7 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/organicmaps/organicmaps",
-      "stars": 16417
+      "stars": 16416
     },
     "https://github.com/orgzly/orgzly-android": {
       "available": true,
@@ -6411,7 +6398,7 @@
       "openIssues": 206,
       "repository": "owncloud/android",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-21",
       "sourceUrl": "https://github.com/owncloud/android",
       "stars": 4189
@@ -6438,9 +6425,9 @@
       "repository": "pass-with-high-score/universal-installer",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-17",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/pass-with-high-score/universal-installer",
-      "stars": 2050
+      "stars": 2051
     },
     "https://github.com/pastthepixels/FreePaint": {
       "available": true,
@@ -6691,7 +6678,7 @@
     },
     "https://github.com/quik-sms/quik": {
       "available": true,
-      "forks": 205,
+      "forks": 206,
       "latestReleaseDate": "2026-09-23",
       "latestReleaseTag": "v4.3.7",
       "openIssues": 309,
@@ -6867,9 +6854,9 @@
       "repository": "rukamori/ArchiveTune",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-21",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/rukamori/ArchiveTune",
-      "stars": 9659
+      "stars": 9661
     },
     "https://github.com/rumca-js/OfflineWebSearch": {
       "available": true,
@@ -6886,7 +6873,7 @@
     },
     "https://github.com/rustdesk/rustdesk": {
       "available": true,
-      "forks": 22661,
+      "forks": 22663,
       "latestReleaseDate": "2026-12-08",
       "latestReleaseTag": "1.5.5",
       "openIssues": 272,
@@ -6895,7 +6882,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/rustdesk/rustdesk",
-      "stars": 137014
+      "stars": 137031
     },
     "https://github.com/rustemar/voice-keyboard": {
       "available": true,
@@ -6932,9 +6919,9 @@
       "repository": "saber-notes/saber",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/saber-notes/saber",
-      "stars": 5204
+      "stars": 5205
     },
     "https://github.com/sadellie/unitto": {
       "available": true,
@@ -7003,7 +6990,7 @@
     },
     "https://github.com/samolego/Canta": {
       "available": true,
-      "forks": 220,
+      "forks": 222,
       "latestReleaseDate": "2026-10-29",
       "latestReleaseTag": "v4.1.0",
       "openIssues": 48,
@@ -7012,7 +6999,7 @@
       "sourcePushed": "2026-12-16",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/samolego/Canta",
-      "stars": 8750
+      "stars": 8751
     },
     "https://github.com/samuelclay/NewsBlur": {
       "available": true,
@@ -7023,22 +7010,9 @@
       "repository": "samuelclay/NewsBlur",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/samuelclay/NewsBlur",
-      "stars": 7726
-    },
-    "https://github.com/seemoo-lab/AirGuard": {
-      "available": true,
-      "forks": 163,
-      "latestReleaseDate": "2026-12-14",
-      "latestReleaseTag": "3.1.4",
-      "openIssues": 21,
-      "repository": "seemoo-lab/AirGuard",
-      "sourceHost": "github.com",
-      "sourcePushed": "2026-12-17",
-      "sourceUpdated": "2026-12-22",
-      "sourceUrl": "https://github.com/seemoo-lab/AirGuard",
-      "stars": 2604
+      "stars": 7727
     },
     "https://github.com/shalenMathew/MovieFlix_App": {
       "available": true,
@@ -7048,7 +7022,7 @@
       "openIssues": 7,
       "repository": "shalenMathew/MovieFlix_App",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-19",
       "sourceUrl": "https://github.com/shalenMathew/MovieFlix_App",
       "stars": 105
@@ -7123,7 +7097,7 @@
       "forks": 32,
       "latestReleaseDate": "2026-12-21",
       "latestReleaseTag": "v0.5.27-beta",
-      "openIssues": 18,
+      "openIssues": 20,
       "repository": "silentsuite-io/silentsuite",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
@@ -7166,9 +7140,9 @@
       "repository": "simplex-chat/simplex-chat",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/simplex-chat/simplex-chat",
-      "stars": 19945
+      "stars": 19946
     },
     "https://github.com/sky-map-team/stardroid": {
       "available": true,
@@ -7269,7 +7243,7 @@
       "openIssues": 260,
       "repository": "spacecowboy/Feeder",
       "sourceHost": "github.com",
-      "sourcePushed": "2026-12-21",
+      "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/spacecowboy/Feeder",
       "stars": 3200
@@ -7402,7 +7376,7 @@
       "sourcePushed": "2026-12-23",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/super-productivity/super-productivity",
-      "stars": 24863
+      "stars": 24864
     },
     "https://github.com/supertuxkart/stk-code": {
       "available": true,
@@ -7413,9 +7387,9 @@
       "repository": "supertuxkart/stk-code",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-20",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/supertuxkart/stk-code",
-      "stars": 5546
+      "stars": 5547
     },
     "https://github.com/suvam0451/dhaaga": {
       "available": true,
@@ -7445,16 +7419,16 @@
     },
     "https://github.com/tailscale/tailscale-android": {
       "available": true,
-      "forks": 829,
+      "forks": 828,
       "latestReleaseDate": "2026-12-17",
       "latestReleaseTag": "1.106.7-t6e0a772fa-gcadacfb78",
-      "openIssues": 58,
+      "openIssues": 57,
       "repository": "tailscale/tailscale-android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/tailscale/tailscale-android",
-      "stars": 3127
+      "stars": 3128
     },
     "https://github.com/tanujnotes/Olauncher": {
       "available": true,
@@ -7493,7 +7467,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/team-spotube/spotube",
-      "stars": 51483
+      "stars": 51485
     },
     "https://github.com/tenzap/exif-thumbnail-adder": {
       "available": true,
@@ -7510,7 +7484,7 @@
     },
     "https://github.com/termux/termux-app": {
       "available": true,
-      "forks": 8817,
+      "forks": 8818,
       "latestReleaseDate": "2025-05-22",
       "latestReleaseTag": "v0.118.3",
       "openIssues": 664,
@@ -7519,7 +7493,7 @@
       "sourcePushed": "2026-12-19",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/termux/termux-app",
-      "stars": 67670
+      "stars": 67671
     },
     "https://github.com/tharunbirla/LibreCuts": {
       "available": true,
@@ -7530,35 +7504,9 @@
       "repository": "tharunbirla/LibreCuts",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-19",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/tharunbirla/LibreCuts",
-      "stars": 1302
-    },
-    "https://github.com/thetwom/Tuner": {
-      "available": true,
-      "forks": 28,
-      "latestReleaseDate": "2025-07-16",
-      "latestReleaseTag": "v8.1.0",
-      "openIssues": 31,
-      "repository": "thetwom/Tuner",
-      "sourceHost": "github.com",
-      "sourcePushed": "2025-07-20",
-      "sourceUpdated": "2026-12-05",
-      "sourceUrl": "https://github.com/thetwom/Tuner",
-      "stars": 307
-    },
-    "https://github.com/thetwom/toc2": {
-      "available": true,
-      "forks": 25,
-      "latestReleaseDate": "2026-06-30",
-      "latestReleaseTag": "v4.14.0",
-      "openIssues": 24,
-      "repository": "thetwom/toc2",
-      "sourceHost": "github.com",
-      "sourcePushed": "2026-06-30",
-      "sourceUpdated": "2026-12-09",
-      "sourceUrl": "https://github.com/thetwom/toc2",
-      "stars": 200
+      "stars": 1303
     },
     "https://github.com/thewierdnut/endless-mobile": {
       "available": true,
@@ -7621,7 +7569,7 @@
       "repository": "thunderbird/thunderbird-android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/thunderbird/thunderbird-android",
       "stars": 14439
     },
@@ -7647,9 +7595,9 @@
       "repository": "timschneeb/awesome-shizuku",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/timschneeb/awesome-shizuku",
-      "stars": 11378
+      "stars": 11379
     },
     "https://github.com/tirkarthi/NotificationDictionary": {
       "available": true,
@@ -7692,7 +7640,7 @@
     },
     "https://github.com/topjohnwu/Magisk": {
       "available": true,
-      "forks": 19926,
+      "forks": 19928,
       "latestReleaseDate": "2026-10-25",
       "latestReleaseTag": "v31.1",
       "openIssues": 68,
@@ -7972,9 +7920,9 @@
       "repository": "wasi-master/wmkeyboard",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/wasi-master/wmkeyboard",
-      "stars": 1366
+      "stars": 1368
     },
     "https://github.com/wgtunnel/android": {
       "available": true,
@@ -7985,9 +7933,9 @@
       "repository": "wgtunnel/android",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-23",
-      "sourceUpdated": "2026-12-22",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/wgtunnel/android",
-      "stars": 3501
+      "stars": 3500
     },
     "https://github.com/wikimedia/apps-android-wikipedia": {
       "available": true,
@@ -8221,7 +8169,7 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/yairm210/UnCiv",
-      "stars": 11765
+      "stars": 11766
     },
     "https://github.com/yamin8000/Dooz": {
       "available": true,
@@ -8271,9 +8219,9 @@
       "repository": "you-apps/ClockYou",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-21",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/you-apps/ClockYou",
-      "stars": 722
+      "stars": 723
     },
     "https://github.com/you-apps/ConnectYou": {
       "available": true,
@@ -8284,9 +8232,9 @@
       "repository": "you-apps/ConnectYou",
       "sourceHost": "github.com",
       "sourcePushed": "2026-12-12",
-      "sourceUpdated": "2026-12-21",
+      "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/you-apps/ConnectYou",
-      "stars": 742
+      "stars": 741
     },
     "https://github.com/you-apps/TranslateYou": {
       "available": true,
@@ -8390,11 +8338,11 @@
       "sourcePushed": "2026-12-22",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/zerx-lab/FluxDown",
-      "stars": 6781
+      "stars": 6786
     },
     "https://github.com/zhanghai/MaterialFiles": {
       "available": true,
-      "forks": 830,
+      "forks": 831,
       "latestReleaseDate": "2026-09-20",
       "latestReleaseTag": "v1.7.5",
       "openIssues": 638,
@@ -8403,7 +8351,7 @@
       "sourcePushed": "2026-10-15",
       "sourceUpdated": "2026-12-23",
       "sourceUrl": "https://github.com/zhanghai/MaterialFiles",
-      "stars": 9851
+      "stars": 9852
     },
     "https://github.com/zhanghai/Untracker": {
       "available": true,
@@ -8417,19 +8365,6 @@
       "sourceUpdated": "2026-12-18",
       "sourceUrl": "https://github.com/zhanghai/Untracker",
       "stars": 647
-    },
-    "https://github.com/zhaobozhen/LibChecker": {
-      "available": true,
-      "forks": 10,
-      "latestReleaseDate": null,
-      "latestReleaseTag": null,
-      "openIssues": 0,
-      "repository": "zhaobozhen/LibChecker",
-      "sourceHost": "github.com",
-      "sourcePushed": "2026-12-22",
-      "sourceUpdated": "2026-12-08",
-      "sourceUrl": "https://github.com/zhaobozhen/LibChecker",
-      "stars": 217
     }
   }
 }

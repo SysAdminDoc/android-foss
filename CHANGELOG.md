@@ -3,14 +3,19 @@
 ## Unreleased
 
 - Fixed apps that share a name, such as the two called Messages, showing each other's permissions and flags.
-- Updated 68 source links that had moved to a new owner, name or host, so none of them depend on an old redirect. Syncthing-Lite and DroidFS were broken and work again.
+- Updated about 70 source links that had moved to a new owner, name or host, so none of them depend on an old redirect. Syncthing-Lite and DroidFS were broken and work again.
+- Pointed LibChecker, Tuner, UntrackMe and Fennec at the repositories they're developed in now.
+- Fixed the store buttons for Canta and RUTMath, which had moved to new package names, and moved Metronome to its new version on F-Droid.
+- Took off 12 store buttons that led to a missing page because the app had left that store. The apps stay listed with their source link.
 - Renamed five apps to match the stores: Chocola (was CuteMusic), Vanilla (CuteCalc), Quinio (Quire), Flex (Flexify) and Stratum (AuthenticatorPro).
-- Removed eight apps whose projects are archived or gone: Aniyomi, another.im, Discreet Launcher, NekoBox, OpenTune, PrivacyBlur, ReTerminal and Trekarta.
+- Removed six apps whose projects are archived or gone: Aniyomi, Discreet Launcher, NekoBox, PrivacyBlur, ReTerminal and Trekarta.
+- Removed OpenTune, whose source was taken down by a copyright notice, and another.im, which was replaced by a new app under a different name.
+- Removed CryptoTracker, SpotiFlyer, OpenBoard and Manyverse, which are archived or haven't been worked on in over two years.
 - Refreshed store details, stars and release dates for the whole catalog.
-- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 550, 632 and 518 apps.
+- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 548, 633 and 519 apps.
 - Fixed seven apps that were labeled "No listed anti-features" even though their current release is flagged by F-Droid or IzzyOnDroid.
 - App cards now show the reproducible build badge next to the permission count instead of dropping it.
-- Added 39 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
+- Added 38 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
 - Removed 23 apps that were archived, abandoned or taken down upstream.
 - New entries now need at least six months of active development before they're listed.
 

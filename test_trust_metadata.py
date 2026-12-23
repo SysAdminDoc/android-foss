@@ -7,7 +7,7 @@ import unittest
 
 from catalog_check import AppEntry, StoreLink
 from contributor_check import trust_packages
-from trust_metadata import RepoIndex, build_catalog, manifest_permissions, normalize_index
+from trust_metadata import RepoIndex, build_catalog, manifest_permissions, missing_packages, normalize_index
 
 
 class TrustMetadataTests(unittest.TestCase):
@@ -85,6 +85,22 @@ class TrustMetadataTests(unittest.TestCase):
             [["org.one.messages"], ["org.two.messages"]],
             [[package["packageId"] for package in trust_packages(entry, trust)] for entry in entries],
         )
+
+    def test_packages_that_left_their_store_are_reported(self) -> None:
+        apps = {"org.example.app": {"packageName": "org.example.app"}}
+        fdroid = RepoIndex("F-Droid", "fdroid.json", None, apps, {})
+        izzy = RepoIndex("IzzyOnDroid", "izzy.json", None, {}, {})
+        entry = AppEntry(
+            7,
+            "Example",
+            "https://example.test/source",
+            (
+                StoreLink("F-Droid", "https://f-droid.org/packages/org.example.app", "org.example.app", 7, "Example"),
+                StoreLink("IzzyOnDroid", "https://apt.izzysoft.de/packages/org.example.app", "org.example.app", 7, "Example"),
+            ),
+        )
+
+        self.assertEqual([entry.store_links[1]], missing_packages([entry], fdroid, izzy))
 
     def test_v2_index_metadata_is_supported(self) -> None:
         data = {

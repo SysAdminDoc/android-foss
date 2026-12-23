@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 from argparse import ArgumentParser
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import datetime, timezone
 import json
@@ -14,7 +15,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
-from catalog_check import AppEntry, README, parse_entries
+from catalog_check import AppEntry, README, StoreLink, parse_entries
 
 
 FDROID_INDEX = "https://f-droid.org/repo/index-v1.json"
@@ -157,8 +158,7 @@ def package_metadata(
     store: str,
     package_id: str,
     repo: RepoIndex,
-    verify: bool,
-    timeout: float,
+    reproducible: bool | None = None,
 ) -> dict[str, Any] | None:
     app = repo.apps.get(package_id)
     if app is None:
@@ -168,7 +168,7 @@ def package_metadata(
     sensitive = [permission for permission in permissions if permission in SENSITIVE_PERMISSIONS]
     source_available = bool(version and (version.get("srcname") or version.get("src")))
 
-    item: dict[str, Any] = {
+    return {
         "store": store,
         "packageId": package_id,
         "repository": repo.name,
@@ -179,11 +179,8 @@ def package_metadata(
         "permissionCount": len(permissions),
         "sensitivePermissions": sensitive,
         "sourceArchive": source_available,
-        "reproducible": None,
+        "reproducible": reproducible,
     }
-    if store == "F-Droid" and verify:
-        item["reproducible"] = verify_reproducible(package_id, timeout)
-    return item
 
 
 def build_catalog(
@@ -195,6 +192,13 @@ def build_catalog(
     limit: int | None = None,
 ) -> dict[str, Any]:
     selected = entries[:limit] if limit else entries
+    verified: dict[str, bool | None] = {}
+    if verify:
+        fdroid_packages = sorted({link.package_id for entry in selected for link in entry.store_links if link.store == "F-Droid"})
+        with ThreadPoolExecutor(max_workers=8) as executor:
+            results = executor.map(lambda package: verify_reproducible(package, timeout), fdroid_packages)
+            verified = dict(zip(fdroid_packages, results))
+
     output_entries: dict[str, Any] = {}
     coverage = {"entries": 0, "packages": 0}
 
@@ -202,7 +206,8 @@ def build_catalog(
         packages: list[dict[str, Any]] = []
         for link in entry.store_links:
             repo = fdroid if link.store == "F-Droid" else izzy
-            metadata = package_metadata(link.store, link.package_id, repo, verify, timeout)
+            reproducible = verified.get(link.package_id) if link.store == "F-Droid" else None
+            metadata = package_metadata(link.store, link.package_id, repo, reproducible)
             if metadata is not None:
                 packages.append(metadata)
         if packages:
@@ -228,6 +233,16 @@ def build_catalog(
     }
 
 
+def missing_packages(entries: list[AppEntry], fdroid: RepoIndex, izzy: RepoIndex) -> list[StoreLink]:
+    """Store links whose package isn't in that store's index any more, so the link is dead."""
+    return [
+        link
+        for entry in entries
+        for link in entry.store_links
+        if link.package_id not in (fdroid if link.store == "F-Droid" else izzy).apps
+    ]
+
+
 def load_entries() -> list[AppEntry]:
     entries, errors = parse_entries(README.read_text(encoding="utf-8").splitlines(keepends=True))
     if errors:
@@ -249,7 +264,8 @@ def main() -> int:
 
     fdroid = normalize_index("F-Droid", args.fdroid_index, fetch_json(args.fdroid_index, args.timeout))
     izzy = normalize_index("IzzyOnDroid", args.izzy_index, fetch_json(args.izzy_index, args.timeout))
-    catalog = build_catalog(load_entries(), fdroid, izzy, args.verify_reproducible, args.timeout, args.limit)
+    entries = load_entries()
+    catalog = build_catalog(entries, fdroid, izzy, args.verify_reproducible, args.timeout, args.limit)
 
     output = Path(args.output)
     output.write_text(
@@ -259,7 +275,14 @@ def main() -> int:
     )
     coverage = catalog["coverage"]
     print(f"wrote {output}: {coverage['entries']} entries, {coverage['packages']} package metadata records")
-    return 0
+
+    missing = missing_packages(entries, fdroid, izzy)
+    for link in missing:
+        print(
+            f"README.md:{link.line_number}: {link.entry_name}: {link.package_id} is no longer in {link.store}",
+            file=sys.stderr,
+        )
+    return 1 if missing else 0
 
 
 if __name__ == "__main__":
