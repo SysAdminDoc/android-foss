@@ -121,10 +121,13 @@ class PopularityMetadataTests(unittest.TestCase):
         previous = {"repositoryId": 12, "stars": 99, "available": True}
         project = {"id": "gid://gitlab/Project/12", "fullPath": "group/app"}
         gitlab = [{"data": {"projects": {"nodes": [node]}}} for node in (project, {**project, "id": "5"}, {**project, "id": ""})]
+        gitlab.append({"data": {"projects": {"nodes": []}}, "errors": [{"message": "Timeout on validation of query"}]})
+        whole = {"id": 12, "archived": False, "stargazers_count": 5, "stars_count": 5, "forks_count": 1,
+                 "created_at": "2020-01-02T00:00:00Z", "updated_at": "2026-12-01T00:00:00Z", "default_branch": "main"}
         replies = {
             "https://gitlab.com/group/app": gitlab,
-            "https://codeberg.org/group/app": [{"id": 12}, [], None, "busy"],
-            GITHUB_URL: [{"id": 12}, [], None, "busy"],
+            "https://codeberg.org/group/app": [{"id": 12}, [], None, "busy", whole],
+            GITHUB_URL: [{"id": 12}, [], None, "busy", whole, {**whole, "tag_name": "v1", "id": "12"}],
         }
         for url, bodies in replies.items():
             for body in bodies:
@@ -138,6 +141,19 @@ class PopularityMetadataTests(unittest.TestCase):
                     metadata, problems = build_metadata(None, 1, 1.0, {url: previous})
                     self.assertTrue(problems[url].startswith("unchecked"), problems)
                     self.assertEqual(previous, metadata["sources"][url])
+
+    def test_github_batch_leaves_out_a_repository_named_in_an_error(self) -> None:
+        node = {
+            "url": GITHUB_URL, "databaseId": 7, "isArchived": False, "stargazerCount": 5, "forkCount": 1,
+            "issues": {"totalCount": 1}, "pullRequests": {"totalCount": 1}, "latestRelease": None,
+            "createdAt": "2020-01-02T00:00:00Z", "updatedAt": "2026-12-01T00:00:00Z", "pushedAt": "2026-12-01T00:00:00Z",
+        }
+        repos = [source_repo(GITHUB_URL), source_repo("https://github.com/example/other")]
+        partial = {"data": {"r0": node, "r1": node}, "errors": [{"path": ["r1", "latestRelease"], "message": "timeout"}]}
+        unnamed = {**partial, "errors": [{"message": "Something went wrong"}]}
+        for reply, expected in ((partial, [GITHUB_URL]), (unnamed, []), ({"data": partial["data"]}, [repo.source_url for repo in repos])):
+            with self.subTest(errors=reply.get("errors")), patch("popularity_metadata.request_json", return_value=(200, reply)), patch("builtins.print"):
+                self.assertEqual(expected, list(batch_details(repos, "token", 1.0)))
 
     def test_missing_github_cli_means_signed_out(self) -> None:
         with patch("popularity_metadata.subprocess.run", side_effect=FileNotFoundError):

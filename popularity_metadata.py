@@ -34,7 +34,7 @@ NETWORK_ERRORS = (OSError, HTTPException)
 # What reading a reply raises when it isn't shaped the way the API documents.
 UNREADABLE = (AttributeError, LookupError, TypeError, ValueError)
 # Every public repository has these. Without them the reply was cut short.
-REQUIRED = ("repositoryId", "archived", "stars", "forks", "sourceCreated", "sourceUpdated")
+REQUIRED = {"repositoryId": int, "archived": bool, "stars": int, "forks": int, "sourceCreated": str, "sourceUpdated": str}
 LONGEST_WAIT = 90
 GITHUB_GRAPHQL = "https://api.github.com/graphql"
 GITHUB_BATCH = 25
@@ -175,7 +175,9 @@ def github_details(repos: list[SourceRepo], token: str, timeout: float) -> dict[
     _, reply = request_json(GITHUB_GRAPHQL, token, timeout, {"query": f"query {{ {fields} }}"})
     if not reply.get("data"):
         raise ValueError(f"GitHub returned no data: {reply.get('errors') or reply.get('message')}")
-    nodes = [reply["data"].get(f"r{index}") for index in range(len(repos))]
+    # A repository can come back in part, with an error that names it. An error that names none may be about any of them.
+    failed = {error["path"][0] for error in reply.get("errors") or []}
+    nodes = [None if f"r{index}" in failed else reply["data"].get(f"r{index}") for index in range(len(repos))]
     return {repo.source_url: github_record(node) for repo, node in zip(repos, nodes) if node}
 
 
@@ -202,6 +204,8 @@ def gitlab_details(repos: list[SourceRepo], timeout: float) -> dict[str, dict[st
     query = {"query": GITLAB_QUERY, "variables": {"paths": [repo.api_name for repo in repos]}}
     _, reply = request_json(API_ROOTS["gitlab.com"], None, timeout, query)
     try:
+        if reply.get("errors"):
+            raise ValueError("it lists errors")
         nodes = {node["fullPath"].casefold(): node for node in reply["data"]["projects"]["nodes"]}
         records = {repo.source_url: nodes.get(repo.api_name.casefold()) for repo in repos}
         return {url: gitlab_record(node) for url, node in records.items() if node}
@@ -256,7 +260,7 @@ def repo_details(repo: SourceRepo, token: str | None, timeout: float) -> dict[st
     if repo.host == "codeberg.org" and data.get("default_branch"):
         # Codeberg has no push date, so use the newest commit on the main branch.
         _, branch = request_json(f"{repo.api_url}/branches/{quote(data['default_branch'])}", None, timeout)
-        details["sourcePushed"] = date_only((branch.get("commit") or {}).get("timestamp"))
+        details["sourcePushed"] = date_only(branch["commit"]["timestamp"])
     return details
 
 
@@ -268,7 +272,7 @@ def latest_release(repo: SourceRepo, token: str | None, timeout: float) -> dict[
             return {}
         raise
     return {
-        "latestReleaseTag": data.get("tag_name"),
+        "latestReleaseTag": data["tag_name"],
         "latestReleaseDate": date_only(data.get("published_at")),
         "releaseHasApk": has_apk(data.get("assets") or []),
     }
@@ -305,7 +309,7 @@ def fetch_repo_metadata(
             raise details
         if details is None:
             details = repo_details(repo, token, timeout)
-        absent = [field for field in REQUIRED if details[field] is None]
+        absent = [field for field, kind in REQUIRED.items() if type(details[field]) is not kind]
         if absent:
             raise ValueError(f"the reply had no {', '.join(absent)}")
         if known_id is not None and details["repositoryId"] != known_id:
