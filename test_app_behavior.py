@@ -315,6 +315,15 @@ class FilterTests(PageTest):
         self.assertEqual(len(names_where(fits)), self.count())
         self.assertLess(self.count(), len(CATALOG))
 
+    def test_newest_apps_come_first_with_the_day_they_joined(self) -> None:
+        self.open()
+        self.page.locator("#filter-sort").select_option("added")
+        self.assertIn("sort=added", self.page.url)
+        newest = sorted(CATALOG, key=lambda entry: entry["added"], reverse=True)[:24]
+        self.assertEqual([entry["name"] for entry in newest], self.names())
+        first = self.page.locator(".catalog-card").first
+        expect(first.get_by_text(f"Added to the list {newest[0]['added']}")).to_be_visible()
+
     def test_option_counts_match_what_choosing_them_shows(self) -> None:
         self.open("?category=Notes")
         self.page.locator("#advanced-filters > summary").click()

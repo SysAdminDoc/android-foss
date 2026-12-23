@@ -18,6 +18,7 @@ TOP_LEVEL_FILES = (
     "README.md",
     "LICENSE",
     "catalog.json",
+    "feed.xml",
     "catalog-trust.json",
     "catalog-popularity.json",
 )

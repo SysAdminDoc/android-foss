@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the README catalog as catalog.json for the search page and catalog.html for readers."""
+"""Export the README catalog as catalog.json, the full list page and the feed of new apps."""
 
 from __future__ import annotations
 
@@ -11,7 +11,8 @@ import sys
 from urllib.parse import urlparse
 
 from catalog_check import README, AppEntry, parse_entries, validate_duplicate_packages
-from catalog_pages import render_page
+from catalog_dates import app_identities, dates_by_identity, join_dates
+from catalog_pages import render_feed, render_page
 
 
 OUTPUT = Path("catalog.json")
@@ -88,18 +89,34 @@ def english_summaries(trust: dict) -> dict[tuple[str, str], str]:
     }
 
 
+def add_join_dates(entries: list[dict], previous: list[dict]) -> None:
+    def identities(items: list[dict]) -> list:
+        return [
+            app_identities(item["name"], item["sourceUrl"], [link["packageId"] for link in item["storeLinks"]])
+            for item in items
+        ]
+
+    dated = [item for item in previous if "added" in item]
+    known = dates_by_identity(identities(dated), [item["added"] for item in dated])
+    for entry, day in zip(entries, join_dates(identities(entries), known)):
+        entry["added"] = day
+
+
 def build_files() -> dict[str, str]:
-    """Every file this script writes, by name."""
+    """Every file this script writes, by name. Join dates carry over from the current catalog.json."""
     catalog = export_catalog(README.read_text(encoding="utf-8").splitlines(keepends=True))
+    previous = json.loads(OUTPUT.read_text(encoding="utf-8"))["entries"] if OUTPUT.exists() else []
+    add_join_dates(catalog["entries"], previous)
     summaries = english_summaries(json.loads(TRUST.read_text(encoding="utf-8")))
     return {
         OUTPUT.name: json.dumps(catalog, indent=2, sort_keys=True) + "\n",
         "catalog.html": render_page(catalog["entries"], summaries),
+        "feed.xml": render_feed(catalog["entries"], summaries),
     }
 
 
 def main() -> int:
-    parser = ArgumentParser(description="Export the README.md catalog to catalog.json and catalog.html.")
+    parser = ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("."), help="folder to write to")
     args = parser.parse_args()
 

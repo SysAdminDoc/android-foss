@@ -298,6 +298,7 @@
 		if (mode === 'updated') {
 			return String(right.updated.date || '').localeCompare(String(left.updated.date || '')) || left.name.localeCompare(right.name);
 		}
+		if (mode === 'added') return right.added.localeCompare(left.added) || left.index - right.index;
 		if (mode === 'stars') {
 			return Number(right.popularity?.stars || -1) - Number(left.popularity?.stars || -1) || left.name.localeCompare(right.name);
 		}
@@ -473,6 +474,7 @@
 
 	function cardSignals(item) {
 		const signals = item.antiFeatures.map(name => makeSignal(antiFeatureLabel(name), 'warning'));
+		if (elements.sort.value === 'added') signals.unshift(makeSignal(text.addedToList(item.added), 'info'));
 		if (item.noAntiFeatures) signals.push(makeSignal(text.noAntiFeatures, 'good'));
 		const permissions = permissionSignal(item);
 		if (permissions) signals.push(permissions);

@@ -1,6 +1,7 @@
 {
   "entries": [
     {
+      "added": "2023-05-06",
       "category": "App Store",
       "line": 161,
       "name": "Accrescent",
@@ -9,6 +10,7 @@
       "storeLinks": []
     },
     {
+      "added": "2020-07-15",
       "category": "App Store",
       "line": 162,
       "name": "Aurora Store",
@@ -23,6 +25,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "App Store",
       "line": 163,
       "name": "F-Droid",
@@ -31,6 +34,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-07-19",
       "category": "App Store",
       "line": 164,
       "name": "Droid-ify",
@@ -50,6 +54,7 @@
       ]
     },
     {
+      "added": "2026-02-18",
       "category": "App Store",
       "line": 165,
       "name": "Flicky",
@@ -69,6 +74,7 @@
       ]
     },
     {
+      "added": "2026-02-18",
       "category": "App Store",
       "line": 166,
       "name": "Florid",
@@ -83,6 +89,7 @@
       ]
     },
     {
+      "added": "2018-12-18",
       "category": "App Store",
       "line": 167,
       "name": "G-Droid",
@@ -97,6 +104,7 @@
       ]
     },
     {
+      "added": "2021-12-13",
       "category": "App Store",
       "line": 168,
       "name": "Neo-Store",
@@ -116,6 +124,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "App Store",
       "line": 169,
       "name": "Git Store",
@@ -124,6 +133,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-03-10",
       "category": "App Store",
       "line": 170,
       "name": "IzzyOnDroid",
@@ -143,6 +153,7 @@
       ]
     },
     {
+      "added": "2025-12-27",
       "category": "App Store",
       "line": 171,
       "name": "Komi Store",
@@ -157,6 +168,7 @@
       ]
     },
     {
+      "added": "2023-08-14",
       "category": "App Store",
       "line": 172,
       "name": "Obtainium",
@@ -176,6 +188,7 @@
       ]
     },
     {
+      "added": "2024-09-13",
       "category": "App Store",
       "line": 173,
       "name": "Zap.Store",
@@ -184,6 +197,7 @@
       "storeLinks": []
     },
     {
+      "added": "2020-07-26",
       "category": "Ad Blocker",
       "line": 181,
       "name": "AdAway",
@@ -198,6 +212,7 @@
       ]
     },
     {
+      "added": "2026-04-10",
       "category": "Ad Blocker",
       "line": 182,
       "name": "BlockAds",
@@ -212,6 +227,7 @@
       ]
     },
     {
+      "added": "2020-02-04",
       "category": "Ad Blocker",
       "line": 183,
       "name": "Blokada",
@@ -220,6 +236,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-12-20",
       "category": "Ad Blocker",
       "line": 184,
       "name": "DNSNet",
@@ -234,6 +251,7 @@
       ]
     },
     {
+      "added": "2020-07-29",
       "category": "Ad Blocker",
       "line": 185,
       "name": "personalDNSfilter",
@@ -248,6 +266,7 @@
       ]
     },
     {
+      "added": "2021-06-17",
       "category": "Ad Blocker",
       "line": 186,
       "name": "TrackerControl",
@@ -267,6 +286,7 @@
       ]
     },
     {
+      "added": "2022-07-05",
       "category": "Anime & Manga",
       "line": 190,
       "name": "Bangumi",
@@ -281,6 +301,7 @@
       ]
     },
     {
+      "added": "2025-08-14",
       "category": "Anime & Manga",
       "line": 191,
       "name": "DailyAL",
@@ -295,6 +316,7 @@
       ]
     },
     {
+      "added": "2026-01-27",
       "category": "Anime & Manga",
       "line": 192,
       "name": "Futon",
@@ -314,6 +336,7 @@
       ]
     },
     {
+      "added": "2025-05-28",
       "category": "Anime & Manga",
       "line": 193,
       "name": "Kahon",
@@ -328,6 +351,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Anime & Manga",
       "line": 194,
       "name": "Manga Translator",
@@ -336,6 +360,7 @@
       "storeLinks": []
     },
     {
+      "added": "2021-08-10",
       "category": "Anime & Manga",
       "line": 195,
       "name": "Nekome",
@@ -350,6 +375,7 @@
       ]
     },
     {
+      "added": "2021-05-07",
       "category": "Automation",
       "line": 199,
       "name": "Automation",
@@ -364,6 +390,7 @@
       ]
     },
     {
+      "added": "2025-12-17",
       "category": "Automation",
       "line": 200,
       "name": "Dicio",
@@ -378,6 +405,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Automation",
       "line": 201,
       "name": "Home Assistant",
@@ -392,6 +420,7 @@
       ]
     },
     {
+      "added": "2022-05-01",
       "category": "Automation",
       "line": 202,
       "name": "Smart AutoClicker",
@@ -406,6 +435,7 @@
       ]
     },
     {
+      "added": "2024-02-18",
       "category": "Backup",
       "line": 206,
       "name": "DataBackup",
@@ -425,6 +455,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "Backup",
       "line": 207,
       "name": "Neo Backup",
@@ -444,6 +475,7 @@
       ]
     },
     {
+      "added": "2026-04-30",
       "category": "Backup",
       "line": 208,
       "name": "Restoid",
@@ -458,6 +490,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "Barcode & QR Code Scanner",
       "line": 212,
       "name": "Barcode Scanner",
@@ -472,6 +505,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Barcode & QR Code Scanner",
       "line": 213,
       "name": "Binary Eye",
@@ -486,6 +520,7 @@
       ]
     },
     {
+      "added": "2022-03-04",
       "category": "Barcode & QR Code Scanner",
       "line": 214,
       "name": "Catima",
@@ -505,6 +540,7 @@
       ]
     },
     {
+      "added": "2024-03-23",
       "category": "Barcode & QR Code Scanner",
       "line": 215,
       "name": "Privacy Friendly QR Scanner",
@@ -519,6 +555,7 @@
       ]
     },
     {
+      "added": "2021-09-27",
       "category": "Battery",
       "line": 219,
       "name": "Battery Tool",
@@ -533,6 +570,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Battery",
       "line": 220,
       "name": "BCL",
@@ -547,6 +585,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Battery",
       "line": 221,
       "name": "Enforcedoze",
@@ -566,6 +605,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Battery",
       "line": 222,
       "name": "SaverTuner",
@@ -580,6 +620,7 @@
       ]
     },
     {
+      "added": "2024-11-25",
       "category": "Battery",
       "line": 223,
       "name": "Wattz",
@@ -594,6 +635,7 @@
       ]
     },
     {
+      "added": "2023-10-30",
       "category": "Browser",
       "line": 227,
       "name": "Cromite",
@@ -602,6 +644,7 @@
       "storeLinks": []
     },
     {
+      "added": "2020-07-14",
       "category": "Browser",
       "line": 228,
       "name": "DuckDuckGo Privacy Browser",
@@ -616,6 +659,7 @@
       ]
     },
     {
+      "added": "2022-03-15",
       "category": "Browser",
       "line": 229,
       "name": "EinkBro",
@@ -630,6 +674,7 @@
       ]
     },
     {
+      "added": "2020-06-11",
       "category": "Browser",
       "line": 230,
       "name": "Fennec",
@@ -644,6 +689,7 @@
       ]
     },
     {
+      "added": "2017-08-25",
       "category": "Browser",
       "line": 231,
       "name": "FFUpdater",
@@ -658,6 +704,7 @@
       ]
     },
     {
+      "added": "2022-07-25",
       "category": "Browser",
       "line": 232,
       "name": "FOSS Browser",
@@ -672,6 +719,7 @@
       ]
     },
     {
+      "added": "2022-07-25",
       "category": "Browser",
       "line": 233,
       "name": "Fulguris Web Browser",
@@ -686,6 +734,7 @@
       ]
     },
     {
+      "added": "2025-01-08",
       "category": "Browser",
       "line": 234,
       "name": "IronFox",
@@ -694,6 +743,7 @@
       "storeLinks": []
     },
     {
+      "added": "2017-08-25",
       "category": "Browser",
       "line": 235,
       "name": "Lightning",
@@ -708,6 +758,7 @@
       ]
     },
     {
+      "added": "2021-06-24",
       "category": "Browser",
       "line": 236,
       "name": "Monocles Browser",
@@ -722,6 +773,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Browser",
       "line": 237,
       "name": "Native Alpha",
@@ -736,6 +788,7 @@
       ]
     },
     {
+      "added": "2021-06-11",
       "category": "Browser",
       "line": 238,
       "name": "Privacy Browser",
@@ -750,6 +803,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Browser",
       "line": 239,
       "name": "Titanium Browser",
@@ -758,6 +812,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-08-25",
       "category": "Browser",
       "line": 240,
       "name": "Tor Browser",
@@ -766,6 +821,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-03-09",
       "category": "Browser",
       "line": 241,
       "name": "WebLibre",
@@ -780,6 +836,7 @@
       ]
     },
     {
+      "added": "2025-09-24",
       "category": "Browser",
       "line": 242,
       "name": "Webview Kiosk",
@@ -799,6 +856,7 @@
       ]
     },
     {
+      "added": "2023-02-08",
       "category": "Calculator",
       "line": 246,
       "name": "ArityCalc",
@@ -813,6 +871,7 @@
       ]
     },
     {
+      "added": "2024-08-25",
       "category": "Calculator",
       "line": 247,
       "name": "Calculator You",
@@ -827,6 +886,7 @@
       ]
     },
     {
+      "added": "2024-10-28",
       "category": "Calculator",
       "line": 248,
       "name": "Fossify Calculator",
@@ -846,6 +906,7 @@
       ]
     },
     {
+      "added": "2024-07-18",
       "category": "Calculator",
       "line": 249,
       "name": "NumberHub",
@@ -860,6 +921,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "Calculator",
       "line": 250,
       "name": "OpenCalc",
@@ -879,6 +941,7 @@
       ]
     },
     {
+      "added": "2025-12-23",
       "category": "Calculator",
       "line": 251,
       "name": "Qalculate",
@@ -893,6 +956,7 @@
       ]
     },
     {
+      "added": "2026-04-22",
       "category": "Calculator",
       "line": 252,
       "name": "Unitto",
@@ -907,6 +971,7 @@
       ]
     },
     {
+      "added": "2025-09-27",
       "category": "Calculator",
       "line": 253,
       "name": "Vanilla",
@@ -926,6 +991,7 @@
       ]
     },
     {
+      "added": "2023-02-08",
       "category": "Calculator",
       "line": 254,
       "name": "yetCalc",
@@ -945,6 +1011,7 @@
       ]
     },
     {
+      "added": "2024-04-27",
       "category": "Calendar",
       "line": 258,
       "name": "Birday",
@@ -964,6 +1031,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Calendar",
       "line": 259,
       "name": "Etar",
@@ -978,6 +1046,7 @@
       ]
     },
     {
+      "added": "2024-01-16",
       "category": "Calendar",
       "line": 260,
       "name": "Fossify Calendar",
@@ -997,6 +1066,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Calendar",
       "line": 261,
       "name": "KashCal",
@@ -1016,6 +1086,7 @@
       ]
     },
     {
+      "added": "2025-03-09",
       "category": "Calendar",
       "line": 262,
       "name": "Tuta Calendar",
@@ -1030,6 +1101,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Call Blocker & Spam Filter",
       "line": 266,
       "name": "CallShield",
@@ -1038,6 +1110,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-05-17",
       "category": "Call Blocker & Spam Filter",
       "line": 267,
       "name": "Saracroche",
@@ -1052,6 +1125,7 @@
       ]
     },
     {
+      "added": "2021-08-07",
       "category": "Call Blocker & Spam Filter",
       "line": 268,
       "name": "Silence",
@@ -1066,6 +1140,7 @@
       ]
     },
     {
+      "added": "2024-04-27",
       "category": "Call Blocker & Spam Filter",
       "line": 269,
       "name": "SpamBlocker (Call & SMS)",
@@ -1080,6 +1155,7 @@
       ]
     },
     {
+      "added": "2021-06-25",
       "category": "Camera",
       "line": 273,
       "name": "Cryptocam",
@@ -1094,6 +1170,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Camera",
       "line": 274,
       "name": "FadCam",
@@ -1108,6 +1185,7 @@
       ]
     },
     {
+      "added": "2024-10-28",
       "category": "Camera",
       "line": 275,
       "name": "Fossify Camera",
@@ -1127,6 +1205,7 @@
       ]
     },
     {
+      "added": "2022-03-15",
       "category": "Camera",
       "line": 276,
       "name": "FreeDcam",
@@ -1141,6 +1220,7 @@
       ]
     },
     {
+      "added": "2022-10-05",
       "category": "Camera",
       "line": 277,
       "name": "Libre Camera",
@@ -1155,6 +1235,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Camera",
       "line": 278,
       "name": "ObscuraCam",
@@ -1169,6 +1250,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Camera",
       "line": 279,
       "name": "Open Camera",
@@ -1183,6 +1265,7 @@
       ]
     },
     {
+      "added": "2022-04-29",
       "category": "Camera",
       "line": 280,
       "name": "Secure Camera",
@@ -1191,6 +1274,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-05-23",
       "category": "Clock & Time",
       "line": 284,
       "name": "Chrono",
@@ -1210,6 +1294,7 @@
       ]
     },
     {
+      "added": "2024-08-25",
       "category": "Clock & Time",
       "line": 285,
       "name": "Chronos",
@@ -1224,6 +1309,7 @@
       ]
     },
     {
+      "added": "2022-02-04",
       "category": "Clock & Time",
       "line": 286,
       "name": "Clock",
@@ -1243,6 +1329,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Clock & Time",
       "line": 287,
       "name": "Clock You",
@@ -1262,6 +1349,7 @@
       ]
     },
     {
+      "added": "2024-04-01",
       "category": "Clock & Time",
       "line": 288,
       "name": "Fossify Clock",
@@ -1281,6 +1369,7 @@
       ]
     },
     {
+      "added": "2021-07-19",
       "category": "Clock & Time",
       "line": 289,
       "name": "Simple Alarm Clock",
@@ -1295,6 +1384,7 @@
       ]
     },
     {
+      "added": "2023-08-27",
       "category": "Clock & Time",
       "line": 290,
       "name": "Smart EggTimer",
@@ -1309,6 +1399,7 @@
       ]
     },
     {
+      "added": "2024-08-25",
       "category": "Community Clients",
       "line": 294,
       "name": "Dhaaga (Lite)",
@@ -1323,6 +1414,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Community Clients",
       "line": 295,
       "name": "Eternity",
@@ -1337,6 +1429,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "Community Clients",
       "line": 296,
       "name": "Fedilab",
@@ -1351,6 +1444,7 @@
       ]
     },
     {
+      "added": "2025-01-16",
       "category": "Community Clients",
       "line": 297,
       "name": "Hacki",
@@ -1365,6 +1459,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Community Clients",
       "line": 298,
       "name": "Husky",
@@ -1379,6 +1474,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Community Clients",
       "line": 299,
       "name": "Infinity for Reddit",
@@ -1387,6 +1483,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-05-06",
       "category": "Community Clients",
       "line": 300,
       "name": "Jerboa",
@@ -1406,6 +1503,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Community Clients",
       "line": 301,
       "name": "OctoDroid",
@@ -1420,6 +1518,7 @@
       ]
     },
     {
+      "added": "2022-05-09",
       "category": "Community Clients",
       "line": 302,
       "name": "PixelDroid",
@@ -1434,6 +1533,7 @@
       ]
     },
     {
+      "added": "2023-08-31",
       "category": "Community Clients",
       "line": 303,
       "name": "RedReader",
@@ -1448,6 +1548,7 @@
       ]
     },
     {
+      "added": "2023-11-20",
       "category": "Community Clients",
       "line": 304,
       "name": "Squawker",
@@ -1462,6 +1563,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Community Clients",
       "line": 305,
       "name": "Thunder",
@@ -1476,6 +1578,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Community Clients",
       "line": 306,
       "name": "Tusky",
@@ -1490,6 +1593,7 @@
       ]
     },
     {
+      "added": "2023-10-24",
       "category": "Community Clients",
       "line": 307,
       "name": "Voyager",
@@ -1504,6 +1608,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Contacts",
       "line": 311,
       "name": "Connect You",
@@ -1518,6 +1623,7 @@
       ]
     },
     {
+      "added": "2024-01-27",
       "category": "Contacts",
       "line": 312,
       "name": "Fossify Contacts",
@@ -1537,6 +1643,7 @@
       ]
     },
     {
+      "added": "2023-05-03",
       "category": "Contacts",
       "line": 313,
       "name": "OpenContacts",
@@ -1551,6 +1658,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Development",
       "line": 317,
       "name": "Godot Editor",
@@ -1565,6 +1673,7 @@
       ]
     },
     {
+      "added": "2026-06-07",
       "category": "Development",
       "line": 318,
       "name": "OpenCode Mobile",
@@ -1573,6 +1682,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-08-25",
       "category": "Development",
       "line": 319,
       "name": "TermuC",
@@ -1587,6 +1697,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Diary",
       "line": 323,
       "name": "AdventureLog Client",
@@ -1595,6 +1706,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-08-30",
       "category": "Diary",
       "line": 324,
       "name": "Daily You",
@@ -1609,6 +1721,7 @@
       ]
     },
     {
+      "added": "2024-07-14",
       "category": "Diary",
       "line": 325,
       "name": "Easy Diary",
@@ -1623,6 +1736,7 @@
       ]
     },
     {
+      "added": "2025-03-10",
       "category": "Dialer",
       "line": 329,
       "name": "Amadz",
@@ -1637,6 +1751,7 @@
       ]
     },
     {
+      "added": "2024-01-23",
       "category": "Dialer",
       "line": 330,
       "name": "Fossify Phone",
@@ -1656,6 +1771,7 @@
       ]
     },
     {
+      "added": "2021-06-11",
       "category": "Dialer",
       "line": 331,
       "name": "Koler",
@@ -1670,6 +1786,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Dialer",
       "line": 332,
       "name": "NovaDial",
@@ -1684,6 +1801,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Dictionaries",
       "line": 336,
       "name": "Aard 2",
@@ -1698,6 +1816,7 @@
       ]
     },
     {
+      "added": "2025-01-10",
       "category": "Dictionaries",
       "line": 337,
       "name": "OSS-Dict",
@@ -1717,6 +1836,7 @@
       ]
     },
     {
+      "added": "2025-01-10",
       "category": "Dictionaries",
       "line": 338,
       "name": "Ciyue",
@@ -1731,6 +1851,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Dictionaries",
       "line": 339,
       "name": "freeDictionaryApp",
@@ -1750,6 +1871,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Dictionaries",
       "line": 340,
       "name": "Notification Dictionary",
@@ -1764,6 +1886,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Dictionaries",
       "line": 341,
       "name": "QDict",
@@ -1778,6 +1901,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Dictionaries",
       "line": 342,
       "name": "QuickDic",
@@ -1792,6 +1916,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Dictionaries",
       "line": 343,
       "name": "SilverDict",
@@ -1806,6 +1931,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Document & PDF Viewer",
       "line": 347,
       "name": "Anx Reader",
@@ -1820,6 +1946,7 @@
       ]
     },
     {
+      "added": "2024-12-30",
       "category": "Document & PDF Viewer",
       "line": 348,
       "name": "Book's Story",
@@ -1839,6 +1966,7 @@
       ]
     },
     {
+      "added": "2026-03-15",
       "category": "Document & PDF Viewer",
       "line": 349,
       "name": "Episteme Reader",
@@ -1853,6 +1981,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Document & PDF Viewer",
       "line": 350,
       "name": "Fossify Documents",
@@ -1872,6 +2001,7 @@
       ]
     },
     {
+      "added": "2021-03-29",
       "category": "Document & PDF Viewer",
       "line": 351,
       "name": "KOReader",
@@ -1886,6 +2016,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Document & PDF Viewer",
       "line": 352,
       "name": "Librera Reader",
@@ -1900,6 +2031,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Document & PDF Viewer",
       "line": 353,
       "name": "LxReader",
@@ -1914,6 +2046,7 @@
       ]
     },
     {
+      "added": "2023-02-25",
       "category": "Document & PDF Viewer",
       "line": 354,
       "name": "MJ PDF Reader",
@@ -1928,6 +2061,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Document & PDF Viewer",
       "line": 355,
       "name": "MuPDF",
@@ -1942,6 +2076,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Document & PDF Viewer",
       "line": 356,
       "name": "OpenDocument Reader",
@@ -1956,6 +2091,7 @@
       ]
     },
     {
+      "added": "2024-05-21",
       "category": "Document & PDF Viewer",
       "line": 357,
       "name": "Orion Viewer",
@@ -1970,6 +2106,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Document & PDF Viewer",
       "line": 358,
       "name": "Quinio",
@@ -1984,6 +2121,7 @@
       ]
     },
     {
+      "added": "2022-04-29",
       "category": "Document & PDF Viewer",
       "line": 359,
       "name": "Secure PDF Viewer",
@@ -1992,6 +2130,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-10-04",
       "category": "Document Scanner & Editor",
       "line": 363,
       "name": "FairScan",
@@ -2006,6 +2145,7 @@
       ]
     },
     {
+      "added": "2025-09-23",
       "category": "Document Scanner & Editor",
       "line": 364,
       "name": "MakeACopy",
@@ -2020,6 +2160,7 @@
       ]
     },
     {
+      "added": "2020-08-04",
       "category": "Document Scanner & Editor",
       "line": 365,
       "name": "OpenNoteScanner",
@@ -2034,6 +2175,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Document Scanner & Editor",
       "line": 366,
       "name": "OSS Document Scanner",
@@ -2048,6 +2190,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Document Scanner & Editor",
       "line": 367,
       "name": "PaperKnife+",
@@ -2062,6 +2205,7 @@
       ]
     },
     {
+      "added": "2022-04-07",
       "category": "Document Scanner & Editor",
       "line": 368,
       "name": "PDF Converter",
@@ -2076,6 +2220,7 @@
       ]
     },
     {
+      "added": "2021-08-03",
       "category": "Downloader & Manager",
       "line": 372,
       "name": "Aria2App",
@@ -2090,6 +2235,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Downloader & Manager",
       "line": 373,
       "name": "Download Navi",
@@ -2104,6 +2250,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Downloader & Manager",
       "line": 374,
       "name": "FluxDown",
@@ -2112,6 +2259,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-12-22",
       "category": "Downloader & Manager",
       "line": 375,
       "name": "Gabi",
@@ -2120,6 +2268,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-01-10",
       "category": "Downloader & Manager",
       "line": 376,
       "name": "Gopeed",
@@ -2128,6 +2277,7 @@
       "storeLinks": []
     },
     {
+      "added": "2021-06-25",
       "category": "Downloader & Manager",
       "line": 377,
       "name": "LibreTorrent",
@@ -2142,6 +2292,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Downloader & Manager",
       "line": 378,
       "name": "Myne",
@@ -2161,6 +2312,7 @@
       ]
     },
     {
+      "added": "2026-02-11",
       "category": "Downloader & Manager",
       "line": 379,
       "name": "Navit",
@@ -2175,6 +2327,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Downloader & Manager",
       "line": 380,
       "name": "Openlib",
@@ -2183,6 +2336,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-07-15",
       "category": "Downloader & Manager",
       "line": 381,
       "name": "Seal",
@@ -2197,6 +2351,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Downloader & Manager",
       "line": 382,
       "name": "TorrServe",
@@ -2211,6 +2366,7 @@
       ]
     },
     {
+      "added": "2023-08-27",
       "category": "Downloader & Manager",
       "line": 383,
       "name": "YTDLnis",
@@ -2225,6 +2381,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Email Aliases",
       "line": 387,
       "name": "addy.io Android",
@@ -2239,6 +2396,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Email Aliases",
       "line": 388,
       "name": "SimpleLogin",
@@ -2253,6 +2411,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Email Clients",
       "line": 392,
       "name": "Aster Mail",
@@ -2267,6 +2426,7 @@
       ]
     },
     {
+      "added": "2019-01-14",
       "category": "Email Clients",
       "line": 393,
       "name": "FairEmail",
@@ -2281,6 +2441,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Email Clients",
       "line": 394,
       "name": "K-9 Mail",
@@ -2295,6 +2456,7 @@
       ]
     },
     {
+      "added": "2022-07-19",
       "category": "Email Clients",
       "line": 395,
       "name": "monocles mail",
@@ -2309,6 +2471,7 @@
       ]
     },
     {
+      "added": "2024-01-16",
       "category": "Email Clients",
       "line": 396,
       "name": "Ltt.rs",
@@ -2323,6 +2486,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Email Clients",
       "line": 397,
       "name": "Sterna Mail",
@@ -2337,6 +2501,7 @@
       ]
     },
     {
+      "added": "2024-11-04",
       "category": "Email Clients",
       "line": 398,
       "name": "Thunderbird",
@@ -2351,6 +2516,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Email Clients",
       "line": 399,
       "name": "Tutanota",
@@ -2365,6 +2531,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "File Encryption",
       "line": 403,
       "name": "Cryptomator",
@@ -2379,6 +2546,7 @@
       ]
     },
     {
+      "added": "2024-02-19",
       "category": "File Encryption",
       "line": 404,
       "name": "DroidFS",
@@ -2393,6 +2561,7 @@
       ]
     },
     {
+      "added": "2024-11-23",
       "category": "File Encryption",
       "line": 405,
       "name": "Koofr Vault",
@@ -2407,6 +2576,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "File Encryption",
       "line": 406,
       "name": "Picocrypt-NG",
@@ -2421,6 +2591,7 @@
       ]
     },
     {
+      "added": "2022-09-19",
       "category": "File Manager",
       "line": 410,
       "name": "Amaze",
@@ -2440,6 +2611,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "File Manager",
       "line": 411,
       "name": "Continuum Explorer Memories",
@@ -2448,6 +2620,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-07-25",
       "category": "File Manager",
       "line": 412,
       "name": "File Manager",
@@ -2456,6 +2629,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-01-16",
       "category": "File Manager",
       "line": 413,
       "name": "Fossify File Manager",
@@ -2475,6 +2649,7 @@
       ]
     },
     {
+      "added": "2021-08-10",
       "category": "File Manager",
       "line": 414,
       "name": "Ghost Commander",
@@ -2489,6 +2664,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "File Manager",
       "line": 415,
       "name": "Little File Explorer",
@@ -2503,6 +2679,7 @@
       ]
     },
     {
+      "added": "2019-12-08",
       "category": "File Manager",
       "line": 416,
       "name": "Material Files",
@@ -2517,6 +2694,7 @@
       ]
     },
     {
+      "added": "2025-12-17",
       "category": "File Manager",
       "line": 417,
       "name": "Prism File Explorer",
@@ -2531,6 +2709,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "File Sharing",
       "line": 421,
       "name": "Clipy",
@@ -2539,6 +2718,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-05-27",
       "category": "File Sharing",
       "line": 422,
       "name": "Croc-app",
@@ -2553,6 +2733,7 @@
       ]
     },
     {
+      "added": "2024-05-07",
       "category": "File Sharing",
       "line": 423,
       "name": "Custom Uploader",
@@ -2567,6 +2748,7 @@
       ]
     },
     {
+      "added": "2022-07-19",
       "category": "File Sharing",
       "line": 424,
       "name": "Device Connect",
@@ -2581,6 +2763,7 @@
       ]
     },
     {
+      "added": "2022-06-22",
       "category": "File Sharing",
       "line": 425,
       "name": "Filester",
@@ -2595,6 +2778,7 @@
       ]
     },
     {
+      "added": "2023-09-01",
       "category": "File Sharing",
       "line": 426,
       "name": "FTPClient",
@@ -2609,6 +2793,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "File Sharing",
       "line": 427,
       "name": "KDE Connect",
@@ -2623,6 +2808,7 @@
       ]
     },
     {
+      "added": "2023-01-27",
       "category": "File Sharing",
       "line": 428,
       "name": "LocalSend",
@@ -2637,6 +2823,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "File Sharing",
       "line": 429,
       "name": "ShareX",
@@ -2651,6 +2838,7 @@
       ]
     },
     {
+      "added": "2021-08-02",
       "category": "File Sharing",
       "line": 430,
       "name": "Sharik",
@@ -2665,6 +2853,7 @@
       ]
     },
     {
+      "added": "2024-11-05",
       "category": "File Sharing",
       "line": 431,
       "name": "Sharing",
@@ -2684,6 +2873,7 @@
       ]
     },
     {
+      "added": "2021-12-20",
       "category": "File Sharing",
       "line": 432,
       "name": "Snapdrop & PairDrop for Android",
@@ -2698,6 +2888,7 @@
       ]
     },
     {
+      "added": "2022-05-01",
       "category": "File Sharing",
       "line": 433,
       "name": "Warpinator",
@@ -2717,6 +2908,7 @@
       ]
     },
     {
+      "added": "2022-08-15",
       "category": "File Sharing",
       "line": 434,
       "name": "Zorin Connect",
@@ -2731,6 +2923,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Finance",
       "line": 438,
       "name": "Arru",
@@ -2745,6 +2938,7 @@
       ]
     },
     {
+      "added": "2024-10-21",
       "category": "Finance",
       "line": 439,
       "name": "Currencies",
@@ -2764,6 +2958,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Finance",
       "line": 440,
       "name": "Gem Wallet",
@@ -2778,6 +2973,7 @@
       ]
     },
     {
+      "added": "2024-06-16",
       "category": "Finance",
       "line": 441,
       "name": "GreenStash",
@@ -2792,6 +2988,7 @@
       ]
     },
     {
+      "added": "2024-06-22",
       "category": "Finance",
       "line": 442,
       "name": "My Expenses",
@@ -2806,6 +3003,7 @@
       ]
     },
     {
+      "added": "2025-03-07",
       "category": "Finance",
       "line": 443,
       "name": "Oinkoin",
@@ -2820,6 +3018,7 @@
       ]
     },
     {
+      "added": "2024-10-23",
       "category": "Finance",
       "line": 444,
       "name": "Recurring Expense Tracker",
@@ -2834,6 +3033,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Finance",
       "line": 445,
       "name": "Rental Manager",
@@ -2842,6 +3042,7 @@
       "storeLinks": []
     },
     {
+      "added": "2019-01-14",
       "category": "Firewall",
       "line": 449,
       "name": "AFWall+",
@@ -2856,6 +3057,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Firewall",
       "line": 450,
       "name": "De1984",
@@ -2870,6 +3072,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "Firewall",
       "line": 451,
       "name": "Karma Firewall",
@@ -2884,6 +3087,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Firewall",
       "line": 452,
       "name": "LANShield",
@@ -2898,6 +3102,7 @@
       ]
     },
     {
+      "added": "2019-01-14",
       "category": "Firewall",
       "line": 453,
       "name": "NetGuard",
@@ -2912,6 +3117,7 @@
       ]
     },
     {
+      "added": "2021-05-17",
       "category": "Firewall",
       "line": 454,
       "name": "Rethink DNS + Firewall",
@@ -2926,6 +3132,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Flashcard",
       "line": 458,
       "name": "AnkiDroid",
@@ -2940,6 +3147,7 @@
       ]
     },
     {
+      "added": "2022-03-15",
       "category": "Flashcard",
       "line": 459,
       "name": "Flash Deck",
@@ -2954,6 +3162,7 @@
       ]
     },
     {
+      "added": "2025-03-09",
       "category": "Flashcard",
       "line": 460,
       "name": "QuizFlow",
@@ -2968,6 +3177,7 @@
       ]
     },
     {
+      "added": "2025-02-17",
       "category": "Flashlight",
       "line": 464,
       "name": "FlashDim",
@@ -2982,6 +3192,7 @@
       ]
     },
     {
+      "added": "2020-08-09",
       "category": "Flashlight",
       "line": 465,
       "name": "Flashy",
@@ -2996,6 +3207,7 @@
       ]
     },
     {
+      "added": "2025-03-11",
       "category": "Flashlight",
       "line": 466,
       "name": "Lumolight",
@@ -3015,6 +3227,7 @@
       ]
     },
     {
+      "added": "2025-01-15",
       "category": "Graphics",
       "line": 470,
       "name": "Fossify Paint",
@@ -3034,6 +3247,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Graphics",
       "line": 471,
       "name": "FreePaint",
@@ -3048,6 +3262,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Graphics",
       "line": 472,
       "name": "Krita",
@@ -3062,6 +3277,7 @@
       ]
     },
     {
+      "added": "2022-04-26",
       "category": "Graphics",
       "line": 473,
       "name": "Pocket Paint",
@@ -3076,6 +3292,7 @@
       ]
     },
     {
+      "added": "2022-05-09",
       "category": "Graphics",
       "line": 474,
       "name": "PxerStudio",
@@ -3090,6 +3307,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Graphics",
       "line": 475,
       "name": "Tux Paint",
@@ -3104,6 +3322,7 @@
       ]
     },
     {
+      "added": "2025-09-27",
       "category": "Habit Tracker",
       "line": 479,
       "name": "Grit",
@@ -3118,6 +3337,7 @@
       ]
     },
     {
+      "added": "2026-04-21",
       "category": "Habit Tracker",
       "line": 480,
       "name": "Habit-Maker",
@@ -3137,6 +3357,7 @@
       ]
     },
     {
+      "added": "2021-06-25",
       "category": "Habit Tracker",
       "line": 481,
       "name": "Loop Habit Tracker",
@@ -3151,6 +3372,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Habit Tracker",
       "line": 482,
       "name": "OpenHabitTracker",
@@ -3159,6 +3381,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-04-15",
       "category": "Habit Tracker",
       "line": 483,
       "name": "SkillApp",
@@ -3173,6 +3396,7 @@
       ]
     },
     {
+      "added": "2024-08-15",
       "category": "Habit Tracker",
       "line": 484,
       "name": "Table Habit",
@@ -3187,6 +3411,7 @@
       ]
     },
     {
+      "added": "2023-12-20",
       "category": "Icon Packs",
       "line": 488,
       "name": "Arcticons",
@@ -3201,6 +3426,7 @@
       ]
     },
     {
+      "added": "2023-12-20",
       "category": "Icon Packs",
       "line": 489,
       "name": "Delta Icon Pack",
@@ -3215,6 +3441,7 @@
       ]
     },
     {
+      "added": "2023-12-20",
       "category": "Icon Packs",
       "line": 490,
       "name": "Lawnicons",
@@ -3229,6 +3456,7 @@
       ]
     },
     {
+      "added": "2021-03-24",
       "category": "Image Manipulation",
       "line": 494,
       "name": "Easy Watermark",
@@ -3248,6 +3476,7 @@
       ]
     },
     {
+      "added": "2022-05-09",
       "category": "Image Manipulation",
       "line": 495,
       "name": "Exif Thumbnail Adder",
@@ -3262,6 +3491,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "Image Manipulation",
       "line": 496,
       "name": "FFShare",
@@ -3276,6 +3506,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Image Manipulation",
       "line": 497,
       "name": "Image Toolbox",
@@ -3295,6 +3526,7 @@
       ]
     },
     {
+      "added": "2021-06-24",
       "category": "Image Manipulation",
       "line": 498,
       "name": "ImagePipe",
@@ -3309,6 +3541,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Image Manipulation",
       "line": 499,
       "name": "Kompact",
@@ -3323,6 +3556,7 @@
       ]
     },
     {
+      "added": "2024-04-21",
       "category": "Image Manipulation",
       "line": 500,
       "name": "Metadata Remover",
@@ -3337,6 +3571,7 @@
       ]
     },
     {
+      "added": "2021-05-07",
       "category": "Image Manipulation",
       "line": 501,
       "name": "Scrambled Exif",
@@ -3351,6 +3586,7 @@
       ]
     },
     {
+      "added": "2023-04-03",
       "category": "Image Viewer & Gallery",
       "line": 505,
       "name": "Aves",
@@ -3365,6 +3601,7 @@
       ]
     },
     {
+      "added": "2024-03-04",
       "category": "Image Viewer & Gallery",
       "line": 506,
       "name": "Ente Photos",
@@ -3379,6 +3616,7 @@
       ]
     },
     {
+      "added": "2024-01-05",
       "category": "Image Viewer & Gallery",
       "line": 507,
       "name": "Fossify Gallery",
@@ -3398,6 +3636,7 @@
       ]
     },
     {
+      "added": "2026-04-24",
       "category": "Image Viewer & Gallery",
       "line": 508,
       "name": "Immich",
@@ -3412,6 +3651,7 @@
       ]
     },
     {
+      "added": "2024-02-12",
       "category": "Image Viewer & Gallery",
       "line": 509,
       "name": "ReFra",
@@ -3426,6 +3666,7 @@
       ]
     },
     {
+      "added": "2021-06-11",
       "category": "Image Viewer & Gallery",
       "line": 510,
       "name": "Stingle Photos",
@@ -3440,6 +3681,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Keyboard",
       "line": 514,
       "name": "8VIM",
@@ -3459,6 +3701,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Keyboard",
       "line": 515,
       "name": "AnySoftKeyboard",
@@ -3473,6 +3716,7 @@
       ]
     },
     {
+      "added": "2023-04-12",
       "category": "Keyboard",
       "line": 516,
       "name": "fcitx5-android",
@@ -3487,6 +3731,7 @@
       ]
     },
     {
+      "added": "2021-06-13",
       "category": "Keyboard",
       "line": 517,
       "name": "FlorisBoard",
@@ -3506,6 +3751,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Keyboard",
       "line": 518,
       "name": "FlorisBoard (Beta)",
@@ -3520,6 +3766,7 @@
       ]
     },
     {
+      "added": "2024-07-22",
       "category": "Keyboard",
       "line": 519,
       "name": "Fossify Keyboard",
@@ -3539,6 +3786,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "Keyboard",
       "line": 520,
       "name": "FutharkBoard",
@@ -3553,6 +3801,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Keyboard",
       "line": 521,
       "name": "GifBoard",
@@ -3567,6 +3816,7 @@
       ]
     },
     {
+      "added": "2024-02-18",
       "category": "Keyboard",
       "line": 522,
       "name": "HeliBoard",
@@ -3586,6 +3836,7 @@
       ]
     },
     {
+      "added": "2020-10-31",
       "category": "Keyboard",
       "line": 523,
       "name": "Indic Keyboard",
@@ -3600,6 +3851,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Keyboard",
       "line": 524,
       "name": "KryptEY",
@@ -3614,6 +3866,7 @@
       ]
     },
     {
+      "added": "2026-03-09",
       "category": "Keyboard",
       "line": 525,
       "name": "LeanType",
@@ -3628,6 +3881,7 @@
       ]
     },
     {
+      "added": "2020-07-14",
       "category": "Keyboard",
       "line": 526,
       "name": "Simple Keyboard",
@@ -3647,6 +3901,7 @@
       ]
     },
     {
+      "added": "2022-02-21",
       "category": "Keyboard",
       "line": 527,
       "name": "Stroke Input Method (\u7b46\u756b\u8f38\u5165\u6cd5)",
@@ -3661,6 +3916,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Keyboard",
       "line": 528,
       "name": "Thumb-Key",
@@ -3680,6 +3936,7 @@
       ]
     },
     {
+      "added": "2023-10-16",
       "category": "Keyboard",
       "line": 529,
       "name": "Traditional T9",
@@ -3694,6 +3951,7 @@
       ]
     },
     {
+      "added": "2020-05-15",
       "category": "Keyboard",
       "line": 530,
       "name": "Trime",
@@ -3708,6 +3966,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Keyboard",
       "line": 531,
       "name": "Unexpected Keyboard",
@@ -3722,6 +3981,7 @@
       ]
     },
     {
+      "added": "2026-02-08",
       "category": "Keyboard",
       "line": 532,
       "name": "Urik",
@@ -3736,6 +3996,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Keyboard",
       "line": 533,
       "name": "Voice Keyboard",
@@ -3750,6 +4011,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Keyboard",
       "line": 534,
       "name": "WM Keyboard",
@@ -3764,6 +4026,7 @@
       ]
     },
     {
+      "added": "2020-05-09",
       "category": "Launcher & Desktop",
       "line": 538,
       "name": "BlissLauncher",
@@ -3772,6 +4035,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-04-01",
       "category": "Launcher & Desktop",
       "line": 539,
       "name": "CCLauncher",
@@ -3791,6 +4055,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Launcher & Desktop",
       "line": 540,
       "name": "Dragon Launcher",
@@ -3810,6 +4075,7 @@
       ]
     },
     {
+      "added": "2026-04-01",
       "category": "Launcher & Desktop",
       "line": 541,
       "name": "Fokus Launcher",
@@ -3824,6 +4090,7 @@
       ]
     },
     {
+      "added": "2024-10-28",
       "category": "Launcher & Desktop",
       "line": 542,
       "name": "Fossify Launcher",
@@ -3843,6 +4110,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Launcher & Desktop",
       "line": 543,
       "name": "Hex Launcher",
@@ -3857,6 +4125,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Launcher & Desktop",
       "line": 544,
       "name": "KISS",
@@ -3871,6 +4140,7 @@
       ]
     },
     {
+      "added": "2023-05-24",
       "category": "Launcher & Desktop",
       "line": 545,
       "name": "Kvaesitso",
@@ -3890,6 +4160,7 @@
       ]
     },
     {
+      "added": "2017-11-09",
       "category": "Launcher & Desktop",
       "line": 546,
       "name": "LaunchTime",
@@ -3904,6 +4175,7 @@
       ]
     },
     {
+      "added": "2025-02-16",
       "category": "Launcher & Desktop",
       "line": 547,
       "name": "Lawnchair",
@@ -3918,6 +4190,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "Launcher & Desktop",
       "line": 548,
       "name": "Lunar Launcher",
@@ -3932,6 +4205,7 @@
       ]
     },
     {
+      "added": "2026-05-09",
       "category": "Launcher & Desktop",
       "line": 549,
       "name": "Murine Launcher",
@@ -3951,6 +4225,7 @@
       ]
     },
     {
+      "added": "2024-06-16",
       "category": "Launcher & Desktop",
       "line": 550,
       "name": "Neo-Launcher",
@@ -3965,6 +4240,7 @@
       ]
     },
     {
+      "added": "2022-02-24",
       "category": "Launcher & Desktop",
       "line": 551,
       "name": "Olauncher",
@@ -3979,6 +4255,7 @@
       ]
     },
     {
+      "added": "2017-11-13",
       "category": "Launcher & Desktop",
       "line": 552,
       "name": "PaperLaunch",
@@ -3993,6 +4270,7 @@
       ]
     },
     {
+      "added": "2024-01-29",
       "category": "Launcher & Desktop",
       "line": 553,
       "name": "Pie Launcher",
@@ -4007,6 +4285,7 @@
       ]
     },
     {
+      "added": "2026-04-01",
       "category": "Launcher & Desktop",
       "line": 554,
       "name": "Yagni Launcher",
@@ -4026,6 +4305,7 @@
       ]
     },
     {
+      "added": "2024-11-10",
       "category": "Launcher & Desktop",
       "line": 555,
       "name": "YAM Launcher",
@@ -4045,6 +4325,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Launcher & Desktop",
       "line": 556,
       "name": "\u00b5Launcher",
@@ -4059,6 +4340,7 @@
       ]
     },
     {
+      "added": "2026-06-14",
       "category": "Maps & Navigation",
       "line": 560,
       "name": "Alpi Maps",
@@ -4073,6 +4355,7 @@
       ]
     },
     {
+      "added": "2025-06-16",
       "category": "Maps & Navigation",
       "line": 561,
       "name": "CoMaps",
@@ -4092,6 +4375,7 @@
       ]
     },
     {
+      "added": "2024-02-22",
       "category": "Maps & Navigation",
       "line": 562,
       "name": "Compass",
@@ -4106,6 +4390,7 @@
       ]
     },
     {
+      "added": "2025-12-11",
       "category": "Maps & Navigation",
       "line": 563,
       "name": "Geo Share",
@@ -4125,6 +4410,7 @@
       ]
     },
     {
+      "added": "2026-04-24",
       "category": "Maps & Navigation",
       "line": 564,
       "name": "GraphHopper Maps",
@@ -4139,6 +4425,7 @@
       ]
     },
     {
+      "added": "2025-07-24",
       "category": "Maps & Navigation",
       "line": 565,
       "name": "MBCompass",
@@ -4158,6 +4445,7 @@
       ]
     },
     {
+      "added": "2023-07-14",
       "category": "Maps & Navigation",
       "line": 566,
       "name": "OpenTopoMap Viewer",
@@ -4172,6 +4460,7 @@
       ]
     },
     {
+      "added": "2021-06-21",
       "category": "Maps & Navigation",
       "line": 567,
       "name": "Organic Maps",
@@ -4186,6 +4475,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Maps & Navigation",
       "line": 568,
       "name": "OsmAnd~",
@@ -4200,6 +4490,7 @@
       ]
     },
     {
+      "added": "2021-06-24",
       "category": "Maps & Navigation",
       "line": 569,
       "name": "Trail Sense",
@@ -4214,6 +4505,7 @@
       ]
     },
     {
+      "added": "2026-03-30",
       "category": "Maps & Navigation",
       "line": 570,
       "name": "Trailence",
@@ -4228,6 +4520,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "Maps & Navigation",
       "line": 571,
       "name": "Vespucci",
@@ -4242,6 +4535,7 @@
       ]
     },
     {
+      "added": "2023-08-27",
       "category": "Maps & Navigation",
       "line": 572,
       "name": "\u03bclogger",
@@ -4256,6 +4550,7 @@
       ]
     },
     {
+      "added": "2026-04-25",
       "category": "Media Frontends",
       "line": 576,
       "name": "Ensemble",
@@ -4264,6 +4559,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-04-24",
       "category": "Media Frontends",
       "line": 577,
       "name": "Flow",
@@ -4278,6 +4574,7 @@
       ]
     },
     {
+      "added": "2025-12-11",
       "category": "Media Frontends",
       "line": 578,
       "name": "FreeTube Android",
@@ -4292,6 +4589,7 @@
       ]
     },
     {
+      "added": "2021-08-10",
       "category": "Media Frontends",
       "line": 579,
       "name": "Jellyfin",
@@ -4306,6 +4604,7 @@
       ]
     },
     {
+      "added": "2022-03-21",
       "category": "Media Frontends",
       "line": 580,
       "name": "LibreTube",
@@ -4325,6 +4624,7 @@
       ]
     },
     {
+      "added": "2026-04-10",
       "category": "Media Frontends",
       "line": 581,
       "name": "Litube",
@@ -4339,6 +4639,7 @@
       ]
     },
     {
+      "added": "2024-09-23",
       "category": "Media Frontends",
       "line": 582,
       "name": "Materialious",
@@ -4358,6 +4659,7 @@
       ]
     },
     {
+      "added": "2017-11-09",
       "category": "Media Frontends",
       "line": 583,
       "name": "NewPipe",
@@ -4377,6 +4679,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Media Frontends",
       "line": 584,
       "name": "LearnTube",
@@ -4391,6 +4694,7 @@
       ]
     },
     {
+      "added": "2026-04-24",
       "category": "Media Frontends",
       "line": 585,
       "name": "PeerTube",
@@ -4405,6 +4709,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Media Frontends",
       "line": 586,
       "name": "PipePipe",
@@ -4424,6 +4729,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Media Frontends",
       "line": 587,
       "name": "PlayTube",
@@ -4438,6 +4744,7 @@
       ]
     },
     {
+      "added": "2019-01-18",
       "category": "Media Frontends",
       "line": 588,
       "name": "SkyTube",
@@ -4452,6 +4759,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Media Frontends",
       "line": 589,
       "name": "Twire",
@@ -4466,6 +4774,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Media Frontends",
       "line": 590,
       "name": "Xtra",
@@ -4480,6 +4789,7 @@
       ]
     },
     {
+      "added": "2026-03-29",
       "category": "Messaging",
       "line": 594,
       "name": "ArcaneChat",
@@ -4494,6 +4804,7 @@
       ]
     },
     {
+      "added": "2021-06-28",
       "category": "Messaging",
       "line": 595,
       "name": "blabber.im",
@@ -4502,6 +4813,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-02-17",
       "category": "Messaging",
       "line": 596,
       "name": "Briar",
@@ -4516,6 +4828,7 @@
       ]
     },
     {
+      "added": "2018-01-15",
       "category": "Messaging",
       "line": 597,
       "name": "Conversations",
@@ -4530,6 +4843,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Messaging",
       "line": 598,
       "name": "Cheogram",
@@ -4544,6 +4858,7 @@
       ]
     },
     {
+      "added": "2024-12-20",
       "category": "Messaging",
       "line": 599,
       "name": "monocles chat",
@@ -4558,6 +4873,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Messaging",
       "line": 600,
       "name": "Delta Chat",
@@ -4572,6 +4888,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Messaging",
       "line": 601,
       "name": "Element X",
@@ -4586,6 +4903,7 @@
       ]
     },
     {
+      "added": "2024-12-20",
       "category": "Messaging",
       "line": 602,
       "name": "SchildiChat Next",
@@ -4600,6 +4918,7 @@
       ]
     },
     {
+      "added": "2024-03-09",
       "category": "Messaging",
       "line": 603,
       "name": "FluffyChat",
@@ -4614,6 +4933,7 @@
       ]
     },
     {
+      "added": "2022-03-15",
       "category": "Messaging",
       "line": 604,
       "name": "Forkgram",
@@ -4628,6 +4948,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Messaging",
       "line": 605,
       "name": "Hortay",
@@ -4636,6 +4957,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-12-04",
       "category": "Messaging",
       "line": 606,
       "name": "Jami",
@@ -4650,6 +4972,7 @@
       ]
     },
     {
+      "added": "2021-01-28",
       "category": "Messaging",
       "line": 607,
       "name": "Jitsi Meet",
@@ -4664,6 +4987,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Messaging",
       "line": 608,
       "name": "Launch Chat",
@@ -4678,6 +5002,7 @@
       ]
     },
     {
+      "added": "2022-04-24",
       "category": "Messaging",
       "line": 609,
       "name": "Mastodon",
@@ -4697,6 +5022,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Messaging",
       "line": 610,
       "name": "Moshidon",
@@ -4716,6 +5042,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Messaging",
       "line": 611,
       "name": "Mercurygram",
@@ -4730,6 +5057,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "Messaging",
       "line": 612,
       "name": "Meshenger",
@@ -4744,6 +5072,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Messaging",
       "line": 613,
       "name": "Molly",
@@ -4752,6 +5081,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-06-29",
       "category": "Messaging",
       "line": 614,
       "name": "Mumla",
@@ -4766,6 +5096,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Messaging",
       "line": 615,
       "name": "SchildiChat",
@@ -4780,6 +5111,7 @@
       ]
     },
     {
+      "added": "2023-08-27",
       "category": "Messaging",
       "line": 616,
       "name": "Signal-Foss",
@@ -4788,6 +5120,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-08-15",
       "category": "Messaging",
       "line": 617,
       "name": "SimpleX Chat",
@@ -4802,6 +5135,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "Messaging",
       "line": 618,
       "name": "Telegram Monet",
@@ -4810,6 +5144,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-12-19",
       "category": "Messaging",
       "line": 619,
       "name": "Threema Libre",
@@ -4824,6 +5159,7 @@
       ]
     },
     {
+      "added": "2022-05-01",
       "category": "Messaging",
       "line": 620,
       "name": "WiFi Walkie Talkie",
@@ -4838,6 +5174,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Messaging",
       "line": 621,
       "name": "Wire",
@@ -4852,6 +5189,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Miscellaneous",
       "line": 625,
       "name": "Audio Recorder",
@@ -4860,6 +5198,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-05-03",
       "category": "Miscellaneous",
       "line": 626,
       "name": "Coffee",
@@ -4874,6 +5213,7 @@
       ]
     },
     {
+      "added": "2026-01-13",
       "category": "Miscellaneous",
       "line": 627,
       "name": "Coffee",
@@ -4888,6 +5228,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Miscellaneous",
       "line": 628,
       "name": "Cuppa",
@@ -4902,6 +5243,7 @@
       ]
     },
     {
+      "added": "2024-02-25",
       "category": "Miscellaneous",
       "line": 629,
       "name": "Fossify Voice Recorder",
@@ -4921,6 +5263,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Miscellaneous",
       "line": 630,
       "name": "Gadgetbridge",
@@ -4940,6 +5283,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Miscellaneous",
       "line": 631,
       "name": "Goodtime",
@@ -4954,6 +5298,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Miscellaneous",
       "line": 632,
       "name": "Just Delete Me",
@@ -4968,6 +5313,7 @@
       ]
     },
     {
+      "added": "2022-06-22",
       "category": "Miscellaneous",
       "line": 633,
       "name": "LinkHub",
@@ -4982,6 +5328,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 634,
       "name": "Moonlight",
@@ -4996,6 +5343,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Miscellaneous",
       "line": 635,
       "name": "Motion Eye",
@@ -5010,6 +5358,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Miscellaneous",
       "line": 636,
       "name": "Offline Web Search",
@@ -5024,6 +5373,7 @@
       ]
     },
     {
+      "added": "2022-06-22",
       "category": "Miscellaneous",
       "line": 637,
       "name": "Openreads",
@@ -5038,6 +5388,7 @@
       ]
     },
     {
+      "added": "2022-06-22",
       "category": "Miscellaneous",
       "line": 638,
       "name": "RustDesk",
@@ -5052,6 +5403,7 @@
       ]
     },
     {
+      "added": "2026-05-28",
       "category": "Miscellaneous",
       "line": 639,
       "name": "ShizuCallRecorder",
@@ -5071,6 +5423,7 @@
       ]
     },
     {
+      "added": "2023-02-25",
       "category": "Miscellaneous",
       "line": 640,
       "name": "Simple Time Tracker",
@@ -5085,6 +5438,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Miscellaneous",
       "line": 641,
       "name": "Stay Put",
@@ -5104,6 +5458,7 @@
       ]
     },
     {
+      "added": "2026-01-11",
       "category": "Miscellaneous",
       "line": 642,
       "name": "Timeto.me",
@@ -5118,6 +5473,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Miscellaneous",
       "line": 643,
       "name": "Whisper",
@@ -5132,6 +5488,7 @@
       ]
     },
     {
+      "added": "2025-12-12",
       "category": "Movie & Cinema",
       "line": 647,
       "name": "MovieFlix",
@@ -5151,6 +5508,7 @@
       ]
     },
     {
+      "added": "2025-12-13",
       "category": "Movie & Cinema",
       "line": 648,
       "name": "ShowCase",
@@ -5165,6 +5523,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Music",
       "line": 652,
       "name": "Audile",
@@ -5179,6 +5538,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Music",
       "line": 653,
       "name": "Audio Spectrum Analyzer",
@@ -5193,6 +5553,7 @@
       ]
     },
     {
+      "added": "2022-07-05",
       "category": "Music",
       "line": 654,
       "name": "ChordReader 2",
@@ -5207,6 +5568,7 @@
       ]
     },
     {
+      "added": "2025-08-30",
       "category": "Music",
       "line": 655,
       "name": "Chronal",
@@ -5221,6 +5583,7 @@
       ]
     },
     {
+      "added": "2026-03-30",
       "category": "Music",
       "line": 656,
       "name": "Diatronome",
@@ -5235,6 +5598,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Music",
       "line": 657,
       "name": "Helio",
@@ -5249,6 +5613,7 @@
       ]
     },
     {
+      "added": "2022-05-01",
       "category": "Music",
       "line": 658,
       "name": "Hexpress",
@@ -5263,6 +5628,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Music",
       "line": 659,
       "name": "Liedgutverzeichnis",
@@ -5277,6 +5643,7 @@
       ]
     },
     {
+      "added": "2020-05-22",
       "category": "Music",
       "line": 660,
       "name": "Metronome",
@@ -5291,6 +5658,7 @@
       ]
     },
     {
+      "added": "2025-02-28",
       "category": "Music",
       "line": 661,
       "name": "Musekit",
@@ -5310,6 +5678,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Music",
       "line": 662,
       "name": "Noice",
@@ -5324,6 +5693,7 @@
       ]
     },
     {
+      "added": "2022-04-24",
       "category": "Music",
       "line": 663,
       "name": "Noten Learnen",
@@ -5338,6 +5708,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Music",
       "line": 664,
       "name": "Practice Suite",
@@ -5352,6 +5723,7 @@
       ]
     },
     {
+      "added": "2024-08-19",
       "category": "Music",
       "line": 665,
       "name": "Rush",
@@ -5371,6 +5743,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Music",
       "line": 666,
       "name": "Tack",
@@ -5385,6 +5758,7 @@
       ]
     },
     {
+      "added": "2022-04-26",
       "category": "Music",
       "line": 667,
       "name": "Tuner",
@@ -5399,6 +5773,7 @@
       ]
     },
     {
+      "added": "2021-06-25",
       "category": "Music & Audio Player",
       "line": 671,
       "name": "Auxio",
@@ -5413,6 +5788,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Music & Audio Player",
       "line": 672,
       "name": "Booming Music",
@@ -5427,6 +5803,7 @@
       ]
     },
     {
+      "added": "2025-08-30",
       "category": "Music & Audio Player",
       "line": 673,
       "name": "Chocola",
@@ -5446,6 +5823,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Music & Audio Player",
       "line": 674,
       "name": "Dialog Music Player",
@@ -5460,6 +5838,7 @@
       ]
     },
     {
+      "added": "2024-02-18",
       "category": "Music & Audio Player",
       "line": 675,
       "name": "Fossify Music Player",
@@ -5479,6 +5858,7 @@
       ]
     },
     {
+      "added": "2024-03-02",
       "category": "Music & Audio Player",
       "line": 676,
       "name": "Gramophone",
@@ -5498,6 +5878,7 @@
       ]
     },
     {
+      "added": "2022-07-05",
       "category": "Music & Audio Player",
       "line": 677,
       "name": "little music player",
@@ -5512,6 +5893,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Music & Audio Player",
       "line": 678,
       "name": "Odyssey",
@@ -5526,6 +5908,7 @@
       ]
     },
     {
+      "added": "2024-02-10",
       "category": "Music & Audio Player",
       "line": 679,
       "name": "phiola",
@@ -5540,6 +5923,7 @@
       ]
     },
     {
+      "added": "2022-04-24",
       "category": "Music & Audio Player",
       "line": 680,
       "name": "Phonograph Plus",
@@ -5554,6 +5938,7 @@
       ]
     },
     {
+      "added": "2025-12-19",
       "category": "Music & Audio Player",
       "line": 681,
       "name": "Retro Music Player",
@@ -5568,6 +5953,7 @@
       ]
     },
     {
+      "added": "2026-04-01",
       "category": "Music & Audio Player",
       "line": 682,
       "name": "Rhythm",
@@ -5582,6 +5968,7 @@
       ]
     },
     {
+      "added": "2025-12-19",
       "category": "Music & Radio Streaming Player",
       "line": 686,
       "name": "ArchiveTune",
@@ -5590,6 +5977,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-08-15",
       "category": "Music & Radio Streaming Player",
       "line": 687,
       "name": "Bloomee",
@@ -5604,6 +5992,7 @@
       ]
     },
     {
+      "added": "2026-04-01",
       "category": "Music & Radio Streaming Player",
       "line": 688,
       "name": "Deutsia Radio",
@@ -5618,6 +6007,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Music & Radio Streaming Player",
       "line": 689,
       "name": "Echo Music",
@@ -5626,6 +6016,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-12-22",
       "category": "Music & Radio Streaming Player",
       "line": 690,
       "name": "Finamp",
@@ -5640,6 +6031,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "Music & Radio Streaming Player",
       "line": 691,
       "name": "InnerTune",
@@ -5659,6 +6051,7 @@
       ]
     },
     {
+      "added": "2024-09-06",
       "category": "Music & Radio Streaming Player",
       "line": 692,
       "name": "InnerTune (Fork)",
@@ -5673,6 +6066,7 @@
       ]
     },
     {
+      "added": "2024-09-06",
       "category": "Music & Radio Streaming Player",
       "line": 693,
       "name": "Outer Tune",
@@ -5687,6 +6081,7 @@
       ]
     },
     {
+      "added": "2025-10-12",
       "category": "Music & Radio Streaming Player",
       "line": 694,
       "name": "Kreate",
@@ -5701,6 +6096,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Music & Radio Streaming Player",
       "line": 695,
       "name": "Levyra",
@@ -5715,6 +6111,7 @@
       ]
     },
     {
+      "added": "2025-07-25",
       "category": "Music & Radio Streaming Player",
       "line": 696,
       "name": "Metrolist",
@@ -5729,6 +6126,7 @@
       ]
     },
     {
+      "added": "2025-12-19",
       "category": "Music & Radio Streaming Player",
       "line": 697,
       "name": "Music-you",
@@ -5737,6 +6135,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-08-25",
       "category": "Music & Radio Streaming Player",
       "line": 698,
       "name": "Musify",
@@ -5756,6 +6155,7 @@
       ]
     },
     {
+      "added": "2025-12-19",
       "category": "Music & Radio Streaming Player",
       "line": 699,
       "name": "N-Zik",
@@ -5770,6 +6170,7 @@
       ]
     },
     {
+      "added": "2023-10-14",
       "category": "Music & Radio Streaming Player",
       "line": 700,
       "name": "SimpMusic",
@@ -5789,6 +6190,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Music & Radio Streaming Player",
       "line": 701,
       "name": "SongTube",
@@ -5797,6 +6199,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-05-01",
       "category": "Music & Radio Streaming Player",
       "line": 702,
       "name": "Spotube",
@@ -5811,6 +6214,7 @@
       ]
     },
     {
+      "added": "2025-11-17",
       "category": "Music & Radio Streaming Player",
       "line": 703,
       "name": "Tempus",
@@ -5830,6 +6234,7 @@
       ]
     },
     {
+      "added": "2018-01-05",
       "category": "Music & Radio Streaming Player",
       "line": 704,
       "name": "Transistor",
@@ -5849,6 +6254,7 @@
       ]
     },
     {
+      "added": "2026-04-10",
       "category": "Notes",
       "line": 708,
       "name": "Butterfly",
@@ -5863,6 +6269,7 @@
       ]
     },
     {
+      "added": "2024-06-02",
       "category": "Notes",
       "line": 709,
       "name": "Easy Notes",
@@ -5877,6 +6284,7 @@
       ]
     },
     {
+      "added": "2024-04-21",
       "category": "Notes",
       "line": 710,
       "name": "Fossify Notes",
@@ -5896,6 +6304,7 @@
       ]
     },
     {
+      "added": "2021-12-20",
       "category": "Notes",
       "line": 711,
       "name": "Joplin",
@@ -5910,6 +6319,7 @@
       ]
     },
     {
+      "added": "2026-01-04",
       "category": "Notes",
       "line": 712,
       "name": "Jotter",
@@ -5924,6 +6334,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Notes",
       "line": 713,
       "name": "jtx Board",
@@ -5938,6 +6349,7 @@
       ]
     },
     {
+      "added": "2024-08-22",
       "category": "Notes",
       "line": 714,
       "name": "Local Material Notes",
@@ -5957,6 +6369,7 @@
       ]
     },
     {
+      "added": "2025-11-19",
       "category": "Notes",
       "line": 715,
       "name": "Logseq",
@@ -5971,6 +6384,7 @@
       ]
     },
     {
+      "added": "2019-03-16",
       "category": "Notes",
       "line": 716,
       "name": "Markor",
@@ -5985,6 +6399,7 @@
       ]
     },
     {
+      "added": "2025-04-22",
       "category": "Notes",
       "line": 717,
       "name": "Memento",
@@ -5999,6 +6414,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Notes",
       "line": 718,
       "name": "Moe Memos",
@@ -6013,6 +6429,7 @@
       ]
     },
     {
+      "added": "2024-05-08",
       "category": "Notes",
       "line": 719,
       "name": "My Brain",
@@ -6021,6 +6438,7 @@
       "storeLinks": []
     },
     {
+      "added": "2021-04-21",
       "category": "Notes",
       "line": 720,
       "name": "neutriNote",
@@ -6035,6 +6453,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Notes",
       "line": 721,
       "name": "Nextcloud Notes",
@@ -6049,6 +6468,7 @@
       ]
     },
     {
+      "added": "2021-02-22",
       "category": "Notes",
       "line": 722,
       "name": "Notally",
@@ -6068,6 +6488,7 @@
       ]
     },
     {
+      "added": "2024-11-04",
       "category": "Notes",
       "line": 723,
       "name": "NotallyX",
@@ -6087,6 +6508,7 @@
       ]
     },
     {
+      "added": "2025-07-03",
       "category": "Notes",
       "line": 724,
       "name": "Notely Voice",
@@ -6101,6 +6523,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Notes",
       "line": 725,
       "name": "Notesnook",
@@ -6115,6 +6538,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Notes",
       "line": 726,
       "name": "Omni-Notes",
@@ -6129,6 +6553,7 @@
       ]
     },
     {
+      "added": "2017-03-20",
       "category": "Notes",
       "line": 727,
       "name": "Privacy Friendly Notes",
@@ -6143,6 +6568,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "Notes",
       "line": 728,
       "name": "Quillpad",
@@ -6157,6 +6583,7 @@
       ]
     },
     {
+      "added": "2023-09-19",
       "category": "Notes",
       "line": 729,
       "name": "Saber",
@@ -6171,6 +6598,7 @@
       ]
     },
     {
+      "added": "2026-02-20",
       "category": "Notes",
       "line": 730,
       "name": "Simple Notes Sync",
@@ -6190,6 +6618,7 @@
       ]
     },
     {
+      "added": "2024-01-02",
       "category": "Notes",
       "line": 731,
       "name": "Standard Notes",
@@ -6204,6 +6633,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "Office",
       "line": 735,
       "name": "Collabora Office",
@@ -6212,6 +6642,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-01-16",
       "category": "Office",
       "line": 736,
       "name": "LibreOffice Viewer",
@@ -6226,6 +6657,7 @@
       ]
     },
     {
+      "added": "2026-06-07",
       "category": "Password & Authentication",
       "line": 740,
       "name": "2fa",
@@ -6240,6 +6672,7 @@
       ]
     },
     {
+      "added": "2020-05-12",
       "category": "Password & Authentication",
       "line": 741,
       "name": "Aegis",
@@ -6259,6 +6692,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Password & Authentication",
       "line": 742,
       "name": "AIPOS Password Manager",
@@ -6273,6 +6707,7 @@
       ]
     },
     {
+      "added": "2021-07-19",
       "category": "Password & Authentication",
       "line": 743,
       "name": "AuthPass",
@@ -6287,6 +6722,7 @@
       ]
     },
     {
+      "added": "2020-06-29",
       "category": "Password & Authentication",
       "line": 744,
       "name": "Bitwarden",
@@ -6295,6 +6731,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-01-16",
       "category": "Password & Authentication",
       "line": 745,
       "name": "Ente Auth",
@@ -6309,6 +6746,7 @@
       ]
     },
     {
+      "added": "2019-09-16",
       "category": "Password & Authentication",
       "line": 746,
       "name": "FreeOTP+",
@@ -6323,6 +6761,7 @@
       ]
     },
     {
+      "added": "2024-12-11",
       "category": "Password & Authentication",
       "line": 747,
       "name": "Is Your Password Secure?",
@@ -6342,6 +6781,7 @@
       ]
     },
     {
+      "added": "2020-05-10",
       "category": "Password & Authentication",
       "line": 748,
       "name": "KeePassDX",
@@ -6361,6 +6801,7 @@
       ]
     },
     {
+      "added": "2022-07-30",
       "category": "Password & Authentication",
       "line": 749,
       "name": "Keyoxide",
@@ -6375,6 +6816,7 @@
       ]
     },
     {
+      "added": "2022-10-05",
       "category": "Password & Authentication",
       "line": 750,
       "name": "Mauth",
@@ -6389,6 +6831,7 @@
       ]
     },
     {
+      "added": "2022-06-23",
       "category": "Password & Authentication",
       "line": 751,
       "name": "OpenKeychain",
@@ -6403,6 +6846,7 @@
       ]
     },
     {
+      "added": "2025-01-16",
       "category": "Password & Authentication",
       "line": 752,
       "name": "Password Monitor",
@@ -6417,6 +6861,7 @@
       ]
     },
     {
+      "added": "2025-05-01",
       "category": "Password & Authentication",
       "line": 753,
       "name": "ProtonPass",
@@ -6431,6 +6876,7 @@
       ]
     },
     {
+      "added": "2023-05-21",
       "category": "Password & Authentication",
       "line": 754,
       "name": "Stratum",
@@ -6445,6 +6891,7 @@
       ]
     },
     {
+      "added": "2026-06-03",
       "category": "Password & Authentication",
       "line": 755,
       "name": "Tokn",
@@ -6459,6 +6906,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Password & Authentication",
       "line": 756,
       "name": "Vault",
@@ -6473,6 +6921,7 @@
       ]
     },
     {
+      "added": "2021-06-22",
       "category": "Podcast & Audio Book Player",
       "line": 760,
       "name": "AntennaPod",
@@ -6487,6 +6936,7 @@
       ]
     },
     {
+      "added": "2025-05-15",
       "category": "Podcast & Audio Book Player",
       "line": 761,
       "name": "Anytime Podcast Player",
@@ -6501,6 +6951,7 @@
       ]
     },
     {
+      "added": "2019-03-13",
       "category": "Podcast & Audio Book Player",
       "line": 762,
       "name": "Audio Anchor",
@@ -6515,6 +6966,7 @@
       ]
     },
     {
+      "added": "2019-11-18",
       "category": "Podcast & Audio Book Player",
       "line": 763,
       "name": "Escapepod",
@@ -6529,6 +6981,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Podcast & Audio Book Player",
       "line": 764,
       "name": "FocusPodcast",
@@ -6543,6 +6996,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Podcast & Audio Book Player",
       "line": 765,
       "name": "Libre Librivox listener",
@@ -6557,6 +7011,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Podcast & Audio Book Player",
       "line": 766,
       "name": "Podcini.A",
@@ -6571,6 +7026,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Podcast & Audio Book Player",
       "line": 767,
       "name": "Podverse",
@@ -6585,6 +7041,7 @@
       ]
     },
     {
+      "added": "2021-02-28",
       "category": "Podcast & Audio Book Player",
       "line": 768,
       "name": "Tsacdop",
@@ -6599,6 +7056,7 @@
       ]
     },
     {
+      "added": "2017-05-13",
       "category": "Podcast & Audio Book Player",
       "line": 769,
       "name": "Voice",
@@ -6618,6 +7076,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Privacy & Security",
       "line": 773,
       "name": "AppVerifier BG",
@@ -6637,6 +7096,7 @@
       ]
     },
     {
+      "added": "2021-12-27",
       "category": "Privacy & Security",
       "line": 774,
       "name": "Exodus",
@@ -6651,6 +7111,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Privacy & Security",
       "line": 775,
       "name": "KyuubiMask",
@@ -6665,6 +7126,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Privacy & Security",
       "line": 776,
       "name": "PilferShush Jammer",
@@ -6679,6 +7141,7 @@
       ]
     },
     {
+      "added": "2024-07-18",
       "category": "Privacy & Security",
       "line": 777,
       "name": "Safe Space",
@@ -6693,6 +7156,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Privacy & Security",
       "line": 778,
       "name": "Spectre",
@@ -6707,6 +7171,7 @@
       ]
     },
     {
+      "added": "2024-09-06",
       "category": "Privacy & Security",
       "line": 779,
       "name": "Valv",
@@ -6726,6 +7191,7 @@
       ]
     },
     {
+      "added": "2026-05-26",
       "category": "Productivity",
       "line": 783,
       "name": "Flux",
@@ -6745,6 +7211,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Productivity",
       "line": 784,
       "name": "Nudge",
@@ -6759,6 +7226,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Productivity",
       "line": 785,
       "name": "Read Later",
@@ -6773,6 +7241,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Productivity",
       "line": 786,
       "name": "Super Productivity",
@@ -6787,6 +7256,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Productivity",
       "line": 787,
       "name": "TimePlanner",
@@ -6801,6 +7271,7 @@
       ]
     },
     {
+      "added": "2024-05-21",
       "category": "Public Transport",
       "line": 791,
       "name": "Bimba",
@@ -6815,6 +7286,7 @@
       ]
     },
     {
+      "added": "2024-08-20",
       "category": "Public Transport",
       "line": 792,
       "name": "Transito",
@@ -6829,6 +7301,7 @@
       ]
     },
     {
+      "added": "2019-10-13",
       "category": "Public Transport",
       "line": 793,
       "name": "Transportr",
@@ -6848,6 +7321,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Religion",
       "line": 797,
       "name": "AndBible: Bible Study",
@@ -6862,6 +7336,7 @@
       ]
     },
     {
+      "added": "2025-10-29",
       "category": "Religion",
       "line": 798,
       "name": "Bhagavad Gita",
@@ -6876,6 +7351,7 @@
       ]
     },
     {
+      "added": "2025-10-29",
       "category": "Religion",
       "line": 799,
       "name": "Dharmik",
@@ -6895,6 +7371,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Religion",
       "line": 800,
       "name": "Mizan",
@@ -6903,6 +7380,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-10-29",
       "category": "Religion",
       "line": 801,
       "name": "PocketDhamma",
@@ -6917,6 +7395,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "RSS Readers",
       "line": 805,
       "name": "Aggregator",
@@ -6931,6 +7410,7 @@
       ]
     },
     {
+      "added": "2021-03-29",
       "category": "RSS Readers",
       "line": 806,
       "name": "Feeder",
@@ -6945,6 +7425,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "RSS Readers",
       "line": 807,
       "name": "FeedFlow",
@@ -6959,6 +7440,7 @@
       ]
     },
     {
+      "added": "2024-01-13",
       "category": "RSS Readers",
       "line": 808,
       "name": "HandyNewsReader",
@@ -6973,6 +7455,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "RSS Readers",
       "line": 809,
       "name": "NewsBlur",
@@ -6987,6 +7470,7 @@
       ]
     },
     {
+      "added": "2023-04-10",
       "category": "RSS Readers",
       "line": 810,
       "name": "Nunti",
@@ -7001,6 +7485,7 @@
       ]
     },
     {
+      "added": "2023-05-03",
       "category": "RSS Readers",
       "line": 811,
       "name": "ReaDrops",
@@ -7015,6 +7500,7 @@
       ]
     },
     {
+      "added": "2022-05-01",
       "category": "RSS Readers",
       "line": 812,
       "name": "ReadYou",
@@ -7029,6 +7515,7 @@
       ]
     },
     {
+      "added": "2022-04-24",
       "category": "RSS Readers",
       "line": 813,
       "name": "Thud",
@@ -7043,6 +7530,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Sandboxing",
       "line": 817,
       "name": "Insular",
@@ -7057,6 +7545,7 @@
       ]
     },
     {
+      "added": "2019-12-15",
       "category": "Sandboxing",
       "line": 818,
       "name": "Shelter",
@@ -7071,6 +7560,7 @@
       ]
     },
     {
+      "added": "2022-05-21",
       "category": "Science & Education",
       "line": 822,
       "name": "Atomic: Periodic Table",
@@ -7079,6 +7569,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-03-15",
       "category": "Science & Education",
       "line": 823,
       "name": "Brainf",
@@ -7093,6 +7584,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Science & Education",
       "line": 824,
       "name": "Bubble",
@@ -7107,6 +7599,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Science & Education",
       "line": 825,
       "name": "Git+ Coach",
@@ -7121,6 +7614,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Science & Education",
       "line": 826,
       "name": "Linux Command Library",
@@ -7135,6 +7629,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Science & Education",
       "line": 827,
       "name": "phyphox",
@@ -7149,6 +7644,7 @@
       ]
     },
     {
+      "added": "2024-08-25",
       "category": "Science & Education",
       "line": 828,
       "name": "PSLab",
@@ -7163,6 +7659,7 @@
       ]
     },
     {
+      "added": "2024-09-23",
       "category": "Science & Education",
       "line": 829,
       "name": "Sky Map",
@@ -7177,6 +7674,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Science & Education",
       "line": 830,
       "name": "Snow",
@@ -7191,6 +7689,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "SMS",
       "line": 834,
       "name": "Clear SMS",
@@ -7205,6 +7704,7 @@
       ]
     },
     {
+      "added": "2024-01-27",
       "category": "SMS",
       "line": 835,
       "name": "Fossify SMS Messenger",
@@ -7224,6 +7724,7 @@
       ]
     },
     {
+      "added": "2025-12-19",
       "category": "SMS",
       "line": 836,
       "name": "Messages",
@@ -7238,6 +7739,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "SMS",
       "line": 837,
       "name": "Messages",
@@ -7252,6 +7754,7 @@
       ]
     },
     {
+      "added": "2024-02-18",
       "category": "SMS",
       "line": 838,
       "name": "Quik",
@@ -7266,6 +7769,7 @@
       ]
     },
     {
+      "added": "2024-11-04",
       "category": "Sports & Health",
       "line": 842,
       "name": "Box, Box!",
@@ -7280,6 +7784,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Sports & Health",
       "line": 843,
       "name": "Chompass",
@@ -7294,6 +7799,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Sports & Health",
       "line": 844,
       "name": "Feeel",
@@ -7308,6 +7814,7 @@
       ]
     },
     {
+      "added": "2022-05-03",
       "category": "Sports & Health",
       "line": 845,
       "name": "FitoTrack",
@@ -7322,6 +7829,7 @@
       ]
     },
     {
+      "added": "2025-05-03",
       "category": "Sports & Health",
       "line": 846,
       "name": "Flex",
@@ -7336,6 +7844,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Sports & Health",
       "line": 847,
       "name": "hEARtest",
@@ -7350,6 +7859,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Sports & Health",
       "line": 848,
       "name": "Meditation",
@@ -7364,6 +7874,7 @@
       ]
     },
     {
+      "added": "2024-05-27",
       "category": "Sports & Health",
       "line": 849,
       "name": "MedTimer",
@@ -7383,6 +7894,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Sports & Health",
       "line": 850,
       "name": "openScale",
@@ -7397,6 +7909,7 @@
       ]
     },
     {
+      "added": "2022-06-22",
       "category": "Sports & Health",
       "line": 851,
       "name": "OpenTracks",
@@ -7411,6 +7924,7 @@
       ]
     },
     {
+      "added": "2022-02-03",
       "category": "Sports & Health",
       "line": 852,
       "name": "Paseo",
@@ -7425,6 +7939,7 @@
       ]
     },
     {
+      "added": "2017-05-16",
       "category": "Synchronisation",
       "line": 856,
       "name": "DAVx\u2075",
@@ -7444,6 +7959,7 @@
       ]
     },
     {
+      "added": "2017-05-16",
       "category": "Synchronisation",
       "line": 857,
       "name": "EteSync",
@@ -7458,6 +7974,7 @@
       ]
     },
     {
+      "added": "2023-10-12",
       "category": "Synchronisation",
       "line": 858,
       "name": "floccus",
@@ -7477,6 +7994,7 @@
       ]
     },
     {
+      "added": "2020-10-14",
       "category": "Synchronisation",
       "line": 859,
       "name": "Nextcloud",
@@ -7491,6 +8009,7 @@
       ]
     },
     {
+      "added": "2023-09-03",
       "category": "Synchronisation",
       "line": 860,
       "name": "Nextcloud News",
@@ -7505,6 +8024,7 @@
       ]
     },
     {
+      "added": "2017-05-16",
       "category": "Synchronisation",
       "line": 861,
       "name": "ownCloud",
@@ -7519,6 +8039,7 @@
       ]
     },
     {
+      "added": "2017-05-16",
       "category": "Synchronisation",
       "line": 862,
       "name": "Seafile",
@@ -7533,6 +8054,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Synchronisation",
       "line": 863,
       "name": "SilentSuite",
@@ -7547,6 +8069,7 @@
       ]
     },
     {
+      "added": "2017-05-16",
       "category": "Synchronisation",
       "line": 864,
       "name": "Syncopoli",
@@ -7561,6 +8084,7 @@
       ]
     },
     {
+      "added": "2022-07-27",
       "category": "Synchronisation",
       "line": 865,
       "name": "Syncthing-Fork",
@@ -7575,6 +8099,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Synchronisation",
       "line": 866,
       "name": "Syncthing-Lite",
@@ -7589,6 +8114,7 @@
       ]
     },
     {
+      "added": "2025-12-27",
       "category": "System",
       "line": 870,
       "name": "Adaptive Theme",
@@ -7597,6 +8123,7 @@
       "storeLinks": []
     },
     {
+      "added": "2020-10-12",
       "category": "System",
       "line": 871,
       "name": "AppManager",
@@ -7616,6 +8143,7 @@
       ]
     },
     {
+      "added": "2024-07-11",
       "category": "System",
       "line": 872,
       "name": "aShell You",
@@ -7630,6 +8158,7 @@
       ]
     },
     {
+      "added": "2022-04-29",
       "category": "System",
       "line": 873,
       "name": "Auditor",
@@ -7638,6 +8167,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-09-13",
       "category": "System",
       "line": 874,
       "name": "AutoPie",
@@ -7646,6 +8176,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-07-31",
       "category": "System",
       "line": 875,
       "name": "Canta",
@@ -7665,6 +8196,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "System",
       "line": 876,
       "name": "Captive Portal Controller",
@@ -7684,6 +8216,7 @@
       ]
     },
     {
+      "added": "2020-10-13",
       "category": "System",
       "line": 877,
       "name": "CPU Info",
@@ -7698,6 +8231,7 @@
       ]
     },
     {
+      "added": "2022-09-28",
       "category": "System",
       "line": 878,
       "name": "Dark theme",
@@ -7712,6 +8246,7 @@
       ]
     },
     {
+      "added": "2021-04-13",
       "category": "System",
       "line": 879,
       "name": "De-Bloater",
@@ -7731,6 +8266,7 @@
       ]
     },
     {
+      "added": "2024-05-07",
       "category": "System",
       "line": 880,
       "name": "Dhizuku",
@@ -7750,6 +8286,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "System",
       "line": 881,
       "name": "DSU Sideloader",
@@ -7764,6 +8301,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "System",
       "line": 882,
       "name": "Geto",
@@ -7778,6 +8316,7 @@
       ]
     },
     {
+      "added": "2024-11-21",
       "category": "System",
       "line": 883,
       "name": "Headwind MDM Agent",
@@ -7792,6 +8331,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "System",
       "line": 884,
       "name": "Inure App Manager (Trial)",
@@ -7811,6 +8351,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "System",
       "line": 885,
       "name": "LibChecker",
@@ -7830,6 +8371,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "System",
       "line": 886,
       "name": "LogFox",
@@ -7849,6 +8391,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "System",
       "line": 887,
       "name": "Network Survey",
@@ -7863,6 +8406,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "System",
       "line": 888,
       "name": "Nix-on-Droid",
@@ -7877,6 +8421,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "System",
       "line": 889,
       "name": "NoMoreBackground",
@@ -7891,6 +8436,7 @@
       ]
     },
     {
+      "added": "2022-06-10",
       "category": "System",
       "line": 890,
       "name": "PCAPdroid",
@@ -7905,6 +8451,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "System",
       "line": 891,
       "name": "Permission Pilot",
@@ -7924,6 +8471,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "System",
       "line": 892,
       "name": "ReVanced Manager",
@@ -7932,6 +8480,7 @@
       "storeLinks": []
     },
     {
+      "added": "2019-07-04",
       "category": "System",
       "line": 893,
       "name": "SuperFreezZ",
@@ -7946,6 +8495,7 @@
       ]
     },
     {
+      "added": "2025-09-12",
       "category": "System",
       "line": 894,
       "name": "TaskManager",
@@ -7960,6 +8510,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "System",
       "line": 895,
       "name": "Treble Info",
@@ -7974,6 +8525,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "System",
       "line": 896,
       "name": "Universal Installer",
@@ -7993,6 +8545,7 @@
       ]
     },
     {
+      "added": "2022-06-18",
       "category": "System",
       "line": 897,
       "name": "UpgradeAll",
@@ -8007,6 +8560,7 @@
       ]
     },
     {
+      "added": "2023-11-17",
       "category": "System",
       "line": 898,
       "name": "WifiAnalyzer",
@@ -8021,6 +8575,7 @@
       ]
     },
     {
+      "added": "2022-02-19",
       "category": "Terminals",
       "line": 902,
       "name": "Termux",
@@ -8035,6 +8590,7 @@
       ]
     },
     {
+      "added": "2022-05-29",
       "category": "Text Editors",
       "line": 906,
       "name": "Acode",
@@ -8049,6 +8605,7 @@
       ]
     },
     {
+      "added": "2021-06-25",
       "category": "Text Editors",
       "line": 907,
       "name": "Editor",
@@ -8063,6 +8620,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Text Editors",
       "line": 908,
       "name": "Emacs",
@@ -8077,6 +8635,7 @@
       ]
     },
     {
+      "added": "2023-02-19",
       "category": "Text Editors",
       "line": 909,
       "name": "Squircle CE",
@@ -8091,6 +8650,7 @@
       ]
     },
     {
+      "added": "2025-01-13",
       "category": "Text Editors",
       "line": 910,
       "name": "Xed-Editor (Karbon)",
@@ -8110,6 +8670,7 @@
       ]
     },
     {
+      "added": "2023-02-08",
       "category": "Text-to-Speech",
       "line": 914,
       "name": "eSpeak",
@@ -8124,6 +8685,7 @@
       ]
     },
     {
+      "added": "2023-02-08",
       "category": "Text-to-Speech",
       "line": 915,
       "name": "RHVoice",
@@ -8138,6 +8700,7 @@
       ]
     },
     {
+      "added": "2025-02-21",
       "category": "Text-to-Speech",
       "line": 916,
       "name": "SherpaTTS",
@@ -8152,6 +8715,7 @@
       ]
     },
     {
+      "added": "2020-01-26",
       "category": "ToDo Lists",
       "line": 920,
       "name": "1List",
@@ -8166,6 +8730,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "ToDo Lists",
       "line": 921,
       "name": "Everyday Tasks",
@@ -8180,6 +8745,7 @@
       ]
     },
     {
+      "added": "2022-07-27",
       "category": "ToDo Lists",
       "line": 922,
       "name": "Orgzly",
@@ -8188,6 +8754,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-03-19",
       "category": "ToDo Lists",
       "line": 923,
       "name": "PocketPlan",
@@ -8202,6 +8769,7 @@
       ]
     },
     {
+      "added": "2020-10-08",
       "category": "ToDo Lists",
       "line": 924,
       "name": "Tasks.org",
@@ -8216,6 +8784,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Translation",
       "line": 928,
       "name": "DA Translator",
@@ -8230,6 +8799,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Translation",
       "line": 929,
       "name": "Lightweight-SRT",
@@ -8238,6 +8808,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-04-16",
       "category": "Translation",
       "line": 930,
       "name": "Offline Translator",
@@ -8252,6 +8823,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Translation",
       "line": 931,
       "name": "Seamless",
@@ -8266,6 +8838,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Translation",
       "line": 932,
       "name": "SimplyTranslate Mobile",
@@ -8280,6 +8853,7 @@
       ]
     },
     {
+      "added": "2023-05-25",
       "category": "Translation",
       "line": 933,
       "name": "Translate You",
@@ -8299,6 +8873,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "URL Manipulation",
       "line": 937,
       "name": "Leon",
@@ -8318,6 +8893,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "URL Manipulation",
       "line": 938,
       "name": "LinkSheet",
@@ -8332,6 +8908,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "URL Manipulation",
       "line": 939,
       "name": "Tarnhelm",
@@ -8346,6 +8923,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "URL Manipulation",
       "line": 940,
       "name": "Untracker",
@@ -8360,6 +8938,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "URL Manipulation",
       "line": 941,
       "name": "UntrackMe",
@@ -8374,6 +8953,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "URL Manipulation",
       "line": 942,
       "name": "URLCheck",
@@ -8393,6 +8973,7 @@
       ]
     },
     {
+      "added": "2026-01-06",
       "category": "Utilities",
       "line": 946,
       "name": "5G",
@@ -8407,6 +8988,7 @@
       ]
     },
     {
+      "added": "2023-02-16",
       "category": "Utilities",
       "line": 947,
       "name": "Amaze File Utilities",
@@ -8426,6 +9008,7 @@
       ]
     },
     {
+      "added": "2023-11-17",
       "category": "Utilities",
       "line": 948,
       "name": "AVNC",
@@ -8440,6 +9023,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Utilities",
       "line": 949,
       "name": "BendyStraw",
@@ -8454,6 +9038,7 @@
       ]
     },
     {
+      "added": "2024-02-18",
       "category": "Utilities",
       "line": 950,
       "name": "BetterCounter",
@@ -8468,6 +9053,7 @@
       ]
     },
     {
+      "added": "2022-05-21",
       "category": "Utilities",
       "line": 951,
       "name": "Cams",
@@ -8482,6 +9068,7 @@
       ]
     },
     {
+      "added": "2023-11-17",
       "category": "Utilities",
       "line": 952,
       "name": "ConnectBot",
@@ -8496,6 +9083,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "Utilities",
       "line": 953,
       "name": "Converter NOW",
@@ -8510,6 +9098,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Utilities",
       "line": 954,
       "name": "CSV Editor",
@@ -8524,6 +9113,7 @@
       ]
     },
     {
+      "added": "2023-08-25",
       "category": "Utilities",
       "line": 955,
       "name": "Data Monitor",
@@ -8538,6 +9128,7 @@
       ]
     },
     {
+      "added": "2022-04-26",
       "category": "Utilities",
       "line": 956,
       "name": "DeadHash",
@@ -8557,6 +9148,7 @@
       ]
     },
     {
+      "added": "2025-11-19",
       "category": "Utilities",
       "line": 957,
       "name": "droidVNC-NG",
@@ -8571,6 +9163,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Utilities",
       "line": 958,
       "name": "EtchDroid",
@@ -8585,6 +9178,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Utilities",
       "line": 959,
       "name": "Granular Volume: Quiet Dial",
@@ -8593,6 +9187,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-05-01",
       "category": "Utilities",
       "line": 960,
       "name": "HexViewer",
@@ -8607,6 +9202,7 @@
       ]
     },
     {
+      "added": "2021-07-19",
       "category": "Utilities",
       "line": 961,
       "name": "InviZible Pro",
@@ -8621,6 +9217,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Utilities",
       "line": 962,
       "name": "Json List",
@@ -8635,6 +9232,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Utilities",
       "line": 963,
       "name": "Keep Alive",
@@ -8649,6 +9247,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Utilities",
       "line": 964,
       "name": "Key Mapper",
@@ -8663,6 +9262,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Utilities",
       "line": 965,
       "name": "KeyStoreViewer",
@@ -8677,6 +9277,7 @@
       ]
     },
     {
+      "added": "2024-12-11",
       "category": "Utilities",
       "line": 966,
       "name": "Linkora",
@@ -8691,6 +9292,7 @@
       ]
     },
     {
+      "added": "2026-01-18",
       "category": "Utilities",
       "line": 967,
       "name": "Middor",
@@ -8710,6 +9312,7 @@
       ]
     },
     {
+      "added": "2024-06-20",
       "category": "Utilities",
       "line": 968,
       "name": "NFCGate",
@@ -8729,6 +9332,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Utilities",
       "line": 969,
       "name": "OCR",
@@ -8743,6 +9347,7 @@
       ]
     },
     {
+      "added": "2026-01-09",
       "category": "Utilities",
       "line": 970,
       "name": "Omni",
@@ -8757,6 +9362,7 @@
       ]
     },
     {
+      "added": "2022-07-25",
       "category": "Utilities",
       "line": 971,
       "name": "OONI Probe",
@@ -8771,6 +9377,7 @@
       ]
     },
     {
+      "added": "2023-05-24",
       "category": "Utilities",
       "line": 972,
       "name": "Orgro",
@@ -8785,6 +9392,7 @@
       ]
     },
     {
+      "added": "2025-09-19",
       "category": "Utilities",
       "line": 973,
       "name": "PlugBrain",
@@ -8799,6 +9407,7 @@
       ]
     },
     {
+      "added": "2024-10-06",
       "category": "Utilities",
       "line": 974,
       "name": "Screen Time",
@@ -8818,6 +9427,7 @@
       ]
     },
     {
+      "added": "2024-08-16",
       "category": "Utilities",
       "line": 975,
       "name": "SD Maid 2/SE",
@@ -8837,6 +9447,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Utilities",
       "line": 976,
       "name": "Smart Edge",
@@ -8851,6 +9462,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Utilities",
       "line": 977,
       "name": "Smart Island",
@@ -8859,6 +9471,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-05-01",
       "category": "Utilities",
       "line": 978,
       "name": "SMS Import / Export",
@@ -8873,6 +9486,7 @@
       ]
     },
     {
+      "added": "2023-08-30",
       "category": "Utilities",
       "line": 979,
       "name": "Track & Graph",
@@ -8887,6 +9501,7 @@
       ]
     },
     {
+      "added": "2023-02-08",
       "category": "Utilities",
       "line": 980,
       "name": "TTS Util",
@@ -8901,6 +9516,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Utilities",
       "line": 981,
       "name": "USB Descriptor Explorer",
@@ -8915,6 +9531,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Utilities",
       "line": 982,
       "name": "Voice Notify",
@@ -8929,6 +9546,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Utilities",
       "line": 983,
       "name": "VolumeScroll",
@@ -8943,6 +9561,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Video Editor",
       "line": 987,
       "name": "LibreCuts",
@@ -8957,6 +9576,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Video Editor",
       "line": 988,
       "name": "Miniter",
@@ -8971,6 +9591,7 @@
       ]
     },
     {
+      "added": "2024-04-11",
       "category": "Video Editor",
       "line": 989,
       "name": "Open Video Editor",
@@ -8985,6 +9606,7 @@
       ]
     },
     {
+      "added": "2021-01-11",
       "category": "Video Player",
       "line": 993,
       "name": "Fermata Media Player",
@@ -8993,6 +9615,7 @@
       "storeLinks": []
     },
     {
+      "added": "2021-01-09",
       "category": "Video Player",
       "line": 994,
       "name": "Just (Video) Player",
@@ -9007,6 +9630,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Video Player",
       "line": 995,
       "name": "Kodi",
@@ -9021,6 +9645,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Video Player",
       "line": 996,
       "name": "Kore",
@@ -9035,6 +9660,7 @@
       ]
     },
     {
+      "added": "2020-05-18",
       "category": "Video Player",
       "line": 997,
       "name": "mpv for Android",
@@ -9049,6 +9675,7 @@
       ]
     },
     {
+      "added": "2026-02-02",
       "category": "Video Player",
       "line": 998,
       "name": "mpvExtended",
@@ -9063,6 +9690,7 @@
       ]
     },
     {
+      "added": "2024-04-19",
       "category": "Video Player",
       "line": 999,
       "name": "Next Player",
@@ -9082,6 +9710,7 @@
       ]
     },
     {
+      "added": "2021-01-09",
       "category": "Video Player",
       "line": 1000,
       "name": "Nova Video Player",
@@ -9096,6 +9725,7 @@
       ]
     },
     {
+      "added": "2019-04-01",
       "category": "Video Player",
       "line": 1001,
       "name": "VLC",
@@ -9110,6 +9740,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1005,
       "name": "Calyx VPN",
@@ -9124,6 +9755,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1006,
       "name": "IVPN",
@@ -9138,6 +9770,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "VPN",
       "line": 1007,
       "name": "L\u00d7Box",
@@ -9152,6 +9785,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1008,
       "name": "Mullvad",
@@ -9166,6 +9800,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "VPN",
       "line": 1009,
       "name": "Mysterium VPN",
@@ -9180,6 +9815,7 @@
       ]
     },
     {
+      "added": "2025-03-09",
       "category": "VPN",
       "line": 1010,
       "name": "NymVPN",
@@ -9194,6 +9830,7 @@
       ]
     },
     {
+      "added": "2024-10-07",
       "category": "VPN",
       "line": 1011,
       "name": "Orbot",
@@ -9202,6 +9839,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1012,
       "name": "ProtonVPN",
@@ -9216,6 +9854,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1013,
       "name": "Riseup VPN",
@@ -9230,6 +9869,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1014,
       "name": "Tailscale",
@@ -9244,6 +9884,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "VPN",
       "line": 1015,
       "name": "UpVPN",
@@ -9252,6 +9893,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-11-12",
       "category": "VPN",
       "line": 1016,
       "name": "WG Tunnel",
@@ -9266,6 +9908,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "VPN",
       "line": 1017,
       "name": "WireGuard",
@@ -9274,6 +9917,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-02-14",
       "category": "Wallpapers",
       "line": 1021,
       "name": "Dark Mode Live Wallpaper",
@@ -9288,6 +9932,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Wallpapers",
       "line": 1022,
       "name": "Doodle",
@@ -9302,6 +9947,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Wallpapers",
       "line": 1023,
       "name": "GIF Live Wallpaper",
@@ -9316,6 +9962,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Wallpapers",
       "line": 1024,
       "name": "Materials Live Wallpaper",
@@ -9330,6 +9977,7 @@
       ]
     },
     {
+      "added": "2022-08-02",
       "category": "Wallpapers",
       "line": 1025,
       "name": "Palette-Cycle",
@@ -9344,6 +9992,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Wallpapers",
       "line": 1026,
       "name": "Paperize",
@@ -9358,6 +10007,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Wallpapers",
       "line": 1027,
       "name": "Peristyle",
@@ -9377,6 +10027,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Wallpapers",
       "line": 1028,
       "name": "Slideshow Wallpaper",
@@ -9391,6 +10042,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Wallpapers",
       "line": 1029,
       "name": "Wall You",
@@ -9410,6 +10062,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Wallpapers",
       "line": 1030,
       "name": "WallFlow",
@@ -9429,6 +10082,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Wallpapers",
       "line": 1031,
       "name": "WallMan",
@@ -9443,6 +10097,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Wallpapers",
       "line": 1032,
       "name": "Wave Lines Live Wallpaper",
@@ -9457,6 +10112,7 @@
       ]
     },
     {
+      "added": "2023-05-06",
       "category": "Wallpapers",
       "line": 1033,
       "name": "Zade's Wallpaper",
@@ -9471,6 +10127,7 @@
       ]
     },
     {
+      "added": "2025-11-09",
       "category": "Weather",
       "line": 1037,
       "name": "Atmos Weather",
@@ -9485,6 +10142,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Weather",
       "line": 1038,
       "name": "Breezy Weather",
@@ -9504,6 +10162,7 @@
       ]
     },
     {
+      "added": "2024-05-05",
       "category": "Weather",
       "line": 1039,
       "name": "Bura",
@@ -9523,6 +10182,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Weather",
       "line": 1040,
       "name": "Cirrus",
@@ -9537,6 +10197,7 @@
       ]
     },
     {
+      "added": "2022-03-15",
       "category": "Weather",
       "line": 1041,
       "name": "Clima",
@@ -9551,6 +10212,7 @@
       ]
     },
     {
+      "added": "2024-06-20",
       "category": "Weather",
       "line": 1042,
       "name": "Overmorrow Weather",
@@ -9565,6 +10227,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Weather",
       "line": 1043,
       "name": "RadarWeather",
@@ -9573,6 +10236,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-07-31",
       "category": "Weather",
       "line": 1044,
       "name": "Rain",
@@ -9587,6 +10251,7 @@
       ]
     },
     {
+      "added": "2025-11-09",
       "category": "Weather",
       "line": 1045,
       "name": "Tiny Weather Forecast Germany",
@@ -9606,6 +10271,7 @@
       ]
     },
     {
+      "added": "2025-11-09",
       "category": "Weather",
       "line": 1046,
       "name": "Weather",
@@ -9620,6 +10286,7 @@
       ]
     },
     {
+      "added": "2025-02-12",
       "category": "Weather",
       "line": 1047,
       "name": "WeatherMaster",
@@ -9634,6 +10301,7 @@
       ]
     },
     {
+      "added": "2022-06-29",
       "category": "Board",
       "line": 1055,
       "name": "Chess",
@@ -9648,6 +10316,7 @@
       ]
     },
     {
+      "added": "2022-07-19",
       "category": "Board",
       "line": 1056,
       "name": "Chess Clock",
@@ -9662,6 +10331,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1057,
       "name": "DroidFish",
@@ -9676,6 +10346,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1058,
       "name": "Flang",
@@ -9690,6 +10361,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1059,
       "name": "Freebloks",
@@ -9704,6 +10376,7 @@
       ]
     },
     {
+      "added": "2023-10-12",
       "category": "Board",
       "line": 1060,
       "name": "Halma",
@@ -9718,6 +10391,7 @@
       ]
     },
     {
+      "added": "2022-09-17",
       "category": "Board",
       "line": 1061,
       "name": "Lichess",
@@ -9732,6 +10406,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1062,
       "name": "lidraughts",
@@ -9740,6 +10415,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1063,
       "name": "Mill",
@@ -9754,6 +10430,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Board",
       "line": 1064,
       "name": "Open Chaos Chess",
@@ -9768,6 +10445,7 @@
       ]
     },
     {
+      "added": "2022-07-25",
       "category": "Board",
       "line": 1065,
       "name": "Simple Chess Clock",
@@ -9782,6 +10460,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Card",
       "line": 1069,
       "name": "MTG Familiar",
@@ -9796,6 +10475,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Educational",
       "line": 1073,
       "name": "Braincup",
@@ -9810,6 +10490,7 @@
       ]
     },
     {
+      "added": "2023-12-19",
       "category": "Educational",
       "line": 1074,
       "name": "Digits",
@@ -9824,6 +10505,7 @@
       ]
     },
     {
+      "added": "2022-08-15",
       "category": "Educational",
       "line": 1075,
       "name": "Everest",
@@ -9838,6 +10520,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Educational",
       "line": 1076,
       "name": "GCompris",
@@ -9852,6 +10535,7 @@
       ]
     },
     {
+      "added": "2022-07-05",
       "category": "Educational",
       "line": 1077,
       "name": "Geoperion",
@@ -9866,6 +10550,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Educational",
       "line": 1078,
       "name": "Mental Math",
@@ -9880,6 +10565,7 @@
       ]
     },
     {
+      "added": "2022-07-19",
       "category": "Educational",
       "line": 1079,
       "name": "Quick Calculation",
@@ -9894,6 +10580,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Educational",
       "line": 1080,
       "name": "RUTMath",
@@ -9908,6 +10595,7 @@
       ]
     },
     {
+      "added": "2025-02-23",
       "category": "Educational",
       "line": 1081,
       "name": "The Powder Toy",
@@ -9916,6 +10604,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-12-19",
       "category": "Educational",
       "line": 1082,
       "name": "Tux Math",
@@ -9930,6 +10619,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Emulator",
       "line": 1086,
       "name": "Cemu",
@@ -9938,6 +10628,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-04-24",
       "category": "Emulator",
       "line": 1087,
       "name": "Dolphin",
@@ -9952,6 +10643,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Emulator",
       "line": 1088,
       "name": "Eden",
@@ -9960,6 +10652,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-04-24",
       "category": "Emulator",
       "line": 1089,
       "name": "J2ME Loader",
@@ -9974,6 +10667,7 @@
       ]
     },
     {
+      "added": "2022-04-07",
       "category": "Emulator",
       "line": 1090,
       "name": "Lemuroid",
@@ -9988,6 +10682,7 @@
       ]
     },
     {
+      "added": "2026-06-14",
       "category": "Emulator",
       "line": 1091,
       "name": "PPSSPP",
@@ -10002,6 +10697,7 @@
       ]
     },
     {
+      "added": "2022-04-24",
       "category": "Emulator",
       "line": 1092,
       "name": "RetroArch",
@@ -10016,6 +10712,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Emulator",
       "line": 1093,
       "name": "Vita3K",
@@ -10024,6 +10721,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-12-22",
       "category": "Emulator",
       "line": 1094,
       "name": "Winlator Ludashi",
@@ -10032,6 +10730,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1098,
       "name": "Apple Flinger",
@@ -10046,6 +10745,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Miscellaneous",
       "line": 1099,
       "name": "Ball2Box",
@@ -10060,6 +10760,7 @@
       ]
     },
     {
+      "added": "2025-09-14",
       "category": "Miscellaneous",
       "line": 1100,
       "name": "Breakout 71",
@@ -10074,6 +10775,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Miscellaneous",
       "line": 1101,
       "name": "Burger Party",
@@ -10088,6 +10790,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1102,
       "name": "DekaDico",
@@ -10102,6 +10805,7 @@
       ]
     },
     {
+      "added": "2022-04-06",
       "category": "Miscellaneous",
       "line": 1103,
       "name": "Destination Sol",
@@ -10116,6 +10820,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Miscellaneous",
       "line": 1104,
       "name": "Dooz",
@@ -10130,6 +10835,7 @@
       ]
     },
     {
+      "added": "2022-09-17",
       "category": "Miscellaneous",
       "line": 1105,
       "name": "Endless Sky",
@@ -10144,6 +10850,7 @@
       ]
     },
     {
+      "added": "2023-09-10",
       "category": "Miscellaneous",
       "line": 1106,
       "name": "Falling Blocks",
@@ -10158,6 +10865,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1107,
       "name": "Luanti",
@@ -10172,6 +10880,7 @@
       ]
     },
     {
+      "added": "2024-04-12",
       "category": "Miscellaneous",
       "line": 1108,
       "name": "Pocket Broomball",
@@ -10186,6 +10895,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1109,
       "name": "Quinb",
@@ -10200,6 +10910,7 @@
       ]
     },
     {
+      "added": "2025-11-12",
       "category": "Miscellaneous",
       "line": 1110,
       "name": "Space Vertex Multiplayer",
@@ -10214,6 +10925,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1111,
       "name": "WordleSolver",
@@ -10228,6 +10940,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1112,
       "name": "Xeonjia",
@@ -10242,6 +10955,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Miscellaneous",
       "line": 1113,
       "name": "Zoysii",
@@ -10256,6 +10970,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Music",
       "line": 1117,
       "name": "Beat Feet",
@@ -10270,6 +10985,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Music",
       "line": 1118,
       "name": "CDLC Player",
@@ -10284,6 +11000,7 @@
       ]
     },
     {
+      "added": "2022-02-17",
       "category": "Music",
       "line": 1119,
       "name": "PianOli",
@@ -10298,6 +11015,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Puzzle",
       "line": 1123,
       "name": "Block Puzzle Stone Wars",
@@ -10312,6 +11030,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Puzzle",
       "line": 1124,
       "name": "Flowit",
@@ -10326,6 +11045,7 @@
       ]
     },
     {
+      "added": "2025-09-24",
       "category": "Puzzle",
       "line": 1125,
       "name": "Gauguin",
@@ -10340,6 +11060,7 @@
       ]
     },
     {
+      "added": "2023-03-02",
       "category": "Puzzle",
       "line": 1126,
       "name": "LibreSudoku",
@@ -10354,6 +11075,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Puzzle",
       "line": 1127,
       "name": "Minesweeper: Antimine",
@@ -10368,6 +11090,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Puzzle",
       "line": 1128,
       "name": "Minute Maze",
@@ -10382,6 +11105,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Puzzle",
       "line": 1129,
       "name": "Open Sudoku",
@@ -10396,6 +11120,7 @@
       ]
     },
     {
+      "added": "2026-09-06",
       "category": "Puzzle",
       "line": 1130,
       "name": "Puzzle Games",
@@ -10410,6 +11135,7 @@
       ]
     },
     {
+      "added": "2026-12-22",
       "category": "Puzzle",
       "line": 1131,
       "name": "Quiet Grid",
@@ -10424,6 +11150,7 @@
       ]
     },
     {
+      "added": "2022-05-09",
       "category": "Puzzle",
       "line": 1132,
       "name": "Simon Tatham's Puzzles",
@@ -10438,6 +11165,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Puzzle",
       "line": 1133,
       "name": "Simple Sudoku Game",
@@ -10452,6 +11180,7 @@
       ]
     },
     {
+      "added": "2022-12-04",
       "category": "Puzzle",
       "line": 1134,
       "name": "Sudoku",
@@ -10466,6 +11195,7 @@
       ]
     },
     {
+      "added": "2023-07-12",
       "category": "Racing",
       "line": 1138,
       "name": "Lato",
@@ -10480,6 +11210,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Racing",
       "line": 1139,
       "name": "Pixel Wheels",
@@ -10494,6 +11225,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Racing",
       "line": 1140,
       "name": "SuperTuxKart",
@@ -10508,6 +11240,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Retro",
       "line": 1144,
       "name": "Super Retro Mega Wars",
@@ -10522,6 +11255,7 @@
       ]
     },
     {
+      "added": "2024-07-31",
       "category": "Strategy",
       "line": 1148,
       "name": "Chip Defense",
@@ -10536,6 +11270,7 @@
       ]
     },
     {
+      "added": "2022-09-11",
       "category": "Strategy",
       "line": 1149,
       "name": "Feudal Tactics",
@@ -10550,6 +11285,7 @@
       ]
     },
     {
+      "added": "2025-05-28",
       "category": "Strategy",
       "line": 1150,
       "name": "Mindustry",
@@ -10564,6 +11300,7 @@
       ]
     },
     {
+      "added": "2022-07-05",
       "category": "Strategy",
       "line": 1151,
       "name": "OpenTTD",
@@ -10578,6 +11315,7 @@
       ]
     },
     {
+      "added": "2025-08-15",
       "category": "Strategy",
       "line": 1152,
       "name": "Planes",
@@ -10592,6 +11330,7 @@
       ]
     },
     {
+      "added": "2023-09-19",
       "category": "Strategy",
       "line": 1153,
       "name": "Revengate",
@@ -10606,6 +11345,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "Strategy",
       "line": 1154,
       "name": "Shattered Pixel Dungeon",
@@ -10620,6 +11360,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Strategy",
       "line": 1155,
       "name": "UnCiv",
@@ -10634,6 +11375,7 @@
       ]
     },
     {
+      "added": "2022-05-03",
       "category": "Word",
       "line": 1159,
       "name": "CrossWords",
@@ -10648,6 +11390,7 @@
       ]
     },
     {
+      "added": "2022-08-01",
       "category": "Word",
       "line": 1160,
       "name": "Forkyz",
@@ -10662,6 +11405,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Word",
       "line": 1161,
       "name": "Gurgle",
@@ -10676,6 +11420,7 @@
       ]
     },
     {
+      "added": "2022-02-14",
       "category": "Word",
       "line": 1162,
       "name": "Lexica",
@@ -10690,6 +11435,7 @@
       ]
     },
     {
+      "added": "2026-04-16",
       "category": "Word",
       "line": 1163,
       "name": "Word Tracer",
@@ -10704,6 +11450,7 @@
       ]
     },
     {
+      "added": "2024-07-30",
       "category": "Rooting and Recovery",
       "line": 1169,
       "name": "APatch",
@@ -10718,6 +11465,7 @@
       ]
     },
     {
+      "added": "2023-11-07",
       "category": "Rooting and Recovery",
       "line": 1170,
       "name": "KernelSU",
@@ -10732,6 +11480,7 @@
       ]
     },
     {
+      "added": "2017-07-02",
       "category": "Rooting and Recovery",
       "line": 1171,
       "name": "Magisk",
@@ -10751,6 +11500,7 @@
       ]
     },
     {
+      "added": "2023-12-20",
       "category": "Rooting and Recovery",
       "line": 1172,
       "name": "OrangeFox Recovery",
@@ -10759,6 +11509,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-12-20",
       "category": "Rooting and Recovery",
       "line": 1173,
       "name": "Pitch Black Recovery Project",
@@ -10767,6 +11518,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-12-20",
       "category": "Rooting and Recovery",
       "line": 1174,
       "name": "SKYHAWK Recovery Project",
@@ -10775,6 +11527,7 @@
       "storeLinks": []
     },
     {
+      "added": "2017-07-02",
       "category": "Rooting and Recovery",
       "line": 1175,
       "name": "TWRP",
@@ -10783,6 +11536,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-08-22",
       "category": "Tools",
       "line": 1181,
       "name": "ACVTool",
@@ -10791,6 +11545,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-10-07",
       "category": "Tools",
       "line": 1182,
       "name": "APK Editor Studio",
@@ -10799,6 +11554,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-08-22",
       "category": "Tools",
       "line": 1183,
       "name": "APK2Url",
@@ -10807,6 +11563,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-10-07",
       "category": "Tools",
       "line": 1184,
       "name": "APKLab",
@@ -10815,6 +11572,7 @@
       "storeLinks": []
     },
     {
+      "added": "2022-10-07",
       "category": "Tools",
       "line": 1185,
       "name": "Apktool",
@@ -10823,6 +11581,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-08-22",
       "category": "Tools",
       "line": 1186,
       "name": "APKToolGUI",
@@ -10831,6 +11590,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-09-06",
       "category": "Tools",
       "line": 1187,
       "name": "NodeLook",
@@ -10850,6 +11610,7 @@
       ]
     },
     {
+      "added": "2025-06-30",
       "category": "Tools",
       "line": 1188,
       "name": "Shizuku",
@@ -10858,6 +11619,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-10-30",
       "category": "Tools",
       "line": 1189,
       "name": "Universal Android Debloater GUI",
@@ -10866,6 +11628,7 @@
       "storeLinks": []
     },
     {
+      "added": "2024-02-26",
       "category": "Tutorials and Guides",
       "line": 1195,
       "name": "Android App Permissions by IzzySoft",
@@ -10874,6 +11637,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-10-14",
       "category": "Tutorials and Guides",
       "line": 1196,
       "name": "Android Debloat List",
@@ -10882,6 +11646,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-03-23",
       "category": "Tutorials and Guides",
       "line": 1197,
       "name": "Open Android Projects",
@@ -10890,6 +11655,7 @@
       "storeLinks": []
     },
     {
+      "added": "2017-08-04",
       "category": "Tutorials and Guides",
       "line": 1198,
       "name": "OTA on Rooted Device",
@@ -10898,6 +11664,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-04-16",
       "category": "Getting more apps",
       "line": 1204,
       "name": "Awesome F-Droid Apps",
@@ -10906,6 +11673,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-07-02",
       "category": "Getting more apps",
       "line": 1205,
       "name": "Awesome Shizuku Apps",
@@ -10914,6 +11682,7 @@
       "storeLinks": []
     },
     {
+      "added": "2026-09-06",
       "category": "Getting more apps",
       "line": 1206,
       "name": "CellularPrivacy: Recommendations",
@@ -10922,6 +11691,7 @@
       "storeLinks": []
     },
     {
+      "added": "2017-03-20",
       "category": "Getting more apps",
       "line": 1207,
       "name": "F-Droid",
@@ -10930,6 +11700,7 @@
       "storeLinks": []
     },
     {
+      "added": "2017-04-06",
       "category": "Getting more apps",
       "line": 1208,
       "name": "Fossdroid",
@@ -10938,6 +11709,7 @@
       "storeLinks": []
     },
     {
+      "added": "2019-11-12",
       "category": "Getting more apps",
       "line": 1209,
       "name": "Guardian Project",
@@ -10946,6 +11718,7 @@
       "storeLinks": []
     },
     {
+      "added": "2023-08-20",
       "category": "Getting more apps",
       "line": 1210,
       "name": "IzzyOnDroid F-Droid Repository",
@@ -10954,6 +11727,7 @@
       "storeLinks": []
     },
     {
+      "added": "2019-01-18",
       "category": "Getting more apps",
       "line": 1211,
       "name": "List of free and open-source Android applications",
@@ -10962,6 +11736,7 @@
       "storeLinks": []
     },
     {
+      "added": "2025-02-21",
       "category": "Getting more apps",
       "line": 1212,
       "name": "OpenApk",

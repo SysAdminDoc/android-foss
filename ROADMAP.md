@@ -8,13 +8,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
 
 ### P3
 
-- [ ] P3 — Add a "recently added" view and feed
-  Why: returning visitors can't see what's new.
-  Evidence: fiedri's "Recently Added" page; OpenAPK and Fossdroid's "new" sections
-  Touches: `catalog_export.py`, `catalog.json`, `assets/app.js`, new `feed.xml`
-  Acceptance: each entry has the date it joined the list taken from git history, a sort uses it, and the Atom feed validates.
-  Complexity: M
-
 - [ ] P3 — Find apps by the proprietary app they replace
   Why: people ask for "an alternative to X" more than for a category.
   Evidence: r/fossdroid LibreFind thread (328 points); AlternativeTo; fiedri's "Alternatives to Google" page

@@ -16,8 +16,9 @@ Browse 775 free and open-source Android apps without wading through a wall of li
 
 * Search the full catalog by app name, package ID, category, or source host.
 * Jump straight to source code and cataloged F-Droid or IzzyOnDroid packages.
-* Filter published anti-feature, permission, update, and reproducible-build metadata.
+* Filter by license, Android version, anti-features, permissions, update age, and reproducible builds.
 * Sort by signal coverage, source activity, popularity, name, or category.
+* See what's new with the "Recently added" sort, or follow the [Atom feed](https://sysadmindoc.github.io/android-foss/feed.xml).
 
 ## How to read the catalog
 
@@ -1238,8 +1239,9 @@ changed entries for absolute source URLs, local trust metadata, blocked anti-fea
 license/update evidence, and live source-health signals.
 
 Run `python catalog_export.py` after any README or trust data change. It writes
-`catalog.json`, which the search page loads, and `catalog.html`, the full list that
-works without JavaScript.
+`catalog.json`, which the search page loads, `catalog.html`, the full list that works
+without JavaScript, and `feed.xml`, the Atom feed of new apps. Each app keeps the date
+it joined the list, and a new one gets it from the git history or from today's date.
 
 Run `python identity_check.py` to report duplicate names, duplicate source URLs,
 duplicate package IDs, and likely fork variants for maintainer review.

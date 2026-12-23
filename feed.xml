@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://sysadmindoc.github.io/android-foss/</id>
+  <title>New apps in Android FOSS</title>
+  <updated>2026-12-22T00:00:37Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://sysadmindoc.github.io/android-foss/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?sort=added" />
+  <author>
+    <name>Android FOSS</name>
+  </author>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Manga%20Translator</id>
+    <title>Manga Translator</title>
+    <updated>2026-12-22T00:00:37Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Manga%20Translator" />
+    <link rel="related" href="https://github.com/jedzqer/manga-translator-android" title="Source code" />
+    <category term="Anime &amp; Manga" />
+    <summary>Listed under Anime &amp; Manga.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.akylas.enforcedoze</id>
+    <title>Enforcedoze</title>
+    <updated>2026-12-22T00:00:36Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.akylas.enforcedoze" />
+    <link rel="related" href="https://github.com/Akylas/EnforceDoze" title="Source code" />
+    <category term="Battery" />
+    <summary>Enable Doze mode immediately after screen off and turn off motion sensing</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Titanium%20Browser</id>
+    <title>Titanium Browser</title>
+    <updated>2026-12-22T00:00:35Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Titanium%20Browser" />
+    <link rel="related" href="https://github.com/jqssun/android-titanium-browser" title="Source code" />
+    <category term="Browser" />
+    <summary>Listed under Browser.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=CallShield</id>
+    <title>CallShield</title>
+    <updated>2026-12-22T00:00:34Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=CallShield" />
+    <link rel="related" href="https://github.com/SysAdminDoc/CallShield" title="Source code" />
+    <category term="Call Blocker &amp; Spam Filter" />
+    <summary>Listed under Call Blocker &amp; Spam Filter.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=AdventureLog%20Client</id>
+    <title>AdventureLog Client</title>
+    <updated>2026-12-22T00:00:33Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=AdventureLog%20Client" />
+    <link rel="related" href="https://github.com/DesarrolloAntonio/AdventureLog-Client" title="Source code" />
+    <category term="Diary" />
+    <summary>Listed under Diary.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.novadial.phone</id>
+    <title>NovaDial</title>
+    <updated>2026-12-22T00:00:32Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.novadial.phone" />
+    <link rel="related" href="https://github.com/dhilipmpms/NovaDial" title="Source code" />
+    <category term="Dialer" />
+    <summary>Unlock a secure, open-source calling experience with NovaDialer</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=org.fossify.documents</id>
+    <title>Fossify Documents</title>
+    <updated>2026-12-22T00:00:31Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=org.fossify.documents" />
+    <link rel="related" href="https://github.com/FossifyOrg/Documents" title="Source code" />
+    <category term="Document &amp; PDF Viewer" />
+    <summary>Read PDF, DOCX, text, Markdown, CSV and HTML files privately and offline.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=io.theficos.quire</id>
+    <title>Quinio</title>
+    <updated>2026-12-22T00:00:30Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=io.theficos.quire" />
+    <link rel="related" href="https://github.com/vitofico/quinio" title="Source code" />
+    <category term="Document &amp; PDF Viewer" />
+    <summary>Offline EPUB reader with OPDS catalogs and optional self-hosted sync.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Gabi</id>
+    <title>Gabi</title>
+    <updated>2026-12-22T00:00:29Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Gabi" />
+    <link rel="related" href="https://github.com/Hotaro26/gabi" title="Source code" />
+    <category term="Downloader &amp; Manager" />
+    <summary>Listed under Downloader &amp; Manager.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=org.astermail.android</id>
+    <title>Aster Mail</title>
+    <updated>2026-12-22T00:00:28Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=org.astermail.android" />
+    <link rel="related" href="https://github.com/Aster-Privacy/Aster-Android" title="Source code" />
+    <category term="Email Clients" />
+    <summary>Private email app with end-to-end encryption, aliases, and custom domains</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Continuum%20Explorer%20Memories</id>
+    <title>Continuum Explorer Memories</title>
+    <updated>2026-12-22T00:00:27Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Continuum%20Explorer%20Memories" />
+    <link rel="related" href="https://github.com/johakovi/Continuum-Explorer-Memories" title="Source code" />
+    <category term="File Manager" />
+    <summary>Listed under File Manager.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Clipy</id>
+    <title>Clipy</title>
+    <updated>2026-12-22T00:00:26Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Clipy" />
+    <link rel="related" href="https://github.com/JunWeiUp/Clipy" title="Source code" />
+    <category term="File Sharing" />
+    <summary>Listed under File Sharing.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.gemwallet.android</id>
+    <title>Gem Wallet</title>
+    <updated>2026-12-22T00:00:25Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.gemwallet.android" />
+    <link rel="related" href="https://github.com/gemwalletcom/wallet" title="Source code" />
+    <category term="Finance" />
+    <summary>Secure crypto wallet for 100+ blockchains: Bitcoin, USDT, ETH, Solana, and more.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Rental%20Manager</id>
+    <title>Rental Manager</title>
+    <updated>2026-12-22T00:00:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Rental%20Manager" />
+    <link rel="related" href="https://gitlab.com/wjust4435/rental_manager" title="Source code" />
+    <category term="Finance" />
+    <summary>Listed under Finance.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=dev.patrickgold.florisboard.beta</id>
+    <title>FlorisBoard (Beta)</title>
+    <updated>2026-12-22T00:00:23Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=dev.patrickgold.florisboard.beta" />
+    <link rel="related" href="https://github.com/florisboard/florisboard" title="Source code" />
+    <category term="Keyboard" />
+    <summary>Beta of FlorisBoard, the open-source keyboard which respects your privacy.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.tyraen.voicekeyboard</id>
+    <title>Voice Keyboard</title>
+    <updated>2026-12-22T00:00:22Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.tyraen.voicekeyboard" />
+    <link rel="related" href="https://github.com/rustemar/voice-keyboard" title="Source code" />
+    <category term="Keyboard" />
+    <summary>Speech-to-text keyboard that uses your own Whisper API key</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.wasimaster.wmkeyboard</id>
+    <title>WM Keyboard</title>
+    <updated>2026-12-22T00:00:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.wasimaster.wmkeyboard" />
+    <link rel="related" href="https://github.com/wasi-master/wmkeyboard" title="Source code" />
+    <category term="Keyboard" />
+    <summary>A private, offline keyboard: 955 languages, smart typing, themes, and tools.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.b44t.messenger</id>
+    <title>Delta Chat</title>
+    <updated>2026-12-22T00:00:20Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.b44t.messenger" />
+    <link rel="related" href="https://github.com/deltachat/deltachat-android" title="Source code" />
+    <category term="Messaging" />
+    <summary>Decentralized private messenger with chat-shared tools and games.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Hortay</id>
+    <title>Hortay</title>
+    <updated>2026-12-22T00:00:19Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Hortay" />
+    <link rel="related" href="https://github.com/LyoSU/hortay-android" title="Source code" />
+    <category term="Messaging" />
+    <summary>Listed under Messaging.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=io.github.rumcajs.offlinewebsearch</id>
+    <title>Offline Web Search</title>
+    <updated>2026-12-22T00:00:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=io.github.rumcajs.offlinewebsearch" />
+    <link rel="related" href="https://github.com/rumca-js/OfflineWebSearch" title="Source code" />
+    <category term="Miscellaneous" />
+    <summary>Search curated websites, blogs, and RSS feeds completely offline and privately.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.unicornsonlsd.finamp</id>
+    <title>Finamp</title>
+    <updated>2026-12-22T00:00:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.unicornsonlsd.finamp" />
+    <link rel="related" href="https://github.com/finamp-app/finamp" title="Source code" />
+    <category term="Music &amp; Radio Streaming Player" />
+    <summary>An open source music player made for Jellyfin</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.luc4n3x.levyra</id>
+    <title>Levyra</title>
+    <updated>2026-12-22T00:00:16Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.luc4n3x.levyra" />
+    <link rel="related" href="https://github.com/LUC4N3X/Levyra-deepsound" title="Source code" />
+    <category term="Music &amp; Radio Streaming Player" />
+    <summary>Native music streaming, playback, lyrics, downloads, and private insights</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=me.mudkip.moememos</id>
+    <title>Moe Memos</title>
+    <updated>2026-12-22T00:00:15Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=me.mudkip.moememos" />
+    <link rel="related" href="https://github.com/mudkipme/MoeMemosAndroid" title="Source code" />
+    <category term="Notes" />
+    <summary>An app to help you capture thoughts &amp; ideas</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.aipos.aipospm</id>
+    <title>AIPOS Password Manager</title>
+    <updated>2026-12-22T00:00:14Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.aipos.aipospm" />
+    <link rel="related" href="https://github.com/gininaba/AIPOSPasswordManager" title="Source code" />
+    <category term="Password &amp; Authentication" />
+    <summary>100% offline Android password, passkey, API key &amp; 2FA manager with Autofill.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.rtneg.kyuubimask</id>
+    <title>KyuubiMask</title>
+    <updated>2026-12-22T00:00:13Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.rtneg.kyuubimask" />
+    <link rel="related" href="https://github.com/soraiyu/KyuubiMask" title="Source code" />
+    <category term="Privacy &amp; Security" />
+    <summary>Notification masking that keeps messages private from everyday prying eyes</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=dev.astraedus.nudge</id>
+    <title>Nudge</title>
+    <updated>2026-12-22T00:00:12Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=dev.astraedus.nudge" />
+    <link rel="related" href="https://github.com/astraedus/nudge" title="Source code" />
+    <category term="Productivity" />
+    <summary>Privacy-first app blocker with breathing exercises and delay-to-open</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Mizan</id>
+    <title>Mizan</title>
+    <updated>2026-12-22T00:00:11Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Mizan" />
+    <link rel="related" href="https://github.com/Hotaro26/mizan" title="Source code" />
+    <category term="Religion" />
+    <summary>Listed under Religion.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=app.clearsms</id>
+    <title>Clear SMS</title>
+    <updated>2026-12-22T00:00:10Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=app.clearsms" />
+    <link rel="related" href="https://github.com/itsluminous/ClearSMS" title="Source code" />
+    <category term="SMS" />
+    <summary>Privacy-first SMS app with smart inbox, finance dashboard and bill reminders</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.anindra.messages</id>
+    <title>Messages</title>
+    <updated>2026-12-22T00:00:09Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.anindra.messages" />
+    <link rel="related" href="https://github.com/an1ndra/Messages" title="Source code" />
+    <category term="SMS" />
+    <summary>Simple, private SMS messaging. Offline-first, no ads, no tracking.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.health.openscale</id>
+    <title>openScale</title>
+    <updated>2026-12-22T00:00:08Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.health.openscale" />
+    <link rel="related" href="https://github.com/oliexdev/openScale" title="Source code" />
+    <category term="Sports &amp; Health" />
+    <summary>Weight and body metrics tracker, with support for Bluetooth scales</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=io.silentsuite.android</id>
+    <title>SilentSuite</title>
+    <updated>2026-12-22T00:00:07Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=io.silentsuite.android" />
+    <link rel="related" href="https://github.com/silentsuite-io/silentsuite" title="Source code" />
+    <category term="Synchronisation" />
+    <summary>End-to-end encrypted sync for calendar, contacts, and tasks</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=app.pwhs.universalinstaller</id>
+    <title>Universal Installer</title>
+    <updated>2026-12-22T00:00:06Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=app.pwhs.universalinstaller" />
+    <link rel="related" href="https://github.com/pass-with-high-score/universal-installer" title="Source code" />
+    <category term="System" />
+    <summary>APK/XAPK installer with silent installs via Shizuku, Root or Dhizuku.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.sakusaku3939.datranslator</id>
+    <title>DA Translator</title>
+    <updated>2026-12-22T00:00:05Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.sakusaku3939.datranslator" />
+    <link rel="related" href="https://github.com/sakusaku3939/DA-Translator" title="Source code" />
+    <category term="Translation" />
+    <summary>Unofficial Android App for DeepL Translator</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Lightweight-SRT</id>
+    <title>Lightweight-SRT</title>
+    <updated>2026-12-22T00:00:04Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Lightweight-SRT" />
+    <link rel="related" href="https://github.com/gfddmw/Lightweight-SRT" title="Source code" />
+    <category term="Translation" />
+    <summary>Listed under Translation.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Smart%20Island</id>
+    <title>Smart Island</title>
+    <updated>2026-12-22T00:00:03Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Smart%20Island" />
+    <link rel="related" href="https://github.com/agupta07505/SmartIsland" title="Source code" />
+    <category term="Utilities" />
+    <summary>Listed under Utilities.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.leadaxe.lxbox</id>
+    <title>L×Box</title>
+    <updated>2026-12-22T00:00:02Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.leadaxe.lxbox" />
+    <link rel="related" href="https://github.com/Leadaxe/LxBox" title="Source code" />
+    <category term="VPN" />
+    <summary>VPN client: 12+ protocols, subscriptions, app routing, balancing, traffic stats</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Winlator%20Ludashi</id>
+    <title>Winlator Ludashi</title>
+    <updated>2026-12-22T00:00:01Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Winlator%20Ludashi" />
+    <link rel="related" href="https://github.com/StevenMXZ/Winlator-Ludashi" title="Source code" />
+    <category term="Emulator" />
+    <summary>Listed under Emulator.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.quietgrid.app</id>
+    <title>Quiet Grid</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.quietgrid.app" />
+    <link rel="related" href="https://github.com/lendl/quiet-grid" title="Source code" />
+    <category term="Puzzle" />
+    <summary>Sudoku, Nonogram, Minesweeper, Word Search &amp; more. Calm puzzles, fully offline.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Git%20Store</id>
+    <title>Git Store</title>
+    <updated>2026-09-06T00:00:26Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Git%20Store" />
+    <link rel="related" href="https://github.com/Darkmintis/GitStore" title="Source code" />
+    <category term="App Store" />
+    <summary>Listed under App Store.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=org.onekash.kashcal</id>
+    <title>KashCal</title>
+    <updated>2026-09-06T00:00:25Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=org.onekash.kashcal" />
+    <link rel="related" href="https://github.com/KashCal/KashCal" title="Source code" />
+    <category term="Calendar" />
+    <summary>Family on iCloud, work on Google, you on CalDAV? KashCal takes everyone's side.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=FluxDown</id>
+    <title>FluxDown</title>
+    <updated>2026-09-06T00:00:24Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=FluxDown" />
+    <link rel="related" href="https://github.com/zerx-lab/FluxDown" title="Source code" />
+    <category term="Downloader &amp; Manager" />
+    <summary>Listed under Downloader &amp; Manager.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=app.sterna</id>
+    <title>Sterna Mail</title>
+    <updated>2026-09-06T00:00:23Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=app.sterna" />
+    <link rel="related" href="https://codeberg.org/emon/sterna-mail" title="Source code" />
+    <category term="Email Clients" />
+    <summary>Private email client for JMAP and IMAP/SMTP. No Google services, no tracking.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=io.github.picocrypt_ng.picocrypt_ng</id>
+    <title>Picocrypt-NG</title>
+    <updated>2026-09-06T00:00:22Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=io.github.picocrypt_ng.picocrypt_ng" />
+    <link rel="related" href="https://github.com/Picocrypt-NG/Picocrypt-NG" title="Source code" />
+    <category term="File Encryption" />
+    <summary>Offline file encryption with XChaCha20 and Argon2id.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=org.distrinet.lanshield</id>
+    <title>LANShield</title>
+    <updated>2026-09-06T00:00:21Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=org.distrinet.lanshield" />
+    <link rel="related" href="https://github.com/DistriNet/LANShield" title="Source code" />
+    <category term="Firewall" />
+    <summary>Protect your LAN by managing app access to your local network.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=OpenHabitTracker</id>
+    <title>OpenHabitTracker</title>
+    <updated>2026-09-06T00:00:20Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=OpenHabitTracker" />
+    <link rel="related" href="https://github.com/Jinjinov/OpenHabitTracker" title="Source code" />
+    <category term="Habit Tracker" />
+    <summary>Listed under Habit Tracker.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=org.elnix.dragonlauncher</id>
+    <title>Dragon Launcher</title>
+    <updated>2026-09-06T00:00:19Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=org.elnix.dragonlauncher" />
+    <link rel="related" href="https://github.com/Elnix90/Dragon-Launcher" title="Source code" />
+    <category term="Launcher &amp; Desktop" />
+    <summary>Launch your apps via gesture</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.arslandaim.playtube</id>
+    <title>PlayTube</title>
+    <updated>2026-09-06T00:00:18Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.arslandaim.playtube" />
+    <link rel="related" href="https://github.com/arslandaim-hub/PlayTube" title="Source code" />
+    <category term="Media Frontends" />
+    <summary>Feature-rich YouTube client, simple fast and secure.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=Echo%20Music</id>
+    <title>Echo Music</title>
+    <updated>2026-09-06T00:00:17Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=Echo%20Music" />
+    <link rel="related" href="https://github.com/EchoMusicApp/Echo-Music" title="Source code" />
+    <category term="Music &amp; Radio Streaming Player" />
+    <summary>Listed under Music &amp; Radio Streaming Player.</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=ac.mdiq.Podcini.A</id>
+    <title>Podcini.A</title>
+    <updated>2026-09-06T00:00:16Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=ac.mdiq.Podcini.A" />
+    <link rel="related" href="https://github.com/XilinJia/Podcini.A" title="Source code" />
+    <category term="Podcast &amp; Audio Book Player" />
+    <summary>Your premier podcast/media instrument, now extensible, capable of YouTubing</summary>
+  </entry>
+  <entry>
+    <id>https://sysadmindoc.github.io/android-foss/?q=com.roundsalmon4.appverifier</id>
+    <title>AppVerifier BG</title>
+    <updated>2026-09-06T00:00:15Z</updated>
+    <link rel="alternate" type="text/html" href="https://sysadmindoc.github.io/android-foss/?q=com.roundsalmon4.appverifier" />
+    <link rel="related" href="https://github.com/RoundSalmon4/AppVerifierBG" title="Source code" />
+    <category term="Privacy &amp; Security" />
+    <summary>Verify installed apps against shared signature hashes and databases.</summary>
+  </entry>
+</feed>

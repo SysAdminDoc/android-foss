@@ -4,8 +4,10 @@
 from __future__ import annotations
 
 import unittest
+import xml.etree.ElementTree as ET
 
 from catalog_export import export_catalog
+from catalog_pages import FEED_LENGTH, render_feed
 
 
 class CatalogExportTests(unittest.TestCase):
@@ -25,6 +27,28 @@ class CatalogExportTests(unittest.TestCase):
         self.assertEqual("Browser", entry["category"])
         self.assertEqual("github.com", entry["sourceHost"])
         self.assertEqual("org.example.app", entry["storeLinks"][0]["packageId"])
+
+    def test_feed_lists_the_newest_apps_with_distinct_times_and_addresses(self) -> None:
+        entries = [
+            {
+                "name": f"App {number}",
+                "category": "Tools & More",
+                "sourceUrl": f"https://github.com/example/{number}",
+                "storeLinks": [{"store": "F-Droid", "packageId": f"org.example.app{number}"}] if number % 2 else [],
+                "added": "2026-12-22" if number < 40 else "2026-09-06",
+            }
+            for number in range(80)
+        ]
+        atom = "{http://www.w3.org/2005/Atom}"
+        items = ET.fromstring(render_feed(entries, {("F-Droid", "org.example.app1"): "Counts <things>"})).findall(f"{atom}entry")
+        times = [item.findtext(f"{atom}updated") for item in items]
+
+        self.assertEqual([entry["name"] for entry in entries[:FEED_LENGTH]], [item.findtext(f"{atom}title") for item in items])
+        self.assertEqual(sorted(set(times), reverse=True), times)
+        self.assertEqual(("2026-12-22T00:00:39Z", "2026-09-06T00:00:39Z"), (times[0], times[40]))
+        self.assertTrue(items[0].findtext(f"{atom}id").endswith("?q=App%200"))
+        self.assertTrue(items[1].findtext(f"{atom}id").endswith("?q=org.example.app1"))
+        self.assertEqual("Counts <things>", items[1].findtext(f"{atom}summary"))
 
 
 if __name__ == "__main__":

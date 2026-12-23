@@ -44,6 +44,8 @@
 - Searching no longer fills the browser's offline storage with a copy of the page for every search. The page still opens offline from any search address.
 - The page now has a content security policy, so the browser refuses scripts, images and connections from anywhere else.
 - "Read the full catalog" opens a proper page with every app by category, its summary and its links. It works without JavaScript too. The link used to open raw Markdown.
+- Every app now has the date it joined the list, going back to 2017. Sort by "Recently added" to see what's new.
+- Added an Atom feed with the 50 newest apps.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 
