@@ -166,6 +166,23 @@ class LoadingTests(PageTest):
         self.assertEqual(len(CATALOG), self.count())
         self.assertTrue(self.names())
 
+    def test_values_of_the_wrong_kind_only_cost_their_own_app(self) -> None:
+        source = {"name": "Odd", "category": "Tools", "sourceHost": "example.test", "sourceUrl": "https://example.test/odd", "storeLinks": []}
+        store = {"store": "F-Droid", "packageId": "org.odd", "url": "https://example.test"}
+        odd = [
+            {key: value for key, value in source.items() if key != "category"},
+            {**source, "storeLinks": {}}, {**source, "storeLinks": [None]}, {**source, "replaces": "WhatsApp"},
+        ]
+        readable = {**source, "name": "Readable", "storeLinks": [store]}
+        self.serve("catalog.json", {"entries": [*odd, readable, *CATALOG]})
+        package = {**store, "sensitivePermissions": [7], "permissionCount": 1}
+        self.serve("catalog-trust.json", {"generatedAt": "soon", "entries": {"Odd": {"packages": [package]}, **TRUST}})
+        self.serve("catalog-popularity.json", {"sources": {source["sourceUrl"]: {"latestReleaseDate": 20260101}}})
+        self.open("?sort=updated")
+        self.assertEqual(len(CATALOG) + 1, self.count())
+        self.search("Readable")
+        expect(self.page.locator('.catalog-card[data-name="Readable"]')).to_contain_text("1 less common one")
+
     def test_blocked_storage_still_loads_and_changes_theme(self) -> None:
         self.page.add_init_script(BLOCK_STORAGE)
         self.open()
@@ -207,12 +224,24 @@ class OfflineTests(PageTest):
         for number in range(10):
             self.open(f"?q=search{number}")
         self.open("index.html?q=signal")
-        pages = [name for name in self.cached_addresses() if "?" in name or "." not in name or name.startswith("index.html")]
-        self.assertEqual([""], pages)
+        pages = [name for name in self.cached_addresses() if not name.startswith("assets/") and ".json" not in name]
+        self.assertEqual(["", "catalog.html"], sorted(pages))
 
         self.context.set_offline(True)
         self.open("?q=tailscale")
         self.assertIn("Tailscale", self.names())
+
+    def test_offline_page_never_gets_a_script_made_for_another_version(self) -> None:
+        self.context.set_offline(True)
+        self.page.goto(site + "catalog.html")
+        self.assertTrue(self.page.evaluate("document.styleSheets[0].cssRules.length"))
+        self.open()
+        self.assertEqual(len(CATALOG), self.count())
+
+        answers = "address => fetch(address).then(() => true, () => false)"
+        address = self.page.locator("link[rel=stylesheet]").get_attribute("href")
+        self.assertTrue(self.page.evaluate(answers, address))
+        self.assertFalse(self.page.evaluate(answers, address.partition("?")[0] + "?v=newer"))
 
     def test_copies_stored_by_the_released_version_are_cleared(self) -> None:
         self.page.evaluate("""async () => {
@@ -465,6 +494,18 @@ class CardTests(PageTest):
                 details.locator("summary").click()
                 expect(details.locator("p", has_text="Sensitive:")).to_contain_text(label)
 
+    def test_no_technical_permission_names_reach_the_cards(self) -> None:
+        for language in ("en", "es"):
+            self.open(f"?lang={language}")
+            shown = self.page.evaluate("""() => {
+                const { state, applyFilters } = window.__androidFossCatalog;
+                state.visibleLimit = state.items.length;
+                applyFilters({ resetLimit: false });
+                return [...document.querySelectorAll('.signal-details p')].map(line => line.textContent);
+            }""")
+            self.assertGreater(len(shown), len(CATALOG) // 2)
+            self.assertEqual([], [line for line in shown if re.search(r"[A-Z]+_[A-Z]|undefined", line)])
+
     def test_reproducible_badge_opens_the_evidence(self) -> None:
         [entry, *_] = [entry for entry in CATALOG if any(item["reproducible"] for item in packages_of(entry))]
         [package, *_] = [item["packageId"] for item in packages_of(entry) if item["reproducible"]]
@@ -526,8 +567,8 @@ class LanguageTests(PageTest):
         names = self.text("() => ({ en: window.androidFossText.en, es: window.androidFossText.es })")
         self.assertEqual({entry["category"] for entry in CATALOG}, set(names["es"]["categories"]))
         asked = Counter(name.rsplit(".", 1)[1] for item in PACKAGES.values() for name in set(item["otherPermissions"]))
-        common = {name for name, apps in asked.items() if apps >= 12 and not name.startswith("FOREGROUND_SERVICE_")}
-        permissions = {name.removeprefix("android.permission.") for name in SENSITIVE_PERMISSIONS} | common
+        common = {name for name, apps in asked.items() if apps >= 4 and not name.startswith("FOREGROUND_SERVICE_")}
+        permissions = {name.rsplit(".", 1)[1] for name in SENSITIVE_PERMISSIONS} | common
         flags = {name for item in PACKAGES.values() for name in item["antiFeatures"]}
         for language in ("en", "es"):
             self.assertLessEqual(permissions, set(names[language]["permissions"]))

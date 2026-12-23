@@ -1,12 +1,8 @@
-// Changing this name clears everything the previous worker stored.
-const CACHE_NAME = 'android-foss-v0.0.16-2';
+// Changing this name clears everything the previous worker stored, old script versions included.
+const CACHE_NAME = 'android-foss-v0.0.16-3';
 const HOME = new URL('./', self.location).href;
 const CORE_ASSETS = [
 	'./',
-	'assets/styles.css',
-	'assets/i18n.js',
-	'assets/app.js',
-	'assets/saved-theme.js',
 	'assets/brand/android-foss-mark-126.png',
 	'assets/icons/favicon-32.png',
 	'assets/icons/apple-touch-icon.png',
@@ -18,12 +14,22 @@ const CORE_ASSETS = [
 	'catalog.html',
 ];
 
-// Searches and script versions live in the query string, so every address of a file shares one cached copy.
+// Every search shares one cached copy of the page. Scripts and styles keep their version, so a page never gets one that
+// was made for another version of it.
 function cacheKey(request) {
 	const url = new URL(request.url);
-	url.search = '';
+	if (!url.pathname.includes('/assets/')) url.search = '';
 	url.pathname = url.pathname.replace(/\/index\.html$/, '/');
 	return url.href;
+}
+
+// The pages say which version of each script and style they need.
+async function storeCoreAssets() {
+	const cache = await caches.open(CACHE_NAME);
+	const store = paths => cache.addAll(paths.map(path => new Request(path, { cache: 'reload' })));
+	await store(CORE_ASSETS);
+	const pages = await Promise.all(['./', 'catalog.html'].map(async path => (await cache.match(path)).text()));
+	await store([...new Set(pages.join().match(/assets\/[\w/-]+\.(?:js|css)\?v=\w+/g))]);
 }
 
 async function networkFirst(request) {
@@ -44,7 +50,7 @@ async function networkFirst(request) {
 }
 
 self.addEventListener('install', event => {
-	event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_ASSETS.map(path => new Request(path, { cache: 'reload' })))));
+	event.waitUntil(storeCoreAssets());
 	self.skipWaiting();
 });
 
