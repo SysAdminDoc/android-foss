@@ -1224,35 +1224,40 @@ markup, F-Droid and IzzyOnDroid package URL formats, store-link order, and dupli
 package identities with line-numbered errors.
 
 Run `python source_health.py` when reviewing maintenance health. It reports archived,
-moved, stale, missing, active, and rate-limited source URLs with README line numbers
-without editing the catalog. `bash check.sh` runs the structural catalog checker, and
+moved, replaced, stale, missing, unreachable, active, and rate-limited source URLs with
+README line numbers without editing the catalog. It uses your GitHub CLI sign-in when there
+is one, because GitHub only allows 60 checks an hour without it. `bash check.sh` runs
+the structural catalog checker, and
 `bash check_manually.sh` runs the source-health report. Run
 `python -m unittest test_source_health.py` for the offline source-health classifier
 tests.
 
 Run `python trust_metadata.py --verify-reproducible` to refresh `catalog-trust.json` from the F-Droid and
 IzzyOnDroid indexes. The browser view loads that sidecar when present and displays
-store, anti-feature, sensitive-permission, update, source-archive, and optional
+store, anti-feature, permission, update, source-archive, and optional
 reproducible-build indicators on app cards.
 
 Run `python contributor_check.py` before submitting README catalog changes. It checks
 changed entries for absolute source URLs, local trust metadata, blocked anti-features,
 license/update evidence, and live source-health signals.
 
-Run `python catalog_export.py` after any README or trust data change. It writes
-`catalog.json`, which the search page loads, `catalog.html`, the full list that works
-without JavaScript, and `feed.xml`, the Atom feed of new apps. Each app keeps the date
+Run `python catalog_export.py` after any change to the README, the trust data, or the
+page's scripts and styles. It writes `catalog.json`, which the search page loads,
+`catalog.html`, the full list that works without JavaScript, and `feed.xml`, the Atom feed
+of new apps. It also updates the script addresses in `index.html`, so browsers never mix a
+new page with an old script. Each app keeps the date
 it joined the list, and a new one gets it from the git history or from today's date.
 The replacements shown for proprietary apps come from `alternatives.json`.
 
 Run `python identity_check.py` to report duplicate names, duplicate source URLs,
 duplicate package IDs, and likely fork variants for maintainer review.
 
-Run `python popularity_metadata.py` to refresh `catalog-popularity.json`, an optional
-GitHub discovery sidecar with source stars, source update dates, and latest release
-dates. These values are advisory discovery signals, not quality or safety guarantees.
+Run `python popularity_metadata.py` to refresh `catalog-popularity.json`, an optional file
+with stars, source update dates, and latest release dates from GitHub, Codeberg and
+GitLab. These values are advisory discovery signals, not quality or safety guarantees.
 
-Run `python -m unittest` for the offline test suite. It checks the catalog tools and
-the browser's data totals, local assets, icons, version strings, manifest, and public
-copy. Run `python build_release.py` to create the versioned static-site ZIP and SHA256
+Run `python -m unittest` for the test suite, which needs no network. It checks the catalog
+tools, the site's files, and the page itself in a headless browser. The page tests need
+Playwright (`pip install playwright`, then `playwright install chromium`) and are skipped
+without it. Run `python build_release.py` to create the versioned static-site ZIP and SHA256
 file in `dist/`.

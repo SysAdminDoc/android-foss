@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Export the README catalog as catalog.json, the full list page and the feed of new apps."""
+"""Export the README catalog as catalog.json, the full list page and the feed of new apps, and update the search page's
+script addresses."""
 
 from __future__ import annotations
 
@@ -12,10 +13,11 @@ from urllib.parse import urlparse
 
 from catalog_check import README, AppEntry, parse_entries, validate_duplicate_packages
 from catalog_dates import app_identities, index_by_identity, join_dates
-from catalog_pages import render_feed, render_page
+from catalog_pages import render_feed, render_page, stamp_assets
 
 
 OUTPUT = Path("catalog.json")
+SEARCH_PAGE = Path("index.html")
 TRUST = Path("catalog-trust.json")
 ALTERNATIVES = Path("alternatives.json")
 HEADING_RE = re.compile(r"^(?P<level>#{2,3})\s+(?P<text>.+?)\s*$")
@@ -125,6 +127,7 @@ def build_files() -> dict[str, str]:
         OUTPUT.name: json.dumps(catalog, indent=2, sort_keys=True) + "\n",
         "catalog.html": render_page(catalog["entries"], summaries),
         "feed.xml": render_feed(catalog["entries"], summaries),
+        SEARCH_PAGE.name: stamp_assets(SEARCH_PAGE.read_text(encoding="utf-8")),
     }
 
 

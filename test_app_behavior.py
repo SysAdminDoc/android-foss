@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+from collections import Counter
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
@@ -12,7 +13,7 @@ from threading import Thread
 import unittest
 from urllib.parse import quote
 
-from trust_metadata import ROUTINE_PERMISSIONS, SENSITIVE_PERMISSIONS
+from trust_metadata import SENSITIVE_PERMISSIONS
 
 try:
     from playwright.sync_api import expect, sync_playwright
@@ -33,9 +34,17 @@ for (const name of ['getItem', 'setItem']) {
 """
 
 
-class QuietHandler(SimpleHTTPRequestHandler):
+class PagesHandler(SimpleHTTPRequestHandler):
+    """Lets browsers keep files for ten minutes, as GitHub Pages does, and notes what they ask for."""
+
+    asked: list[str] = []
+
+    def end_headers(self) -> None:
+        self.send_header("Cache-Control", "max-age=600")
+        super().end_headers()
+
     def log_message(self, *_: object) -> None:
-        pass
+        self.asked.append(self.path)
 
 
 def packages_of(entry: dict) -> list[dict]:
@@ -53,7 +62,7 @@ def anti_features(packages: list[dict]) -> set[str]:
 
 def setUpModule() -> None:
     global server, playwright, browser, site
-    server = ThreadingHTTPServer(("localhost", 0), partial(QuietHandler, directory=str(ROOT)))
+    server = ThreadingHTTPServer(("localhost", 0), partial(PagesHandler, directory=str(ROOT)))
     Thread(target=server.serve_forever, daemon=True).start()
     site = f"http://localhost:{server.server_port}/"
     playwright = sync_playwright().start()
@@ -84,6 +93,9 @@ class PageTest(unittest.TestCase):
     def open(self, query: str = "") -> None:
         self.page.goto(site + query)
         expect(self.page.locator("#catalog-grid")).to_have_attribute("aria-busy", "false")
+
+    def serve(self, name: str, content: object) -> None:
+        self.page.route(f"**/{name}", lambda route: route.fulfill(json=content))
 
     def block(self, name: str) -> None:
         self.page.route(f"**/{name}", lambda route: route.fulfill(status=503, body="unavailable"))
@@ -134,6 +146,26 @@ class LoadingTests(PageTest):
         expect(self.page.locator("#status")).to_be_visible()
         expect(self.page.locator("#catalog-grid")).to_be_hidden()
 
+    def test_hidden_anti_features_stay_in_the_address_without_store_details(self) -> None:
+        self.block("catalog-trust.json")
+        self.open("?exclude=Tracking")
+        self.assertEqual(site + "?exclude=Tracking", self.page.url)
+        self.assertEqual(["Hide: Tracks or reports activity"], self.chips())
+
+        self.page.unroute("**/catalog-trust.json")
+        self.page.reload()
+        expect(self.page.locator("#catalog-grid")).to_have_attribute("aria-busy", "false")
+        self.assertEqual(len(names_where(lambda _, packages: "Tracking" not in anti_features(packages))), self.count())
+
+    def test_one_odd_record_keeps_the_list(self) -> None:
+        entries = [{key: value for key, value in CATALOG[0].items() if key != "added"}, None, *CATALOG[1:]]
+        trust = {**TRUST, "Odd": None, "Odder": {"packages": [None]}}
+        self.serve("catalog.json", {"entries": entries})
+        self.serve("catalog-trust.json", {"entries": trust})
+        self.open("?sort=added")
+        self.assertEqual(len(CATALOG), self.count())
+        self.assertTrue(self.names())
+
     def test_blocked_storage_still_loads_and_changes_theme(self) -> None:
         self.page.add_init_script(BLOCK_STORAGE)
         self.open()
@@ -152,6 +184,9 @@ class OfflineTests(PageTest):
         self.blocked: list[str] = []
         self.page.expose_function("reportBlocked", lambda address: self.blocked.append(address))
         self.page.add_init_script("addEventListener('securitypolicyviolation', event => reportBlocked(event.blockedURI))")
+        self.start_worker()
+
+    def start_worker(self) -> None:
         self.open()
         self.page.evaluate("""async () => {
             await navigator.serviceWorker.ready;
@@ -178,6 +213,20 @@ class OfflineTests(PageTest):
         self.context.set_offline(True)
         self.open("?q=tailscale")
         self.assertIn("Tailscale", self.names())
+
+    def test_copies_stored_by_the_released_version_are_cleared(self) -> None:
+        self.page.evaluate("""async () => {
+            await (await caches.open('android-foss-v0.0.16')).put('?q=old', new Response('old'));
+            await (await navigator.serviceWorker.ready).unregister();
+        }""")
+        self.start_worker()
+        self.page.wait_for_timeout(200)
+        self.assertNotIn("?q=old", self.cached_addresses())
+
+    def test_scripts_are_checked_for_updates_on_every_visit(self) -> None:
+        PagesHandler.asked.clear()
+        self.open("?q=signal")
+        self.assertTrue([path for path in PagesHandler.asked if path.startswith("/assets/app.js")], PagesHandler.asked)
 
     def test_content_policy_allows_the_page_and_nothing_else(self) -> None:
         self.search("calendar")
@@ -332,6 +381,12 @@ class FilterTests(PageTest):
         self.assertEqual(len(names_where(fits)), self.count())
         self.assertLess(self.count(), len(CATALOG))
 
+        # Every version from Android 4.0 on that a card can ask for is also one you can pick.
+        needed = {item["minSdk"] for item in PACKAGES.values() if (item["minSdk"] or 0) >= 14}
+        offered = self.page.locator("#filter-android option").evaluate_all("nodes => nodes.map(node => Number(node.value))")
+        self.assertLessEqual(needed, set(offered))
+        self.assertEqual(offered[1:], sorted(offered[1:], reverse=True))
+
     def test_newest_apps_come_first_with_the_day_they_joined(self) -> None:
         self.open()
         self.page.locator("#filter-sort").select_option("added")
@@ -388,15 +443,27 @@ class CardTests(PageTest):
         expect(details.locator("p").first).to_be_visible()
         self.assertNotIn("android.permission", details.inner_text())
 
-    def test_only_routine_permissions_are_no_warning(self) -> None:
+    def test_permissions_that_are_not_sensitive_are_named_without_a_warning(self) -> None:
         [name, *_] = names_where(
-            lambda entry, packages: packages
-            and any(item["routinePermissions"] for item in packages)
-            and not any(item["sensitivePermissions"] or item["antiFeatures"] for item in packages)
+            lambda entry, packages: len(packages) == 1
+            and "android.permission.INTERNET" in packages[0]["otherPermissions"]
+            and packages[0]["permissionCount"] > len(packages[0]["otherPermissions"])
+            and not packages[0]["sensitivePermissions"] and not packages[0]["antiFeatures"]
         )
+        [package] = packages_of(next(entry for entry in CATALOG if entry["name"] == name))
         card = self.card(name)
-        expect(card.locator("summary", has_text="Routine permissions only")).to_be_visible()
+        details = card.locator(".signal-details", has_text=f"{package['permissionCount']} permissions")
+        details.locator("summary").click()
+        expect(details).to_contain_text("Internet access")
+        expect(details).to_contain_text(f"{package['permissionCount'] - len(package['otherPermissions'])} more come")
         expect(card.locator(".signal.warning")).to_have_count(0)
+
+    def test_powerful_permissions_are_a_warning(self) -> None:
+        for name, label in (("Obtainium", "Install other apps"), ("LogFox", "Read system logs"), ("De1984", "Change protected system settings")):
+            with self.subTest(app=name):
+                details = self.card(name).locator(".signal-details", has_text="sensitive permission")
+                details.locator("summary").click()
+                expect(details.locator("p", has_text="Sensitive:")).to_contain_text(label)
 
     def test_reproducible_badge_opens_the_evidence(self) -> None:
         [entry, *_] = [entry for entry in CATALOG if any(item["reproducible"] for item in packages_of(entry))]
@@ -458,10 +525,12 @@ class LanguageTests(PageTest):
     def test_every_category_permission_and_anti_feature_is_named(self) -> None:
         names = self.text("() => ({ en: window.androidFossText.en, es: window.androidFossText.es })")
         self.assertEqual({entry["category"] for entry in CATALOG}, set(names["es"]["categories"]))
-        permissions = {name.removeprefix("android.permission.") for name in SENSITIVE_PERMISSIONS | ROUTINE_PERMISSIONS}
+        asked = Counter(name.rsplit(".", 1)[1] for item in PACKAGES.values() for name in set(item["otherPermissions"]))
+        common = {name for name, apps in asked.items() if apps >= 12 and not name.startswith("FOREGROUND_SERVICE_")}
+        permissions = {name.removeprefix("android.permission.") for name in SENSITIVE_PERMISSIONS} | common
         flags = {name for item in PACKAGES.values() for name in item["antiFeatures"]}
         for language in ("en", "es"):
-            self.assertEqual(permissions, set(names[language]["permissions"]))
+            self.assertLessEqual(permissions, set(names[language]["permissions"]))
             self.assertLessEqual(flags, set(names[language]["antiFeatures"]))
 
     def test_no_english_text_is_left_on_the_spanish_page(self) -> None:

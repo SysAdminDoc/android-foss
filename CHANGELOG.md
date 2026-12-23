@@ -12,7 +12,7 @@
 - Removed OpenTune, whose source was taken down by a copyright notice, and another.im, which was replaced by a new app under a different name.
 - Removed CryptoTracker, SpotiFlyer, OpenBoard and Manyverse, which are archived or haven't been worked on in over two years.
 - Refreshed store details, stars and release dates for the whole catalog.
-- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 364, 630 and 516 apps.
+- Fixed the trust data so permissions, source archives and reproducible builds show up. The "Sensitive permissions", "Source archive" and "Reproducible verified" filters used to match nothing, and now cover 417, 630 and 516 apps.
 - Fixed seven apps that were labeled "No listed anti-features" even though their current release is flagged by F-Droid or IzzyOnDroid.
 - App cards now show the reproducible build badge next to the permission count instead of dropping it.
 - Added 38 apps from the upstream list, including Delta Chat, openScale, Finamp, Gem Wallet and CallShield, plus a new category for music and radio streaming players.
@@ -26,10 +26,13 @@
 - New entries are now checked for a repository that's at least six months old.
 - Fixed the whole app list disappearing when the store details or the star counts failed to load. The apps now stay, with a note saying what's missing.
 - Fixed the page getting stuck on "Loading" in browsers that block site storage.
+- Fixed the page breaking for a few minutes after an update, when the browser ran the new page with an old script.
 - Made the store buttons and small gray text easier to read in the light theme.
 - Screen readers now hear which app each source and store link belongs to.
 - App cards now show the store's own summary, and search looks inside it, so "shopping" finds shopping lists whatever they're called. Search also ignores accents and word order.
 - Cards name each anti-feature and list permissions in plain words, instead of only counting them. Notifications and old storage permissions no longer count as sensitive, and permissions that newer phones never grant are left out.
+- Seeing which apps you have, installing other apps, reading system logs, health data and 15 other permissions now count as sensitive too.
+- Fixed permissions and Android versions being read from a test build when the store offers an older one, as with Termux and Magisk.
 - Cards now show the license with a one-sentence explanation, and the oldest Android version the app runs on.
 - Added filters for license, your Android version, and hiding apps with a particular anti-feature.
 - Every filter option shows how many apps it leaves, and options that would leave none are turned off.

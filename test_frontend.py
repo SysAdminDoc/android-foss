@@ -72,9 +72,10 @@ class FrontendTests(unittest.TestCase):
     def test_frontend_uses_local_runtime_assets(self):
         parser = AssetParser()
         parser.feed((ROOT / "index.html").read_text(encoding="utf-8"))
-        self.assertEqual(["assets/i18n.js", "assets/app.js"], parser.scripts)
-        self.assertEqual(["assets/styles.css"], parser.stylesheets)
-        for relative_path in parser.scripts + parser.stylesheets:
+        # The version after "?v=" keeps a new page from running with an older script the browser kept.
+        paths = [address.partition("?v=")[0] for address in parser.scripts + parser.stylesheets if "?v=" in address]
+        self.assertEqual(["assets/i18n.js", "assets/app.js", "assets/styles.css"], paths)
+        for relative_path in paths:
             self.assertTrue((ROOT / relative_path).is_file(), relative_path)
 
     def test_text_colors_are_readable_in_both_themes(self):

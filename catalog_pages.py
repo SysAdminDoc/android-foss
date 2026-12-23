@@ -4,17 +4,22 @@
 from __future__ import annotations
 
 from datetime import timedelta
+from hashlib import sha256
 from html import escape
+from pathlib import Path
 import re
 from urllib.parse import quote
 import xml.etree.ElementTree as ET
 
 
+ROOT = Path(__file__).resolve().parent
 SITE = "https://sysadmindoc.github.io/android-foss/"
 # The guides in doc/ are listed by path, and GitHub renders them.
 REPOSITORY_FILES = "https://github.com/SysAdminDoc/android-foss/blob/master/"
 ATOM = "http://www.w3.org/2005/Atom"
 FEED_LENGTH = 50
+# XML can't hold these at all, not even escaped.
+NOT_XML = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
 
 PAGE = """<!doctype html>
 <html lang="en" data-theme="dark">
@@ -57,6 +62,16 @@ PAGE = """<!doctype html>
 </body>
 </html>
 """
+
+
+def stamp_assets(page: str) -> str:
+    """Add each script's and stylesheet's hash to its address. Browsers keep files for a few minutes, and without this
+    a page that just changed can run with yesterday's script."""
+    def stamp(match: re.Match[str]) -> str:
+        content = (ROOT / match["path"]).read_text(encoding="utf-8")
+        return f'{match["name"]}="{match["path"]}?v={sha256(content.encode("utf-8")).hexdigest()[:8]}"'
+
+    return re.sub(r'(?P<name>src|href)="(?P<path>assets/[\w/-]+\.(?:js|css))(?:\?v=\w+)?"', stamp, page)
 
 
 def slug(category: str) -> str:
@@ -102,7 +117,8 @@ def render_page(entries: list[dict], summaries: dict[tuple[str, str], str]) -> s
             "\t\t\t\t</ul>",
             "\t\t\t</section>",
         ]))
-    return PAGE.format(site=SITE, count=len(entries), contents="\n".join(contents), sections="\n".join(sections))
+    page = PAGE.format(site=SITE, count=len(entries), contents="\n".join(contents), sections="\n".join(sections))
+    return stamp_assets(page)
 
 
 def card_address(entry: dict) -> str:
@@ -149,5 +165,5 @@ def render_feed(entries: list[dict], summaries: dict[tuple[str, str], str]) -> s
         add(item, "category", term=entry["category"])
         add(item, "summary", store_summary(entry, summaries) or f"Listed under {entry['category']}.")
     ET.indent(feed)
-    body = ET.tostring(feed, encoding="unicode")
+    body = NOT_XML.sub("", ET.tostring(feed, encoding="unicode"))
     return f'<?xml version="1.0" encoding="utf-8"?>\n{body}\n'

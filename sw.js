@@ -1,4 +1,5 @@
-const CACHE_NAME = 'android-foss-v0.0.16';
+// Changing this name clears everything the previous worker stored.
+const CACHE_NAME = 'android-foss-v0.0.16-2';
 const HOME = new URL('./', self.location).href;
 const CORE_ASSETS = [
 	'./',
@@ -17,7 +18,7 @@ const CORE_ASSETS = [
 	'catalog.html',
 ];
 
-// Searches live in the query string, so every address of the page shares one cached copy.
+// Searches and script versions live in the query string, so every address of a file shares one cached copy.
 function cacheKey(request) {
 	const url = new URL(request.url);
 	url.search = '';
@@ -28,7 +29,8 @@ function cacheKey(request) {
 async function networkFirst(request) {
 	const key = cacheKey(request);
 	try {
-		const response = await fetch(request);
+		// Ask the server every time. The browser's own copy can be older than the page that needs it.
+		const response = await fetch(request, { cache: 'no-cache' });
 		if (response.ok) {
 			const copy = response.clone();
 			caches.open(CACHE_NAME).then(cache => cache.put(key, copy));
@@ -42,7 +44,7 @@ async function networkFirst(request) {
 }
 
 self.addEventListener('install', event => {
-	event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_ASSETS)));
+	event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE_ASSETS.map(path => new Request(path, { cache: 'reload' })))));
 	self.skipWaiting();
 });
 
