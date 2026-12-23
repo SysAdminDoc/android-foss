@@ -1,11 +1,11 @@
 {
   "coverage": {
-    "entries": 698,
-    "packages": 828
+    "entries": 694,
+    "packages": 823
   },
   "entries": {
     "1List": {
-      "line": 936,
+      "line": 929,
       "packages": [
         {
           "antiFeatures": [],
@@ -27,7 +27,7 @@
       "sourceUrl": "https://github.com/lolo-io/OneList"
     },
     "2fa": {
-      "line": 752,
+      "line": 746,
       "packages": [
         {
           "antiFeatures": [],
@@ -48,7 +48,7 @@
       "sourceUrl": "https://codeberg.org/979/2fa"
     },
     "5G": {
-      "line": 962,
+      "line": 955,
       "packages": [
         {
           "antiFeatures": [],
@@ -67,7 +67,7 @@
       "sourceUrl": "https://github.com/OpenAppsLabs/5G"
     },
     "8VIM": {
-      "line": 520,
+      "line": 518,
       "packages": [
         {
           "antiFeatures": [],
@@ -96,10 +96,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/flide/8VIM"
+      "sourceUrl": "https://github.com/8VIM/8VIM"
     },
     "AFWall+": {
-      "line": 454,
+      "line": 453,
       "packages": [
         {
           "antiFeatures": [
@@ -124,7 +124,7 @@
       "sourceUrl": "https://github.com/ukanth/afwall"
     },
     "AIPOS Password Manager": {
-      "line": 754,
+      "line": 748,
       "packages": [
         {
           "antiFeatures": [],
@@ -145,7 +145,7 @@
       "sourceUrl": "https://github.com/gininaba/AIPOSPasswordManager"
     },
     "APatch": {
-      "line": 1186,
+      "line": 1178,
       "packages": [
         {
           "antiFeatures": [],
@@ -167,7 +167,7 @@
       "sourceUrl": "https://github.com/bmax121/APatch"
     },
     "AVNC": {
-      "line": 964,
+      "line": 957,
       "packages": [
         {
           "antiFeatures": [],
@@ -186,7 +186,7 @@
       "sourceUrl": "https://github.com/gujjwal00/avnc"
     },
     "Aard 2": {
-      "line": 338,
+      "line": 337,
       "packages": [
         {
           "antiFeatures": [],
@@ -205,7 +205,7 @@
       "sourceUrl": "https://github.com/itkach/aard2-android"
     },
     "Acode": {
-      "line": 922,
+      "line": 915,
       "packages": [
         {
           "antiFeatures": [],
@@ -250,7 +250,7 @@
       "sourceUrl": "https://github.com/AdAway/AdAway"
     },
     "Aegis": {
-      "line": 753,
+      "line": 747,
       "packages": [
         {
           "antiFeatures": [],
@@ -286,7 +286,7 @@
       "sourceUrl": "https://getaegis.app"
     },
     "Aggregator": {
-      "line": 818,
+      "line": 812,
       "packages": [
         {
           "antiFeatures": [],
@@ -307,7 +307,7 @@
       "sourceUrl": "https://github.com/tughi/aggregator-android"
     },
     "AirGuard: AirTag tracking protection": {
-      "line": 785,
+      "line": 779,
       "packages": [
         {
           "antiFeatures": [
@@ -336,7 +336,7 @@
       "sourceUrl": "https://github.com/seemoo-lab/AirGuard"
     },
     "Alpi Maps": {
-      "line": 568,
+      "line": 565,
       "packages": [
         {
           "antiFeatures": [],
@@ -363,7 +363,7 @@
       "sourceUrl": "https://github.com/Akylas/alpimaps"
     },
     "Amadz": {
-      "line": 331,
+      "line": 330,
       "packages": [
         {
           "antiFeatures": [],
@@ -389,7 +389,7 @@
       "sourceUrl": "https://github.com/msusman1/Amadz"
     },
     "Amaze": {
-      "line": 413,
+      "line": 412,
       "packages": [
         {
           "antiFeatures": [],
@@ -431,7 +431,7 @@
       "sourceUrl": "https://github.com/TeamAmaze/AmazeFileManager"
     },
     "Amaze File Utilities": {
-      "line": 963,
+      "line": 956,
       "packages": [
         {
           "antiFeatures": [
@@ -481,7 +481,7 @@
       "sourceUrl": "https://github.com/TeamAmaze/AmazeFileUtilities"
     },
     "AndBible: Bible Study": {
-      "line": 810,
+      "line": 804,
       "packages": [
         {
           "antiFeatures": [],
@@ -503,7 +503,7 @@
       "sourceUrl": "https://github.com/AndBible/and-bible"
     },
     "AnkiDroid": {
-      "line": 463,
+      "line": 462,
       "packages": [
         {
           "antiFeatures": [],
@@ -528,7 +528,7 @@
       "sourceUrl": "https://github.com/ankidroid/Anki-Android"
     },
     "AntennaPod": {
-      "line": 772,
+      "line": 766,
       "packages": [
         {
           "antiFeatures": [],
@@ -549,7 +549,7 @@
       "sourceUrl": "https://github.com/AntennaPod/AntennaPod"
     },
     "Anx Reader": {
-      "line": 349,
+      "line": 348,
       "packages": [
         {
           "antiFeatures": [],
@@ -571,7 +571,7 @@
       "sourceUrl": "https://github.com/Anxcye/anx-reader"
     },
     "AnySoftKeyboard": {
-      "line": 521,
+      "line": 519,
       "packages": [
         {
           "antiFeatures": [],
@@ -593,7 +593,7 @@
       "sourceUrl": "https://anysoftkeyboard.github.io"
     },
     "Anytime Podcast Player": {
-      "line": 773,
+      "line": 767,
       "packages": [
         {
           "antiFeatures": [
@@ -619,7 +619,7 @@
       "sourceUrl": "https://github.com/amugofjava/anytime_podcast_player"
     },
     "AppManager": {
-      "line": 885,
+      "line": 879,
       "packages": [
         {
           "antiFeatures": [],
@@ -665,7 +665,7 @@
       "sourceUrl": "https://github.com/MuntashirAkon/AppManager"
     },
     "AppVerifier BG": {
-      "line": 786,
+      "line": 780,
       "packages": [
         {
           "antiFeatures": [],
@@ -697,7 +697,7 @@
       "sourceUrl": "https://github.com/RoundSalmon4/AppVerifierBG"
     },
     "Apple Flinger": {
-      "line": 1115,
+      "line": 1107,
       "packages": [
         {
           "antiFeatures": [],
@@ -716,7 +716,7 @@
       "sourceUrl": "https://gitlab.com/ar-/apple-flinger"
     },
     "ArcaneChat": {
-      "line": 603,
+      "line": 599,
       "packages": [
         {
           "antiFeatures": [],
@@ -745,7 +745,7 @@
       "sourceUrl": "https://github.com/ArcaneChat/android"
     },
     "ArchiveTune": {
-      "line": 697,
+      "line": 692,
       "packages": [
         {
           "antiFeatures": [
@@ -769,10 +769,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/koiverse/ArchiveTune"
+      "sourceUrl": "https://github.com/rukamori/ArchiveTune"
     },
     "Arcticons": {
-      "line": 493,
+      "line": 492,
       "packages": [
         {
           "antiFeatures": [],
@@ -795,7 +795,7 @@
       "sourceUrl": "https://github.com/Arcticons-Team/Arcticons"
     },
     "Aria2App": {
-      "line": 374,
+      "line": 373,
       "packages": [
         {
           "antiFeatures": [
@@ -822,7 +822,7 @@
       "sourceUrl": "https://github.com/devgianlu/Aria2App"
     },
     "ArityCalc": {
-      "line": 247,
+      "line": 246,
       "packages": [
         {
           "antiFeatures": [],
@@ -844,7 +844,7 @@
       "sourceUrl": "https://github.com/woheller69/Arity"
     },
     "Arru": {
-      "line": 441,
+      "line": 440,
       "packages": [
         {
           "antiFeatures": [],
@@ -865,7 +865,7 @@
       "sourceUrl": "https://github.com/KSSidll/Arru"
     },
     "Aster Mail": {
-      "line": 395,
+      "line": 394,
       "packages": [
         {
           "antiFeatures": [
@@ -892,7 +892,7 @@
       "sourceUrl": "https://github.com/Aster-Privacy/Aster-Android"
     },
     "Atmos Weather": {
-      "line": 1054,
+      "line": 1046,
       "packages": [
         {
           "antiFeatures": [],
@@ -916,7 +916,7 @@
       "sourceUrl": "https://github.com/atticuscornett/AtmosWeather"
     },
     "Audile": {
-      "line": 663,
+      "line": 658,
       "packages": [
         {
           "antiFeatures": [
@@ -938,10 +938,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/aleksey-saenko/MusicRecognizer"
+      "sourceUrl": "https://github.com/AudileTeam/Audile"
     },
     "Audio Anchor": {
-      "line": 774,
+      "line": 768,
       "packages": [
         {
           "antiFeatures": [],
@@ -968,7 +968,7 @@
       "sourceUrl": "https://github.com/flackbash/AudioAnchor"
     },
     "Audio Spectrum Analyzer": {
-      "line": 664,
+      "line": 659,
       "packages": [
         {
           "antiFeatures": [],
@@ -1017,7 +1017,7 @@
       "sourceUrl": "https://gitlab.com/AuroraOSS/AuroraStore"
     },
     "AuthPass": {
-      "line": 756,
+      "line": 749,
       "packages": [
         {
           "antiFeatures": [],
@@ -1039,30 +1039,8 @@
       ],
       "sourceUrl": "https://github.com/authpass/authpass"
     },
-    "AuthenticatorPro": {
-      "line": 755,
-      "packages": [
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-11-01",
-          "license": "GPL-3.0-or-later",
-          "packageId": "com.stratumauth.app",
-          "permissionCount": 10,
-          "repository": "IzzyOnDroid",
-          "reproducible": null,
-          "sensitivePermissions": [
-            "android.permission.CAMERA",
-            "android.permission.POST_NOTIFICATIONS"
-          ],
-          "sourceArchive": false,
-          "sourceCode": "https://github.com/stratumauth/app",
-          "store": "IzzyOnDroid"
-        }
-      ],
-      "sourceUrl": "https://github.com/jamie-mh/AuthenticatorPro"
-    },
     "Automation": {
-      "line": 200,
+      "line": 199,
       "packages": [
         {
           "antiFeatures": [],
@@ -1096,7 +1074,7 @@
       "sourceUrl": "https://git.server47.de/jens/Automation"
     },
     "Auxio": {
-      "line": 682,
+      "line": 677,
       "packages": [
         {
           "antiFeatures": [],
@@ -1119,7 +1097,7 @@
       "sourceUrl": "https://github.com/OxygenCobalt/Auxio"
     },
     "Aves": {
-      "line": 511,
+      "line": 509,
       "packages": [
         {
           "antiFeatures": [],
@@ -1166,7 +1144,7 @@
       "sourceUrl": "https://github.com/deckerst/aves"
     },
     "BCL": {
-      "line": 221,
+      "line": 220,
       "packages": [
         {
           "antiFeatures": [],
@@ -1187,7 +1165,7 @@
       "sourceUrl": "https://github.com/MuntashirAkon/BatteryChargeLimiter"
     },
     "Ball2Box": {
-      "line": 1116,
+      "line": 1108,
       "packages": [
         {
           "antiFeatures": [],
@@ -1203,10 +1181,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/dulvui/ball2box"
+      "sourceUrl": "https://codeberg.org/dulvui/ball2box"
     },
     "Bangumi": {
-      "line": 191,
+      "line": 190,
       "packages": [
         {
           "antiFeatures": [
@@ -1234,7 +1212,7 @@
       "sourceUrl": "https://github.com/czy0729/Bangumi"
     },
     "Barcode Scanner": {
-      "line": 213,
+      "line": 212,
       "packages": [
         {
           "antiFeatures": [],
@@ -1257,7 +1235,7 @@
       "sourceUrl": "https://gitlab.com/Atharok/BarcodeScanner"
     },
     "Battery Tool": {
-      "line": 220,
+      "line": 219,
       "packages": [
         {
           "antiFeatures": [],
@@ -1276,7 +1254,7 @@
       "sourceUrl": "https://github.com/Domi04151309/BatteryTool"
     },
     "Beat Feet": {
-      "line": 1134,
+      "line": 1126,
       "packages": [
         {
           "antiFeatures": [
@@ -1294,10 +1272,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/beat-game/beat-game"
+      "sourceUrl": "https://github.com/beat-feet/beat-feet"
     },
     "BendyStraw": {
-      "line": 965,
+      "line": 958,
       "packages": [
         {
           "antiFeatures": [],
@@ -1320,7 +1298,7 @@
       "sourceUrl": "https://codeberg.org/mm-dev/bendy-straw"
     },
     "BetterCounter": {
-      "line": 966,
+      "line": 959,
       "packages": [
         {
           "antiFeatures": [],
@@ -1339,7 +1317,7 @@
       "sourceUrl": "https://github.com/albertvaka/bettercounter"
     },
     "Bhagavad Gita": {
-      "line": 811,
+      "line": 805,
       "packages": [
         {
           "antiFeatures": [],
@@ -1358,7 +1336,7 @@
       "sourceUrl": "https://github.com/WirelessAlien/BhagavadGitaApp"
     },
     "Bimba": {
-      "line": 804,
+      "line": 798,
       "packages": [
         {
           "antiFeatures": [],
@@ -1381,7 +1359,7 @@
       "sourceUrl": "https://git.apiote.xyz/Bimba.git"
     },
     "Binary Eye": {
-      "line": 214,
+      "line": 213,
       "packages": [
         {
           "antiFeatures": [],
@@ -1405,7 +1383,7 @@
       "sourceUrl": "https://github.com/markusfisch/BinaryEye"
     },
     "Birday": {
-      "line": 259,
+      "line": 258,
       "packages": [
         {
           "antiFeatures": [],
@@ -1447,7 +1425,7 @@
       "sourceUrl": "https://github.com/m-i-n-a-r/birday"
     },
     "Block Puzzle Stone Wars": {
-      "line": 1140,
+      "line": 1132,
       "packages": [
         {
           "antiFeatures": [],
@@ -1493,7 +1471,7 @@
       "sourceUrl": "https://github.com/pass-with-high-score/blockads-android"
     },
     "Bloomee": {
-      "line": 698,
+      "line": 693,
       "packages": [
         {
           "antiFeatures": [],
@@ -1516,7 +1494,7 @@
       "sourceUrl": "https://github.com/HemantKArya/BloomeeTunes"
     },
     "Book's Story": {
-      "line": 350,
+      "line": 349,
       "packages": [
         {
           "antiFeatures": [],
@@ -1548,7 +1526,7 @@
       "sourceUrl": "https://github.com/Acclorite/book-story"
     },
     "Booming Music": {
-      "line": 683,
+      "line": 678,
       "packages": [
         {
           "antiFeatures": [
@@ -1575,7 +1553,7 @@
       "sourceUrl": "https://github.com/mardous/BoomingMusic"
     },
     "Box, Box!": {
-      "line": 856,
+      "line": 850,
       "packages": [
         {
           "antiFeatures": [
@@ -1598,7 +1576,7 @@
       "sourceUrl": "https://github.com/BrightDV/BoxBox"
     },
     "Braincup": {
-      "line": 1090,
+      "line": 1082,
       "packages": [
         {
           "antiFeatures": [],
@@ -1617,7 +1595,7 @@
       "sourceUrl": "https://github.com/SimonSchubert/Braincup"
     },
     "Brainf": {
-      "line": 836,
+      "line": 830,
       "packages": [
         {
           "antiFeatures": [],
@@ -1636,7 +1614,7 @@
       "sourceUrl": "https://github.com/fredhappyface/android.brainf"
     },
     "Breakout 71": {
-      "line": 1117,
+      "line": 1109,
       "packages": [
         {
           "antiFeatures": [],
@@ -1655,7 +1633,7 @@
       "sourceUrl": "https://gitlab.com/lecarore/breakout71"
     },
     "Breezy Weather": {
-      "line": 1055,
+      "line": 1047,
       "packages": [
         {
           "antiFeatures": [],
@@ -1699,7 +1677,7 @@
       "sourceUrl": "https://github.com/breezy-weather/breezy-weather"
     },
     "Briar": {
-      "line": 605,
+      "line": 601,
       "packages": [
         {
           "antiFeatures": [],
@@ -1724,7 +1702,7 @@
       "sourceUrl": "https://code.briarproject.org/briar/briar"
     },
     "Bubble": {
-      "line": 837,
+      "line": 831,
       "packages": [
         {
           "antiFeatures": [],
@@ -1743,7 +1721,7 @@
       "sourceUrl": "https://github.com/woheller69/level"
     },
     "Bura": {
-      "line": 1056,
+      "line": 1048,
       "packages": [
         {
           "antiFeatures": [
@@ -1777,7 +1755,7 @@
       "sourceUrl": "https://github.com/davidtakac/bura"
     },
     "Burger Party": {
-      "line": 1118,
+      "line": 1110,
       "packages": [
         {
           "antiFeatures": [],
@@ -1796,7 +1774,7 @@
       "sourceUrl": "https://github.com/agateau/burgerparty"
     },
     "Butterfly": {
-      "line": 720,
+      "line": 714,
       "packages": [
         {
           "antiFeatures": [],
@@ -1820,7 +1798,7 @@
       "sourceUrl": "https://github.com/LinwoodDev/Butterfly"
     },
     "CCLauncher": {
-      "line": 546,
+      "line": 544,
       "packages": [
         {
           "antiFeatures": [],
@@ -1852,7 +1830,7 @@
       "sourceUrl": "https://github.com/mlm-games/cclauncher"
     },
     "CDLC Player": {
-      "line": 1135,
+      "line": 1127,
       "packages": [
         {
           "antiFeatures": [],
@@ -1871,7 +1849,7 @@
       "sourceUrl": "https://github.com/tilk/cdlc_player"
     },
     "CPU Info": {
-      "line": 891,
+      "line": 885,
       "packages": [
         {
           "antiFeatures": [],
@@ -1890,7 +1868,7 @@
       "sourceUrl": "https://github.com/kamgurgul/cpu-info"
     },
     "CSV Editor": {
-      "line": 970,
+      "line": 963,
       "packages": [
         {
           "antiFeatures": [],
@@ -1913,7 +1891,7 @@
       "sourceUrl": "https://codeberg.org/bgrayburn/csv-editor"
     },
     "Calculator You": {
-      "line": 248,
+      "line": 247,
       "packages": [
         {
           "antiFeatures": [],
@@ -1932,7 +1910,7 @@
       "sourceUrl": "https://github.com/forzzzzz/Calculator-You"
     },
     "Calyx VPN": {
-      "line": 1021,
+      "line": 1014,
       "packages": [
         {
           "antiFeatures": [
@@ -1958,7 +1936,7 @@
       "sourceUrl": "https://gitlab.com/CalyxOS/bitmask_android"
     },
     "Cams": {
-      "line": 967,
+      "line": 960,
       "packages": [
         {
           "antiFeatures": [],
@@ -1979,7 +1957,7 @@
       "sourceUrl": "https://github.com/vladpen/cams"
     },
     "Captive Portal Controller": {
-      "line": 890,
+      "line": 884,
       "packages": [
         {
           "antiFeatures": [],
@@ -2015,7 +1993,7 @@
       "sourceUrl": "https://github.com/MuntashirAkon/CaptivePortalController"
     },
     "Catima": {
-      "line": 215,
+      "line": 214,
       "packages": [
         {
           "antiFeatures": [],
@@ -2055,7 +2033,7 @@
       "sourceUrl": "https://github.com/CatimaLoyalty/Android"
     },
     "Cheogram": {
-      "line": 608,
+      "line": 603,
       "packages": [
         {
           "antiFeatures": [],
@@ -2085,10 +2063,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://git.singpolyma.net/cheogram-android"
+      "sourceUrl": "https://git.sr.ht/~singpolyma/cheogram-android"
     },
     "Chess": {
-      "line": 1072,
+      "line": 1064,
       "packages": [
         {
           "antiFeatures": [],
@@ -2107,7 +2085,7 @@
       "sourceUrl": "https://github.com/jcarolus/android-chess"
     },
     "Chess Clock": {
-      "line": 1073,
+      "line": 1065,
       "packages": [
         {
           "antiFeatures": [],
@@ -2126,7 +2104,7 @@
       "sourceUrl": "https://github.com/ChessCom/android-chessclock"
     },
     "Chip Defense": {
-      "line": 1165,
+      "line": 1157,
       "packages": [
         {
           "antiFeatures": [],
@@ -2144,8 +2122,48 @@
       ],
       "sourceUrl": "https://github.com/ochadenas/cpudefense"
     },
+    "Chocola": {
+      "line": 679,
+      "packages": [
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-07",
+          "license": "GPL-3.0-only",
+          "packageId": "com.sosauce.cutemusic",
+          "permissionCount": 7,
+          "repository": "F-Droid",
+          "reproducible": true,
+          "sensitivePermissions": [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            "android.permission.READ_MEDIA_AUDIO",
+            "android.permission.WRITE_EXTERNAL_STORAGE"
+          ],
+          "sourceArchive": true,
+          "sourceCode": "https://github.com/sosauce/Chocola",
+          "store": "F-Droid"
+        },
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-04",
+          "license": "GPL-3.0-or-later",
+          "packageId": "com.sosauce.cutemusic",
+          "permissionCount": 7,
+          "repository": "IzzyOnDroid",
+          "reproducible": null,
+          "sensitivePermissions": [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            "android.permission.READ_MEDIA_AUDIO",
+            "android.permission.WRITE_EXTERNAL_STORAGE"
+          ],
+          "sourceArchive": false,
+          "sourceCode": "https://github.com/sosauce/Chocola",
+          "store": "IzzyOnDroid"
+        }
+      ],
+      "sourceUrl": "https://github.com/sosauce/Chocola"
+    },
     "Chompass": {
-      "line": 857,
+      "line": 851,
       "packages": [
         {
           "antiFeatures": [],
@@ -2170,7 +2188,7 @@
       "sourceUrl": "https://codeberg.org/fitguy/chompass"
     },
     "ChordReader 2": {
-      "line": 665,
+      "line": 660,
       "packages": [
         {
           "antiFeatures": [
@@ -2195,7 +2213,7 @@
       "sourceUrl": "https://github.com/AndInTheClouds/chordreader2"
     },
     "Chronal": {
-      "line": 666,
+      "line": 661,
       "packages": [
         {
           "antiFeatures": [],
@@ -2217,7 +2235,7 @@
       "sourceUrl": "https://github.com/cognitivitydev/Chronal"
     },
     "Chrono": {
-      "line": 285,
+      "line": 284,
       "packages": [
         {
           "antiFeatures": [],
@@ -2257,7 +2275,7 @@
       "sourceUrl": "https://github.com/vicolo-dev/chrono"
     },
     "Chronos": {
-      "line": 286,
+      "line": 285,
       "packages": [
         {
           "antiFeatures": [],
@@ -2281,7 +2299,7 @@
       "sourceUrl": "https://github.com/meenbeese/Chronos"
     },
     "Cirrus": {
-      "line": 1057,
+      "line": 1049,
       "packages": [
         {
           "antiFeatures": [
@@ -2308,7 +2326,7 @@
       "sourceUrl": "https://github.com/woheller69/omweather"
     },
     "Ciyue": {
-      "line": 340,
+      "line": 339,
       "packages": [
         {
           "antiFeatures": [
@@ -2331,7 +2349,7 @@
       "sourceUrl": "https://github.com/mumu-lhl/Ciyue"
     },
     "Clear SMS": {
-      "line": 848,
+      "line": 842,
       "packages": [
         {
           "antiFeatures": [],
@@ -2358,7 +2376,7 @@
       "sourceUrl": "https://github.com/itsluminous/ClearSMS"
     },
     "Clima": {
-      "line": 1058,
+      "line": 1050,
       "packages": [
         {
           "antiFeatures": [
@@ -2379,7 +2397,7 @@
       "sourceUrl": "https://codeberg.org/Lacerte/clima"
     },
     "Clock": {
-      "line": 287,
+      "line": 286,
       "packages": [
         {
           "antiFeatures": [],
@@ -2417,7 +2435,7 @@
       "sourceUrl": "https://github.com/BlackyHawky/Clock"
     },
     "Clock You": {
-      "line": 288,
+      "line": 287,
       "packages": [
         {
           "antiFeatures": [],
@@ -2453,7 +2471,7 @@
       "sourceUrl": "https://github.com/you-apps/ClockYou"
     },
     "CoMaps": {
-      "line": 569,
+      "line": 566,
       "packages": [
         {
           "antiFeatures": [],
@@ -2495,7 +2513,7 @@
       "sourceUrl": "https://codeberg.org/comaps/comaps"
     },
     "Coffee": {
-      "line": 638,
+      "line": 633,
       "packages": [
         {
           "antiFeatures": [],
@@ -2517,7 +2535,7 @@
       "sourceUrl": "https://github.com/OpenAppsLabs/Coffee"
     },
     "Compass": {
-      "line": 570,
+      "line": 567,
       "packages": [
         {
           "antiFeatures": [],
@@ -2539,7 +2557,7 @@
       "sourceUrl": "https://github.com/Kr0oked/Compass"
     },
     "Connect You": {
-      "line": 313,
+      "line": 312,
       "packages": [
         {
           "antiFeatures": [],
@@ -2566,7 +2584,7 @@
       "sourceUrl": "https://github.com/you-apps/ConnectYou"
     },
     "ConnectBot": {
-      "line": 968,
+      "line": 961,
       "packages": [
         {
           "antiFeatures": [],
@@ -2587,7 +2605,7 @@
       "sourceUrl": "https://github.com/connectbot/connectbot"
     },
     "Conversations": {
-      "line": 606,
+      "line": 602,
       "packages": [
         {
           "antiFeatures": [],
@@ -2619,7 +2637,7 @@
       "sourceUrl": "https://codeberg.org/iNPUTmice/Conversations"
     },
     "Converter NOW": {
-      "line": 969,
+      "line": 962,
       "packages": [
         {
           "antiFeatures": [
@@ -2640,7 +2658,7 @@
       "sourceUrl": "https://github.com/ferraridamiano/ConverterNOW"
     },
     "Croc-app": {
-      "line": 425,
+      "line": 424,
       "packages": [
         {
           "antiFeatures": [],
@@ -2667,7 +2685,7 @@
       "sourceUrl": "https://github.com/Dking08/croc-app"
     },
     "CrossWords": {
-      "line": 1176,
+      "line": 1168,
       "packages": [
         {
           "antiFeatures": [],
@@ -2692,7 +2710,7 @@
       "sourceUrl": "https://xwords.sourceforge.io/source.php"
     },
     "CryptoTracker": {
-      "line": 442,
+      "line": 441,
       "packages": [
         {
           "antiFeatures": [
@@ -2714,7 +2732,7 @@
       "sourceUrl": "https://github.com/judemont/cryptotracker"
     },
     "Cryptocam": {
-      "line": 274,
+      "line": 273,
       "packages": [
         {
           "antiFeatures": [],
@@ -2737,7 +2755,7 @@
       "sourceUrl": "https://gitlab.com/cryptocam/cryptocam"
     },
     "Cryptomator": {
-      "line": 406,
+      "line": 405,
       "packages": [
         {
           "antiFeatures": [],
@@ -2761,7 +2779,7 @@
       "sourceUrl": "https://github.com/cryptomator/android"
     },
     "Cuppa": {
-      "line": 639,
+      "line": 634,
       "packages": [
         {
           "antiFeatures": [],
@@ -2782,7 +2800,7 @@
       "sourceUrl": "https://github.com/ncosgray/cuppa_mobile"
     },
     "Currencies": {
-      "line": 443,
+      "line": 442,
       "packages": [
         {
           "antiFeatures": [
@@ -2816,7 +2834,7 @@
       "sourceUrl": "https://github.com/sal0max/currencies"
     },
     "Custom Uploader": {
-      "line": 426,
+      "line": 425,
       "packages": [
         {
           "antiFeatures": [],
@@ -2837,80 +2855,8 @@
       ],
       "sourceUrl": "https://github.com/SrS2225a/custom_uploader"
     },
-    "CuteCalc": {
-      "line": 249,
-      "packages": [
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-12-10",
-          "license": "GPL-3.0-or-later",
-          "packageId": "com.sosauce.cutecalc",
-          "permissionCount": 0,
-          "repository": "F-Droid",
-          "reproducible": true,
-          "sensitivePermissions": [],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/sosauce/Vanilla",
-          "store": "F-Droid"
-        },
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-12-06",
-          "license": "GPL-3.0-or-later",
-          "packageId": "com.sosauce.cutecalc",
-          "permissionCount": 0,
-          "repository": "IzzyOnDroid",
-          "reproducible": null,
-          "sensitivePermissions": [],
-          "sourceArchive": false,
-          "sourceCode": "https://github.com/sosauce/Vanilla",
-          "store": "IzzyOnDroid"
-        }
-      ],
-      "sourceUrl": "https://github.com/sosauce/CuteCalc"
-    },
-    "CuteMusic": {
-      "line": 684,
-      "packages": [
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-12-07",
-          "license": "GPL-3.0-only",
-          "packageId": "com.sosauce.cutemusic",
-          "permissionCount": 7,
-          "repository": "F-Droid",
-          "reproducible": true,
-          "sensitivePermissions": [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.READ_MEDIA_AUDIO",
-            "android.permission.WRITE_EXTERNAL_STORAGE"
-          ],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/sosauce/Chocola",
-          "store": "F-Droid"
-        },
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-12-04",
-          "license": "GPL-3.0-or-later",
-          "packageId": "com.sosauce.cutemusic",
-          "permissionCount": 7,
-          "repository": "IzzyOnDroid",
-          "reproducible": null,
-          "sensitivePermissions": [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.READ_MEDIA_AUDIO",
-            "android.permission.WRITE_EXTERNAL_STORAGE"
-          ],
-          "sourceArchive": false,
-          "sourceCode": "https://github.com/sosauce/Chocola",
-          "store": "IzzyOnDroid"
-        }
-      ],
-      "sourceUrl": "https://github.com/sosauce/CuteMusic"
-    },
     "DA Translator": {
-      "line": 944,
+      "line": 937,
       "packages": [
         {
           "antiFeatures": [
@@ -2931,7 +2877,7 @@
       "sourceUrl": "https://github.com/sakusaku3939/DA-Translator"
     },
     "DAVx\u2075": {
-      "line": 870,
+      "line": 864,
       "packages": [
         {
           "antiFeatures": [],
@@ -3002,7 +2948,7 @@
       "sourceUrl": "https://github.com/t895/DNSNet"
     },
     "DSU Sideloader": {
-      "line": 895,
+      "line": 889,
       "packages": [
         {
           "antiFeatures": [],
@@ -3021,7 +2967,7 @@
       "sourceUrl": "https://github.com/VegaBobo/DSU-Sideloader"
     },
     "Daily You": {
-      "line": 326,
+      "line": 325,
       "packages": [
         {
           "antiFeatures": [],
@@ -3045,7 +2991,7 @@
       "sourceUrl": "https://github.com/Demizo/Daily_You"
     },
     "DailyAL": {
-      "line": 192,
+      "line": 191,
       "packages": [
         {
           "antiFeatures": [
@@ -3070,7 +3016,7 @@
       "sourceUrl": "https://github.com/JICA98/DailyAL"
     },
     "Dark Mode Live Wallpaper": {
-      "line": 1038,
+      "line": 1030,
       "packages": [
         {
           "antiFeatures": [],
@@ -3091,7 +3037,7 @@
       "sourceUrl": "https://github.com/cvzi/darkmodewallpaper"
     },
     "Dark theme": {
-      "line": 892,
+      "line": 886,
       "packages": [
         {
           "antiFeatures": [],
@@ -3112,7 +3058,7 @@
       "sourceUrl": "https://github.com/phstudio2/Darktheme"
     },
     "Data Monitor": {
-      "line": 971,
+      "line": 964,
       "packages": [
         {
           "antiFeatures": [],
@@ -3135,7 +3081,7 @@
       "sourceUrl": "https://github.com/itsdrnoob/DataMonitor"
     },
     "DataBackup": {
-      "line": 207,
+      "line": 206,
       "packages": [
         {
           "antiFeatures": [],
@@ -3177,7 +3123,7 @@
       "sourceUrl": "https://github.com/XayahSuSuSu/Android-DataBackup"
     },
     "De-Bloater": {
-      "line": 893,
+      "line": 887,
       "packages": [
         {
           "antiFeatures": [],
@@ -3215,7 +3161,7 @@
       "sourceUrl": "https://github.com/sunilpaulmathew/De-Bloater"
     },
     "De1984": {
-      "line": 455,
+      "line": 454,
       "packages": [
         {
           "antiFeatures": [],
@@ -3236,7 +3182,7 @@
       "sourceUrl": "https://github.com/dorumrr/de1984"
     },
     "DeadHash": {
-      "line": 972,
+      "line": 965,
       "packages": [
         {
           "antiFeatures": [],
@@ -3268,7 +3214,7 @@
       "sourceUrl": "https://github.com/CodeDead/DeadHash-android"
     },
     "DekaDico": {
-      "line": 1119,
+      "line": 1111,
       "packages": [
         {
           "antiFeatures": [],
@@ -3287,7 +3233,7 @@
       "sourceUrl": "https://github.com/vivekthazhathattil/dekadico"
     },
     "Delta Chat": {
-      "line": 610,
+      "line": 605,
       "packages": [
         {
           "antiFeatures": [],
@@ -3316,7 +3262,7 @@
       "sourceUrl": "https://github.com/deltachat/deltachat-android"
     },
     "Delta Icon Pack": {
-      "line": 494,
+      "line": 493,
       "packages": [
         {
           "antiFeatures": [
@@ -3342,7 +3288,7 @@
       "sourceUrl": "https://delta-icons.github.io"
     },
     "Destination Sol": {
-      "line": 1120,
+      "line": 1112,
       "packages": [
         {
           "antiFeatures": [
@@ -3363,7 +3309,7 @@
       "sourceUrl": "https://github.com/MovingBlocks/DestinationSol"
     },
     "Deutsia Radio": {
-      "line": 699,
+      "line": 694,
       "packages": [
         {
           "antiFeatures": [],
@@ -3388,7 +3334,7 @@
       "sourceUrl": "https://github.com/deutsia/deutsia-radio"
     },
     "Device Connect": {
-      "line": 427,
+      "line": 426,
       "packages": [
         {
           "antiFeatures": [],
@@ -3413,7 +3359,7 @@
       "sourceUrl": "https://github.com/cyanomiko/dcnnt-android"
     },
     "Dhaaga (Lite)": {
-      "line": 295,
+      "line": 294,
       "packages": [
         {
           "antiFeatures": [],
@@ -3432,7 +3378,7 @@
       "sourceUrl": "https://github.com/suvam0451/dhaaga"
     },
     "Dharmik": {
-      "line": 812,
+      "line": 806,
       "packages": [
         {
           "antiFeatures": [
@@ -3468,7 +3414,7 @@
       "sourceUrl": "https://github.com/shub39/Dharmik"
     },
     "Dhizuku": {
-      "line": 894,
+      "line": 888,
       "packages": [
         {
           "antiFeatures": [],
@@ -3508,7 +3454,7 @@
       "sourceUrl": "https://github.com/iamr0s/Dhizuku"
     },
     "Dialog Music Player": {
-      "line": 685,
+      "line": 680,
       "packages": [
         {
           "antiFeatures": [],
@@ -3531,7 +3477,7 @@
       "sourceUrl": "https://github.com/VishnuSanal/DialogMusicPlayer"
     },
     "Diatronome": {
-      "line": 667,
+      "line": 662,
       "packages": [
         {
           "antiFeatures": [],
@@ -3552,7 +3498,7 @@
       "sourceUrl": "https://github.com/grizzlyfute/Diatronome"
     },
     "Dicio": {
-      "line": 201,
+      "line": 200,
       "packages": [
         {
           "antiFeatures": [
@@ -3577,10 +3523,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/Stypox/dicio-android"
+      "sourceUrl": "https://github.com/DicioTeam/dicio-android"
     },
     "Digits": {
-      "line": 1091,
+      "line": 1083,
       "packages": [
         {
           "antiFeatures": [],
@@ -3598,29 +3544,8 @@
       ],
       "sourceUrl": "https://github.com/foxtrotdev/learn-digits"
     },
-    "Discreet Launcher": {
-      "line": 547,
-      "packages": [
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2026-04-13",
-          "license": "GPL-3.0-only",
-          "packageId": "com.vincent_falzon.discreetlauncher",
-          "permissionCount": 3,
-          "repository": "F-Droid",
-          "reproducible": true,
-          "sensitivePermissions": [
-            "android.permission.POST_NOTIFICATIONS"
-          ],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/falzonv/discreet-launcher",
-          "store": "F-Droid"
-        }
-      ],
-      "sourceUrl": "https://github.com/falzonv/discreet-launcher"
-    },
     "Dolphin": {
-      "line": 1104,
+      "line": 1096,
       "packages": [
         {
           "antiFeatures": [],
@@ -3643,7 +3568,7 @@
       "sourceUrl": "https://github.com/dolphin-emu/dolphin"
     },
     "Doodle": {
-      "line": 1039,
+      "line": 1031,
       "packages": [
         {
           "antiFeatures": [],
@@ -3662,7 +3587,7 @@
       "sourceUrl": "https://github.com/patzly/doodle-android"
     },
     "Dooz": {
-      "line": 1121,
+      "line": 1113,
       "packages": [
         {
           "antiFeatures": [],
@@ -3681,7 +3606,7 @@
       "sourceUrl": "https://github.com/yamin8000/Dooz"
     },
     "Download Navi": {
-      "line": 375,
+      "line": 374,
       "packages": [
         {
           "antiFeatures": [],
@@ -3703,7 +3628,7 @@
       "sourceUrl": "https://github.com/TachibanaGeneralLaboratories/download-navi"
     },
     "Dragon Launcher": {
-      "line": 548,
+      "line": 545,
       "packages": [
         {
           "antiFeatures": [],
@@ -3776,10 +3701,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/Iamlooker/Droid-ify"
+      "sourceUrl": "https://github.com/Droid-ify/client"
     },
     "DroidFS": {
-      "line": 407,
+      "line": 406,
       "packages": [
         {
           "antiFeatures": [],
@@ -3802,10 +3727,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://forge.chapril.org/hardcoresushi/DroidFS"
+      "sourceUrl": "https://tangled.org/cipherd.arkensys.dedyn.io/DroidFS"
     },
     "DroidFish": {
-      "line": 1074,
+      "line": 1066,
       "packages": [
         {
           "antiFeatures": [],
@@ -3827,7 +3752,7 @@
       "sourceUrl": "https://github.com/peterosterlund2/droidfish"
     },
     "DuckDuckGo Privacy Browser": {
-      "line": 229,
+      "line": 228,
       "packages": [
         {
           "antiFeatures": [
@@ -3857,7 +3782,7 @@
       "sourceUrl": "https://github.com/duckduckgo/Android"
     },
     "Easy Diary": {
-      "line": 327,
+      "line": 326,
       "packages": [
         {
           "antiFeatures": [],
@@ -3880,7 +3805,7 @@
       "sourceUrl": "https://github.com/hanjoongcho/aaf-easydiary"
     },
     "Easy Notes": {
-      "line": 721,
+      "line": 715,
       "packages": [
         {
           "antiFeatures": [],
@@ -3899,7 +3824,7 @@
       "sourceUrl": "https://github.com/Kin69/EasyNotes"
     },
     "Easy Watermark": {
-      "line": 499,
+      "line": 498,
       "packages": [
         {
           "antiFeatures": [],
@@ -3939,7 +3864,7 @@
       "sourceUrl": "https://github.com/rosuH/EasyWatermark"
     },
     "Editor": {
-      "line": 923,
+      "line": 916,
       "packages": [
         {
           "antiFeatures": [],
@@ -3962,7 +3887,7 @@
       "sourceUrl": "https://github.com/billthefarmer/editor"
     },
     "EinkBro": {
-      "line": 230,
+      "line": 229,
       "packages": [
         {
           "antiFeatures": [],
@@ -3985,10 +3910,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/plateaukao/browser"
+      "sourceUrl": "https://github.com/plateaukao/einkbro"
     },
     "Element X": {
-      "line": 611,
+      "line": 606,
       "packages": [
         {
           "antiFeatures": [],
@@ -4010,10 +3935,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/vector-im/element-x-android"
+      "sourceUrl": "https://github.com/element-hq/element-x-android"
     },
     "Emacs": {
-      "line": 924,
+      "line": 917,
       "packages": [
         {
           "antiFeatures": [],
@@ -4057,7 +3982,7 @@
       "sourceUrl": "https://git.savannah.gnu.org/cgit/emacs.git/tree/?h=feature/android"
     },
     "Endless Sky": {
-      "line": 1122,
+      "line": 1114,
       "packages": [
         {
           "antiFeatures": [],
@@ -4076,7 +4001,7 @@
       "sourceUrl": "https://github.com/thewierdnut/endless-mobile"
     },
     "Enforcedoze": {
-      "line": 222,
+      "line": 221,
       "packages": [
         {
           "antiFeatures": [],
@@ -4116,7 +4041,7 @@
       "sourceUrl": "https://github.com/Akylas/EnforceDoze"
     },
     "Ente Auth": {
-      "line": 758,
+      "line": 751,
       "packages": [
         {
           "antiFeatures": [],
@@ -4137,10 +4062,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/ente-io/ente"
+      "sourceUrl": "https://github.com/ente/ente"
     },
     "Ente Photos": {
-      "line": 512,
+      "line": 510,
       "packages": [
         {
           "antiFeatures": [
@@ -4165,10 +4090,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/ente-io/ente"
+      "sourceUrl": "https://github.com/ente/ente"
     },
     "Episteme Reader": {
-      "line": 351,
+      "line": 350,
       "packages": [
         {
           "antiFeatures": [],
@@ -4190,7 +4115,7 @@
       "sourceUrl": "https://github.com/Aryan-Raj3112/episteme"
     },
     "Escapepod": {
-      "line": 775,
+      "line": 769,
       "packages": [
         {
           "antiFeatures": [
@@ -4211,7 +4136,7 @@
       "sourceUrl": "https://codeberg.org/y20k/escapepod"
     },
     "Etar": {
-      "line": 260,
+      "line": 259,
       "packages": [
         {
           "antiFeatures": [],
@@ -4235,7 +4160,7 @@
       "sourceUrl": "https://github.com/Etar-Group/Etar-Calendar"
     },
     "EtchDroid": {
-      "line": 974,
+      "line": 967,
       "packages": [
         {
           "antiFeatures": [],
@@ -4256,7 +4181,7 @@
       "sourceUrl": "https://github.com/EtchDroid/EtchDroid"
     },
     "EteSync": {
-      "line": 871,
+      "line": 865,
       "packages": [
         {
           "antiFeatures": [],
@@ -4283,7 +4208,7 @@
       "sourceUrl": "https://github.com/etesync/android"
     },
     "Eternity": {
-      "line": 296,
+      "line": 295,
       "packages": [
         {
           "antiFeatures": [],
@@ -4306,7 +4231,7 @@
       "sourceUrl": "https://codeberg.org/Bazsalanszky/Eternity"
     },
     "Everest": {
-      "line": 1092,
+      "line": 1084,
       "packages": [
         {
           "antiFeatures": [],
@@ -4325,7 +4250,7 @@
       "sourceUrl": "https://github.com/mwageringel/everest"
     },
     "Everyday Tasks": {
-      "line": 937,
+      "line": 930,
       "packages": [
         {
           "antiFeatures": [],
@@ -4348,7 +4273,7 @@
       "sourceUrl": "https://github.com/jenspfahl/EverydayTasks"
     },
     "Exif Thumbnail Adder": {
-      "line": 500,
+      "line": 499,
       "packages": [
         {
           "antiFeatures": [],
@@ -4373,7 +4298,7 @@
       "sourceUrl": "https://github.com/tenzap/exif-thumbnail-adder"
     },
     "Exodus": {
-      "line": 787,
+      "line": 781,
       "packages": [
         {
           "antiFeatures": [],
@@ -4394,7 +4319,7 @@
       "sourceUrl": "https://github.com/Exodus-Privacy/exodus-android-app"
     },
     "FFShare": {
-      "line": 501,
+      "line": 500,
       "packages": [
         {
           "antiFeatures": [],
@@ -4415,7 +4340,7 @@
       "sourceUrl": "https://github.com/caydey/ffshare"
     },
     "FFUpdater": {
-      "line": 232,
+      "line": 231,
       "packages": [
         {
           "antiFeatures": [
@@ -4440,7 +4365,7 @@
       "sourceUrl": "https://github.com/Tobi823/ffupdater"
     },
     "FOSS Browser": {
-      "line": 233,
+      "line": 232,
       "packages": [
         {
           "antiFeatures": [],
@@ -4465,7 +4390,7 @@
       "sourceUrl": "https://codeberg.org/Gaukler_Faun/FOSS_Browser"
     },
     "FTPClient": {
-      "line": 429,
+      "line": 428,
       "packages": [
         {
           "antiFeatures": [],
@@ -4486,7 +4411,7 @@
       "sourceUrl": "https://codeberg.org/qwerty287/ftpclient"
     },
     "FadCam": {
-      "line": 275,
+      "line": 274,
       "packages": [
         {
           "antiFeatures": [],
@@ -4516,7 +4441,7 @@
       "sourceUrl": "https://github.com/anonfaded/FadCam"
     },
     "FairEmail": {
-      "line": 396,
+      "line": 395,
       "packages": [
         {
           "antiFeatures": [],
@@ -4541,7 +4466,7 @@
       "sourceUrl": "https://github.com/M66B/FairEmail"
     },
     "FairScan": {
-      "line": 365,
+      "line": 364,
       "packages": [
         {
           "antiFeatures": [],
@@ -4564,7 +4489,7 @@
       "sourceUrl": "https://github.com/pynicolas/FairScan"
     },
     "Falling Blocks": {
-      "line": 1123,
+      "line": 1115,
       "packages": [
         {
           "antiFeatures": [],
@@ -4583,7 +4508,7 @@
       "sourceUrl": "https://github.com/Sajeg/falling-blocks"
     },
     "Fedilab": {
-      "line": 297,
+      "line": 296,
       "packages": [
         {
           "antiFeatures": [],
@@ -4607,7 +4532,7 @@
       "sourceUrl": "https://codeberg.org/tom79/Fedilab"
     },
     "FeedFlow": {
-      "line": 820,
+      "line": 814,
       "packages": [
         {
           "antiFeatures": [],
@@ -4628,7 +4553,7 @@
       "sourceUrl": "https://github.com/prof18/feed-flow"
     },
     "Feeder": {
-      "line": 819,
+      "line": 813,
       "packages": [
         {
           "antiFeatures": [],
@@ -4651,7 +4576,7 @@
       "sourceUrl": "https://github.com/spacecowboy/Feeder"
     },
     "Feeel": {
-      "line": 858,
+      "line": 852,
       "packages": [
         {
           "antiFeatures": [],
@@ -4672,7 +4597,7 @@
       "sourceUrl": "https://gitlab.com/enjoyingfoss/feeel"
     },
     "Fennec": {
-      "line": 231,
+      "line": 230,
       "packages": [
         {
           "antiFeatures": [
@@ -4702,7 +4627,7 @@
       "sourceUrl": "https://hg.mozilla.org/releases/mozilla-esr68"
     },
     "Feudal Tactics": {
-      "line": 1166,
+      "line": 1158,
       "packages": [
         {
           "antiFeatures": [],
@@ -4721,7 +4646,7 @@
       "sourceUrl": "https://github.com/Sesu8642/FeudalTactics"
     },
     "Filester": {
-      "line": 428,
+      "line": 427,
       "packages": [
         {
           "antiFeatures": [
@@ -4741,10 +4666,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/rouzbehzarei/filester"
+      "sourceUrl": "https://github.com/roozbehzarei/filester"
     },
     "Finamp": {
-      "line": 701,
+      "line": 696,
       "packages": [
         {
           "antiFeatures": [],
@@ -4766,7 +4691,7 @@
       "sourceUrl": "https://github.com/finamp-app/finamp"
     },
     "FitoTrack": {
-      "line": 859,
+      "line": 853,
       "packages": [
         {
           "antiFeatures": [],
@@ -4791,7 +4716,7 @@
       "sourceUrl": "https://codeberg.org/jannis/FitoTrack"
     },
     "Flang": {
-      "line": 1075,
+      "line": 1067,
       "packages": [
         {
           "antiFeatures": [],
@@ -4810,7 +4735,7 @@
       "sourceUrl": "https://codeberg.org/jannis/FlangAndroid"
     },
     "Flash Deck": {
-      "line": 464,
+      "line": 463,
       "packages": [
         {
           "antiFeatures": [],
@@ -4832,7 +4757,7 @@
       "sourceUrl": "https://github.com/rh-id/a-flash-deck"
     },
     "FlashDim": {
-      "line": 469,
+      "line": 468,
       "packages": [
         {
           "antiFeatures": [],
@@ -4851,7 +4776,7 @@
       "sourceUrl": "https://github.com/cyb3rko/flashdim"
     },
     "Flashy": {
-      "line": 470,
+      "line": 469,
       "packages": [
         {
           "antiFeatures": [],
@@ -4872,8 +4797,8 @@
       ],
       "sourceUrl": "https://github.com/Crazy-Marvin/Flashy"
     },
-    "Flexify": {
-      "line": 860,
+    "Flex": {
+      "line": 854,
       "packages": [
         {
           "antiFeatures": [],
@@ -4891,7 +4816,7 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/brandonp2412/Flexify"
+      "sourceUrl": "https://github.com/brandonp2412/Flex"
     },
     "Flicky": {
       "line": 165,
@@ -4960,7 +4885,7 @@
       "sourceUrl": "https://github.com/Nandanrmenon/florid"
     },
     "FlorisBoard": {
-      "line": 523,
+      "line": 521,
       "packages": [
         {
           "antiFeatures": [],
@@ -4996,7 +4921,7 @@
       "sourceUrl": "https://github.com/florisboard/florisboard"
     },
     "FlorisBoard (Beta)": {
-      "line": 524,
+      "line": 522,
       "packages": [
         {
           "antiFeatures": [],
@@ -5017,7 +4942,7 @@
       "sourceUrl": "https://github.com/florisboard/florisboard"
     },
     "Flow": {
-      "line": 586,
+      "line": 582,
       "packages": [
         {
           "antiFeatures": [
@@ -5045,10 +4970,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/A-EDev/Flow"
+      "sourceUrl": "https://github.com/Flow-Tube/Flow"
     },
     "Flowit": {
-      "line": 1141,
+      "line": 1133,
       "packages": [
         {
           "antiFeatures": [],
@@ -5067,7 +4992,7 @@
       "sourceUrl": "https://github.com/Flowit-Game/Flowit"
     },
     "FluffyChat": {
-      "line": 613,
+      "line": 608,
       "packages": [
         {
           "antiFeatures": [],
@@ -5094,7 +5019,7 @@
       "sourceUrl": "https://github.com/krille-chan/fluffychat"
     },
     "Flux": {
-      "line": 796,
+      "line": 790,
       "packages": [
         {
           "antiFeatures": [],
@@ -5132,7 +5057,7 @@
       "sourceUrl": "https://github.com/chindaronit/Flux"
     },
     "FocusPodcast": {
-      "line": 776,
+      "line": 770,
       "packages": [
         {
           "antiFeatures": [
@@ -5160,7 +5085,7 @@
       "sourceUrl": "https://github.com/allentown521/FocusPodcast"
     },
     "Fokus Launcher": {
-      "line": 549,
+      "line": 546,
       "packages": [
         {
           "antiFeatures": [],
@@ -5182,7 +5107,7 @@
       "sourceUrl": "https://github.com/luantak/FokusLauncher"
     },
     "Forkgram": {
-      "line": 614,
+      "line": 609,
       "packages": [
         {
           "antiFeatures": [
@@ -5222,7 +5147,7 @@
       "sourceUrl": "https://github.com/Forkgram/TelegramAndroid"
     },
     "Forkyz": {
-      "line": 1177,
+      "line": 1169,
       "packages": [
         {
           "antiFeatures": [
@@ -5245,7 +5170,7 @@
       "sourceUrl": "https://gitlab.com/Hague/forkyz"
     },
     "Fossify Calculator": {
-      "line": 250,
+      "line": 248,
       "packages": [
         {
           "antiFeatures": [],
@@ -5277,7 +5202,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Calculator"
     },
     "Fossify Calendar": {
-      "line": 261,
+      "line": 260,
       "packages": [
         {
           "antiFeatures": [],
@@ -5323,7 +5248,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Calendar"
     },
     "Fossify Camera": {
-      "line": 276,
+      "line": 275,
       "packages": [
         {
           "antiFeatures": [],
@@ -5373,7 +5298,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Camera"
     },
     "Fossify Clock": {
-      "line": 289,
+      "line": 288,
       "packages": [
         {
           "antiFeatures": [],
@@ -5411,7 +5336,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Clock"
     },
     "Fossify Contacts": {
-      "line": 314,
+      "line": 313,
       "packages": [
         {
           "antiFeatures": [],
@@ -5455,7 +5380,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Contacts"
     },
     "Fossify Documents": {
-      "line": 352,
+      "line": 351,
       "packages": [
         {
           "antiFeatures": [],
@@ -5487,7 +5412,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Documents"
     },
     "Fossify File Manager": {
-      "line": 416,
+      "line": 415,
       "packages": [
         {
           "antiFeatures": [],
@@ -5529,7 +5454,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/File-Manager"
     },
     "Fossify Gallery": {
-      "line": 513,
+      "line": 511,
       "packages": [
         {
           "antiFeatures": [],
@@ -5575,7 +5500,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Gallery"
     },
     "Fossify Keyboard": {
-      "line": 525,
+      "line": 523,
       "packages": [
         {
           "antiFeatures": [],
@@ -5613,7 +5538,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Keyboard"
     },
     "Fossify Launcher": {
-      "line": 550,
+      "line": 547,
       "packages": [
         {
           "antiFeatures": [],
@@ -5645,7 +5570,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Launcher"
     },
     "Fossify Music Player": {
-      "line": 686,
+      "line": 681,
       "packages": [
         {
           "antiFeatures": [],
@@ -5687,7 +5612,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Music-Player"
     },
     "Fossify Notes": {
-      "line": 722,
+      "line": 716,
       "packages": [
         {
           "antiFeatures": [],
@@ -5725,7 +5650,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Notes"
     },
     "Fossify Paint": {
-      "line": 475,
+      "line": 474,
       "packages": [
         {
           "antiFeatures": [],
@@ -5763,7 +5688,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Paint"
     },
     "Fossify Phone": {
-      "line": 332,
+      "line": 331,
       "packages": [
         {
           "antiFeatures": [],
@@ -5813,7 +5738,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Phone"
     },
     "Fossify SMS Messenger": {
-      "line": 849,
+      "line": 843,
       "packages": [
         {
           "antiFeatures": [],
@@ -5861,7 +5786,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Messages"
     },
     "Fossify Voice Recorder": {
-      "line": 640,
+      "line": 635,
       "packages": [
         {
           "antiFeatures": [],
@@ -5903,7 +5828,7 @@
       "sourceUrl": "https://github.com/FossifyOrg/Voice-Recorder"
     },
     "FreeDcam": {
-      "line": 277,
+      "line": 276,
       "packages": [
         {
           "antiFeatures": [],
@@ -5929,7 +5854,7 @@
       "sourceUrl": "https://github.com/KillerInk/FreeDcam"
     },
     "FreeOTP+": {
-      "line": 759,
+      "line": 752,
       "packages": [
         {
           "antiFeatures": [],
@@ -5950,7 +5875,7 @@
       "sourceUrl": "https://github.com/helloworld1/FreeOTPPlus"
     },
     "FreePaint": {
-      "line": 476,
+      "line": 475,
       "packages": [
         {
           "antiFeatures": [],
@@ -5969,7 +5894,7 @@
       "sourceUrl": "https://github.com/pastthepixels/FreePaint"
     },
     "FreeTube Android": {
-      "line": 587,
+      "line": 583,
       "packages": [
         {
           "antiFeatures": [
@@ -5992,7 +5917,7 @@
       "sourceUrl": "https://github.com/MarmadileManteater/FreeTubeAndroid"
     },
     "Freebloks": {
-      "line": 1076,
+      "line": 1068,
       "packages": [
         {
           "antiFeatures": [],
@@ -6013,7 +5938,7 @@
       "sourceUrl": "https://github.com/shlusiak/Freebloks-Android"
     },
     "Fulguris Web Browser": {
-      "line": 234,
+      "line": 233,
       "packages": [
         {
           "antiFeatures": [],
@@ -6040,7 +5965,7 @@
       "sourceUrl": "https://github.com/Slion/Fulguris"
     },
     "FutharkBoard": {
-      "line": 526,
+      "line": 524,
       "packages": [
         {
           "antiFeatures": [],
@@ -6056,10 +5981,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/DrMaxNix/futharkboard"
+      "sourceUrl": "https://git.tjdev.de/DrMaxNix/futharkboard"
     },
     "Futon": {
-      "line": 193,
+      "line": 192,
       "packages": [
         {
           "antiFeatures": [
@@ -6125,7 +6050,7 @@
       "sourceUrl": "https://gitlab.com/gdroid/gdroidclient"
     },
     "GCompris": {
-      "line": 1093,
+      "line": 1085,
       "packages": [
         {
           "antiFeatures": [],
@@ -6144,10 +6069,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://invent.kde.org/education/gcompris.git"
+      "sourceUrl": "https://invent.kde.org/education/gcompris"
     },
     "GIF Live Wallpaper": {
-      "line": 1040,
+      "line": 1032,
       "packages": [
         {
           "antiFeatures": [],
@@ -6166,7 +6091,7 @@
       "sourceUrl": "https://github.com/redwarp/gif-wallpaper"
     },
     "Gadgetbridge": {
-      "line": 641,
+      "line": 636,
       "packages": [
         {
           "antiFeatures": [],
@@ -6230,7 +6155,7 @@
       "sourceUrl": "https://codeberg.org/Freeyourgadget/Gadgetbridge"
     },
     "Gauguin": {
-      "line": 1142,
+      "line": 1134,
       "packages": [
         {
           "antiFeatures": [],
@@ -6249,7 +6174,7 @@
       "sourceUrl": "https://github.com/meikpiep/gauguin"
     },
     "Gem Wallet": {
-      "line": 444,
+      "line": 443,
       "packages": [
         {
           "antiFeatures": [
@@ -6272,7 +6197,7 @@
       "sourceUrl": "https://github.com/gemwalletcom/wallet"
     },
     "Geo Share": {
-      "line": 571,
+      "line": 568,
       "packages": [
         {
           "antiFeatures": [
@@ -6312,7 +6237,7 @@
       "sourceUrl": "https://github.com/jakubvalenta/geoshare"
     },
     "Geoperion": {
-      "line": 1094,
+      "line": 1086,
       "packages": [
         {
           "antiFeatures": [],
@@ -6331,7 +6256,7 @@
       "sourceUrl": "https://github.com/vulnerabbity/Geoperion"
     },
     "Geto": {
-      "line": 896,
+      "line": 890,
       "packages": [
         {
           "antiFeatures": [],
@@ -6349,10 +6274,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/JackEblan/Geto"
+      "sourceUrl": "https://github.com/T31n/Geto"
     },
     "Ghost Commander": {
-      "line": 417,
+      "line": 416,
       "packages": [
         {
           "antiFeatures": [],
@@ -6376,7 +6301,7 @@
       "sourceUrl": "https://sourceforge.net/p/ghostcommander/svn/HEAD/tree"
     },
     "GifBoard": {
-      "line": 527,
+      "line": 525,
       "packages": [
         {
           "antiFeatures": [
@@ -6398,7 +6323,7 @@
       "sourceUrl": "https://github.com/gifboard/gifboard"
     },
     "Git+ Coach": {
-      "line": 838,
+      "line": 832,
       "packages": [
         {
           "antiFeatures": [],
@@ -6417,7 +6342,7 @@
       "sourceUrl": "https://github.com/vishal2376/git-coach"
     },
     "Godot Editor": {
-      "line": 319,
+      "line": 318,
       "packages": [
         {
           "antiFeatures": [],
@@ -6441,7 +6366,7 @@
       "sourceUrl": "https://github.com/godotengine/godot"
     },
     "Goodtime": {
-      "line": 642,
+      "line": 637,
       "packages": [
         {
           "antiFeatures": [],
@@ -6459,10 +6384,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/goodtime-productivity/Goodtime"
+      "sourceUrl": "https://github.com/adrcotfas/goodtime"
     },
     "Gramophone": {
-      "line": 687,
+      "line": 682,
       "packages": [
         {
           "antiFeatures": [],
@@ -6506,7 +6431,7 @@
       "sourceUrl": "https://github.com/FoedusProgramme/Gramophone"
     },
     "GraphHopper Maps": {
-      "line": 572,
+      "line": 569,
       "packages": [
         {
           "antiFeatures": [],
@@ -6528,7 +6453,7 @@
       "sourceUrl": "https://github.com/boldtrn/graphhopper-maps-capacitor"
     },
     "GreenStash": {
-      "line": 445,
+      "line": 444,
       "packages": [
         {
           "antiFeatures": [],
@@ -6549,7 +6474,7 @@
       "sourceUrl": "https://github.com/Pool-Of-Tears/GreenStash"
     },
     "Grit": {
-      "line": 484,
+      "line": 483,
       "packages": [
         {
           "antiFeatures": [],
@@ -6570,7 +6495,7 @@
       "sourceUrl": "https://github.com/shub39/Grit"
     },
     "Gurgle": {
-      "line": 1178,
+      "line": 1170,
       "packages": [
         {
           "antiFeatures": [],
@@ -6589,7 +6514,7 @@
       "sourceUrl": "https://github.com/billthefarmer/gurgle"
     },
     "Habit-Maker": {
-      "line": 485,
+      "line": 484,
       "packages": [
         {
           "antiFeatures": [],
@@ -6625,7 +6550,7 @@
       "sourceUrl": "https://github.com/dessalines/habit-maker"
     },
     "Hacki": {
-      "line": 298,
+      "line": 297,
       "packages": [
         {
           "antiFeatures": [
@@ -6651,7 +6576,7 @@
       "sourceUrl": "https://github.com/Livinglist/Hacki"
     },
     "Halma": {
-      "line": 1077,
+      "line": 1069,
       "packages": [
         {
           "antiFeatures": [],
@@ -6670,7 +6595,7 @@
       "sourceUrl": "https://github.com/Crazy-Marvin/Halma"
     },
     "HandyNewsReader": {
-      "line": 821,
+      "line": 815,
       "packages": [
         {
           "antiFeatures": [
@@ -6694,7 +6619,7 @@
       "sourceUrl": "https://github.com/yanus171/Handy-News-Reader"
     },
     "Headwind MDM Agent": {
-      "line": 897,
+      "line": 891,
       "packages": [
         {
           "antiFeatures": [],
@@ -6725,7 +6650,7 @@
       "sourceUrl": "https://github.com/h-mdm/hmdm-android"
     },
     "HeliBoard": {
-      "line": 528,
+      "line": 526,
       "packages": [
         {
           "antiFeatures": [],
@@ -6758,10 +6683,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/Helium314/HeliBoard"
+      "sourceUrl": "https://github.com/HeliBorg/HeliBoard"
     },
     "Helio": {
-      "line": 668,
+      "line": 663,
       "packages": [
         {
           "antiFeatures": [],
@@ -6784,7 +6709,7 @@
       "sourceUrl": "https://github.com/helio-fm/helio-sequencer"
     },
     "Hex Launcher": {
-      "line": 551,
+      "line": 548,
       "packages": [
         {
           "antiFeatures": [],
@@ -6803,7 +6728,7 @@
       "sourceUrl": "https://github.com/MrMannWood/launcher"
     },
     "HexViewer": {
-      "line": 976,
+      "line": 969,
       "packages": [
         {
           "antiFeatures": [],
@@ -6825,7 +6750,7 @@
       "sourceUrl": "https://github.com/Keidan/HexViewer"
     },
     "Hexpress": {
-      "line": 669,
+      "line": 664,
       "packages": [
         {
           "antiFeatures": [],
@@ -6846,7 +6771,7 @@
       "sourceUrl": "https://github.com/jmiskovic/hexpress"
     },
     "Home Assistant": {
-      "line": 202,
+      "line": 201,
       "packages": [
         {
           "antiFeatures": [],
@@ -6878,7 +6803,7 @@
       "sourceUrl": "https://github.com/home-assistant/android"
     },
     "Husky": {
-      "line": 299,
+      "line": 298,
       "packages": [
         {
           "antiFeatures": [],
@@ -6905,7 +6830,7 @@
       "sourceUrl": "https://github.com/captainepoch/husky"
     },
     "IVPN": {
-      "line": 1022,
+      "line": 1015,
       "packages": [
         {
           "antiFeatures": [
@@ -6931,7 +6856,7 @@
       "sourceUrl": "https://github.com/ivpn/android-app"
     },
     "Image Toolbox": {
-      "line": 502,
+      "line": 501,
       "packages": [
         {
           "antiFeatures": [],
@@ -6979,7 +6904,7 @@
       "sourceUrl": "https://github.com/T8RIN/ImageToolbox"
     },
     "ImagePipe": {
-      "line": 503,
+      "line": 502,
       "packages": [
         {
           "antiFeatures": [],
@@ -7002,7 +6927,7 @@
       "sourceUrl": "https://codeberg.org/Starfish/Imagepipe"
     },
     "Immich": {
-      "line": 514,
+      "line": 512,
       "packages": [
         {
           "antiFeatures": [],
@@ -7031,7 +6956,7 @@
       "sourceUrl": "https://github.com/immich-app/immich"
     },
     "Indic Keyboard": {
-      "line": 529,
+      "line": 527,
       "packages": [
         {
           "antiFeatures": [],
@@ -7053,7 +6978,7 @@
       "sourceUrl": "https://gitlab.com/indicproject/indic-keyboard"
     },
     "InnerTune": {
-      "line": 702,
+      "line": 697,
       "packages": [
         {
           "antiFeatures": [
@@ -7093,7 +7018,7 @@
       "sourceUrl": "https://github.com/z-huang/InnerTune"
     },
     "InnerTune (Fork)": {
-      "line": 703,
+      "line": 698,
       "packages": [
         {
           "antiFeatures": [
@@ -7116,7 +7041,7 @@
       "sourceUrl": "https://github.com/Malopieds/InnerTune"
     },
     "Insular": {
-      "line": 830,
+      "line": 824,
       "packages": [
         {
           "antiFeatures": [],
@@ -7138,7 +7063,7 @@
       "sourceUrl": "https://gitlab.com/secure-system/Insular"
     },
     "Inure App Manager (Trial)": {
-      "line": 898,
+      "line": 892,
       "packages": [
         {
           "antiFeatures": [
@@ -7183,7 +7108,7 @@
       "sourceUrl": "https://github.com/Hamza417/Inure"
     },
     "InviZible Pro": {
-      "line": 977,
+      "line": 970,
       "packages": [
         {
           "antiFeatures": [],
@@ -7206,7 +7131,7 @@
       "sourceUrl": "https://github.com/Gedsh/InviZible"
     },
     "Is Your Password Secure?": {
-      "line": 760,
+      "line": 753,
       "packages": [
         {
           "antiFeatures": [],
@@ -7280,7 +7205,7 @@
       "sourceUrl": "https://gitlab.com/sunilpaulmathew/izzyondroid"
     },
     "J2ME Loader": {
-      "line": 1106,
+      "line": 1098,
       "packages": [
         {
           "antiFeatures": [],
@@ -7307,7 +7232,7 @@
       "sourceUrl": "https://github.com/nikita36078/J2ME-Loader"
     },
     "Jami": {
-      "line": 616,
+      "line": 611,
       "packages": [
         {
           "antiFeatures": [],
@@ -7334,7 +7259,7 @@
       "sourceUrl": "https://git.jami.net/savoirfairelinux/jami-client-android"
     },
     "Jellyfin": {
-      "line": 588,
+      "line": 584,
       "packages": [
         {
           "antiFeatures": [],
@@ -7355,7 +7280,7 @@
       "sourceUrl": "https://github.com/jellyfin/jellyfin-android"
     },
     "Jerboa": {
-      "line": 301,
+      "line": 300,
       "packages": [
         {
           "antiFeatures": [],
@@ -7396,10 +7321,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/dessalines/jerboa"
+      "sourceUrl": "https://github.com/LemmyNet/jerboa"
     },
     "Jitsi Meet": {
-      "line": 617,
+      "line": 612,
       "packages": [
         {
           "antiFeatures": [],
@@ -7424,7 +7349,7 @@
       "sourceUrl": "https://github.com/jitsi/jitsi-meet"
     },
     "Joplin": {
-      "line": 723,
+      "line": 717,
       "packages": [
         {
           "antiFeatures": [],
@@ -7450,7 +7375,7 @@
       "sourceUrl": "https://github.com/laurent22/joplin"
     },
     "Jotter": {
-      "line": 724,
+      "line": 718,
       "packages": [
         {
           "antiFeatures": [],
@@ -7469,7 +7394,7 @@
       "sourceUrl": "https://github.com/OpenAppsLabs/Jotter"
     },
     "Json List": {
-      "line": 978,
+      "line": 971,
       "packages": [
         {
           "antiFeatures": [],
@@ -7485,10 +7410,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/SlaVcE14/JsonList"
+      "sourceUrl": "https://github.com/SJ14Apps/JsonList"
     },
     "Just (Video) Player": {
-      "line": 1010,
+      "line": 1003,
       "packages": [
         {
           "antiFeatures": [],
@@ -7512,7 +7437,7 @@
       "sourceUrl": "https://github.com/moneytoo/Player"
     },
     "Just Delete Me": {
-      "line": 643,
+      "line": 638,
       "packages": [
         {
           "antiFeatures": [],
@@ -7531,7 +7456,7 @@
       "sourceUrl": "https://github.com/AmanoTeam/JustDeleteMe"
     },
     "K-9 Mail": {
-      "line": 397,
+      "line": 396,
       "packages": [
         {
           "antiFeatures": [],
@@ -7551,10 +7476,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/thundernest/k-9"
+      "sourceUrl": "https://github.com/thunderbird/thunderbird-android"
     },
     "KDE Connect": {
-      "line": 430,
+      "line": 429,
       "packages": [
         {
           "antiFeatures": [],
@@ -7590,7 +7515,7 @@
       "sourceUrl": "https://invent.kde.org/network/kdeconnect-android"
     },
     "KISS": {
-      "line": 552,
+      "line": 549,
       "packages": [
         {
           "antiFeatures": [],
@@ -7613,7 +7538,7 @@
       "sourceUrl": "https://kisslauncher.com"
     },
     "KOReader": {
-      "line": 353,
+      "line": 352,
       "packages": [
         {
           "antiFeatures": [],
@@ -7637,7 +7562,7 @@
       "sourceUrl": "https://github.com/koreader/koreader"
     },
     "Kahon": {
-      "line": 194,
+      "line": 193,
       "packages": [
         {
           "antiFeatures": [],
@@ -7660,7 +7585,7 @@
       "sourceUrl": "https://github.com/AmanoTeam/Kahon"
     },
     "Karma Firewall": {
-      "line": 456,
+      "line": 455,
       "packages": [
         {
           "antiFeatures": [],
@@ -7676,10 +7601,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/nightflame2/karma-firewall"
+      "sourceUrl": "https://github.com/StarGW-net/karma-firewall"
     },
     "KashCal": {
-      "line": 262,
+      "line": 261,
       "packages": [
         {
           "antiFeatures": [],
@@ -7723,7 +7648,7 @@
       "sourceUrl": "https://github.com/KashCal/KashCal"
     },
     "KeePassDX": {
-      "line": 761,
+      "line": 754,
       "packages": [
         {
           "antiFeatures": [],
@@ -7759,7 +7684,7 @@
       "sourceUrl": "https://github.com/Kunzisoft/KeePassDX"
     },
     "Keep Alive": {
-      "line": 979,
+      "line": 972,
       "packages": [
         {
           "antiFeatures": [],
@@ -7787,7 +7712,7 @@
       "sourceUrl": "https://github.com/keepalivedev/KeepAlive"
     },
     "KernelSU": {
-      "line": 1187,
+      "line": 1179,
       "packages": [
         {
           "antiFeatures": [],
@@ -7808,7 +7733,7 @@
       "sourceUrl": "https://kernelsu.org"
     },
     "Key Mapper": {
-      "line": 980,
+      "line": 973,
       "packages": [
         {
           "antiFeatures": [
@@ -7840,7 +7765,7 @@
       "sourceUrl": "https://github.com/keymapperorg/KeyMapper"
     },
     "KeyStoreViewer": {
-      "line": 981,
+      "line": 974,
       "packages": [
         {
           "antiFeatures": [],
@@ -7861,7 +7786,7 @@
       "sourceUrl": "https://github.com/qdsfdhvh/KeyStoreViewer"
     },
     "Keyoxide": {
-      "line": 762,
+      "line": 755,
       "packages": [
         {
           "antiFeatures": [],
@@ -7879,10 +7804,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://codeberg.org/keyoxide/keyoxide-flutter"
+      "sourceUrl": "https://codeberg.org/Berker/keyoxide-flutter"
     },
     "Kodi": {
-      "line": 1011,
+      "line": 1004,
       "packages": [
         {
           "antiFeatures": [],
@@ -7906,7 +7831,7 @@
       "sourceUrl": "https://github.com/xbmc/xbmc"
     },
     "Koler": {
-      "line": 333,
+      "line": 332,
       "packages": [
         {
           "antiFeatures": [],
@@ -7958,7 +7883,7 @@
       "sourceUrl": "https://github.com/komi-store/komi-store"
     },
     "Kompact": {
-      "line": 504,
+      "line": 503,
       "packages": [
         {
           "antiFeatures": [],
@@ -7980,7 +7905,7 @@
       "sourceUrl": "https://git.naxod.com/luca/Kompact"
     },
     "Koofr Vault": {
-      "line": 408,
+      "line": 407,
       "packages": [
         {
           "antiFeatures": [
@@ -8005,7 +7930,7 @@
       "sourceUrl": "https://github.com/koofr/vault"
     },
     "Kore": {
-      "line": 1012,
+      "line": 1005,
       "packages": [
         {
           "antiFeatures": [],
@@ -8032,7 +7957,7 @@
       "sourceUrl": "https://github.com/xbmc/Kore"
     },
     "Kreate": {
-      "line": 705,
+      "line": 700,
       "packages": [
         {
           "antiFeatures": [
@@ -8059,7 +7984,7 @@
       "sourceUrl": "https://github.com/knighthat/Kreate"
     },
     "Krita": {
-      "line": 477,
+      "line": 476,
       "packages": [
         {
           "antiFeatures": [],
@@ -8081,7 +8006,7 @@
       "sourceUrl": "https://invent.kde.org/graphics/krita"
     },
     "KryptEY": {
-      "line": 530,
+      "line": 528,
       "packages": [
         {
           "antiFeatures": [],
@@ -8100,7 +8025,7 @@
       "sourceUrl": "https://github.com/amnesica/KryptEY"
     },
     "Kvaesitso": {
-      "line": 553,
+      "line": 550,
       "packages": [
         {
           "antiFeatures": [
@@ -8159,7 +8084,7 @@
       "sourceUrl": "https://kvaesitso.mm20.de"
     },
     "KyuubiMask": {
-      "line": 788,
+      "line": 782,
       "packages": [
         {
           "antiFeatures": [],
@@ -8180,7 +8105,7 @@
       "sourceUrl": "https://github.com/soraiyu/KyuubiMask"
     },
     "LANShield": {
-      "line": 457,
+      "line": 456,
       "packages": [
         {
           "antiFeatures": [],
@@ -8201,7 +8126,7 @@
       "sourceUrl": "https://github.com/DistriNet/LANShield"
     },
     "Lato": {
-      "line": 1155,
+      "line": 1147,
       "packages": [
         {
           "antiFeatures": [],
@@ -8220,7 +8145,7 @@
       "sourceUrl": "https://gitlab.com/ar-/lato"
     },
     "Launch Chat": {
-      "line": 618,
+      "line": 613,
       "packages": [
         {
           "antiFeatures": [
@@ -8245,7 +8170,7 @@
       "sourceUrl": "https://github.com/vinaygopinath/launch-chat"
     },
     "LaunchTime": {
-      "line": 554,
+      "line": 551,
       "packages": [
         {
           "antiFeatures": [],
@@ -8269,7 +8194,7 @@
       "sourceUrl": "https://github.com/quaap/LaunchTime"
     },
     "Lawnchair": {
-      "line": 555,
+      "line": 552,
       "packages": [
         {
           "antiFeatures": [],
@@ -8297,7 +8222,7 @@
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnchair"
     },
     "Lawnicons": {
-      "line": 495,
+      "line": 494,
       "packages": [
         {
           "antiFeatures": [],
@@ -8318,7 +8243,7 @@
       "sourceUrl": "https://github.com/LawnchairLauncher/lawnicons"
     },
     "LeanType": {
-      "line": 531,
+      "line": 529,
       "packages": [
         {
           "antiFeatures": [],
@@ -8342,7 +8267,7 @@
       "sourceUrl": "https://github.com/LeanBitLab/LeanType"
     },
     "LearnTube": {
-      "line": 593,
+      "line": 589,
       "packages": [
         {
           "antiFeatures": [
@@ -8368,7 +8293,7 @@
       "sourceUrl": "https://github.com/akshvaishnav21/LearnTube"
     },
     "Lemuroid": {
-      "line": 1107,
+      "line": 1099,
       "packages": [
         {
           "antiFeatures": [
@@ -8394,7 +8319,7 @@
       "sourceUrl": "https://github.com/Swordfish90/Lemuroid"
     },
     "Leon": {
-      "line": 953,
+      "line": 946,
       "packages": [
         {
           "antiFeatures": [],
@@ -8423,10 +8348,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/svenjacobs/leon"
+      "sourceUrl": "https://github.com/leon-cleaning-services/leon"
     },
     "Levyra": {
-      "line": 706,
+      "line": 701,
       "packages": [
         {
           "antiFeatures": [
@@ -8454,7 +8379,7 @@
       "sourceUrl": "https://github.com/LUC4N3X/Levyra-deepsound"
     },
     "Lexica": {
-      "line": 1179,
+      "line": 1171,
       "packages": [
         {
           "antiFeatures": [],
@@ -8473,7 +8398,7 @@
       "sourceUrl": "https://github.com/lexica/lexica"
     },
     "LibChecker": {
-      "line": 899,
+      "line": 893,
       "packages": [
         {
           "antiFeatures": [
@@ -8511,7 +8436,7 @@
       "sourceUrl": "https://github.com/zhaobozhen/LibChecker"
     },
     "Libre Camera": {
-      "line": 278,
+      "line": 277,
       "packages": [
         {
           "antiFeatures": [],
@@ -8534,10 +8459,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/iakmds/librecamera"
+      "sourceUrl": "https://github.com/iakdis/librecamera"
     },
     "Libre Librivox listener": {
-      "line": 777,
+      "line": 771,
       "packages": [
         {
           "antiFeatures": [
@@ -8558,7 +8483,7 @@
       "sourceUrl": "https://gitlab.com/libre-librivox-listener/libre-librivox-listener"
     },
     "LibreCuts": {
-      "line": 1003,
+      "line": 996,
       "packages": [
         {
           "antiFeatures": [],
@@ -8584,7 +8509,7 @@
       "sourceUrl": "https://github.com/tharunbirla/LibreCuts"
     },
     "LibreOffice Viewer": {
-      "line": 748,
+      "line": 742,
       "packages": [
         {
           "antiFeatures": [],
@@ -8603,7 +8528,7 @@
       "sourceUrl": "https://www.libreoffice.org/download-other/#android-ios"
     },
     "LibreSudoku": {
-      "line": 1143,
+      "line": 1135,
       "packages": [
         {
           "antiFeatures": [],
@@ -8619,10 +8544,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/kaajjo/Libre-Sudoku"
+      "sourceUrl": "https://github.com/kaajjo/LibreSudoku"
     },
     "LibreTorrent": {
-      "line": 379,
+      "line": 378,
       "packages": [
         {
           "antiFeatures": [],
@@ -8646,7 +8571,7 @@
       "sourceUrl": "https://github.com/proninyaroslav/libretorrent"
     },
     "LibreTube": {
-      "line": 589,
+      "line": 585,
       "packages": [
         {
           "antiFeatures": [
@@ -8686,7 +8611,7 @@
       "sourceUrl": "https://github.com/libre-tube/LibreTube"
     },
     "Librera Reader": {
-      "line": 354,
+      "line": 353,
       "packages": [
         {
           "antiFeatures": [],
@@ -8710,7 +8635,7 @@
       "sourceUrl": "https://github.com/foobnix/LibreraReader"
     },
     "Lichess": {
-      "line": 1078,
+      "line": 1070,
       "packages": [
         {
           "antiFeatures": [
@@ -8734,7 +8659,7 @@
       "sourceUrl": "https://github.com/lichess-org/mobile"
     },
     "Liedgutverzeichnis": {
-      "line": 670,
+      "line": 665,
       "packages": [
         {
           "antiFeatures": [
@@ -8755,7 +8680,7 @@
       "sourceUrl": "https://codeberg.org/LiedgutDatenbank/Liedgutverzeichnis"
     },
     "Lightning": {
-      "line": 236,
+      "line": 235,
       "packages": [
         {
           "antiFeatures": [],
@@ -8780,7 +8705,7 @@
       "sourceUrl": "https://github.com/anthonycr/Lightning-Browser"
     },
     "LinkHub": {
-      "line": 644,
+      "line": 639,
       "packages": [
         {
           "antiFeatures": [],
@@ -8802,7 +8727,7 @@
       "sourceUrl": "https://github.com/AmrDeveloper/LinkHub"
     },
     "LinkSheet": {
-      "line": 954,
+      "line": 947,
       "packages": [
         {
           "antiFeatures": [],
@@ -8825,7 +8750,7 @@
       "sourceUrl": "https://github.com/LinkSheet/LinkSheet"
     },
     "Linkora": {
-      "line": 982,
+      "line": 975,
       "packages": [
         {
           "antiFeatures": [],
@@ -8848,7 +8773,7 @@
       "sourceUrl": "https://github.com/LinkoraApp/Linkora"
     },
     "Linux Command Library": {
-      "line": 839,
+      "line": 833,
       "packages": [
         {
           "antiFeatures": [],
@@ -8867,7 +8792,7 @@
       "sourceUrl": "https://github.com/SimonSchubert/LinuxCommandLibrary"
     },
     "Little File Explorer": {
-      "line": 418,
+      "line": 417,
       "packages": [
         {
           "antiFeatures": [],
@@ -8890,7 +8815,7 @@
       "sourceUrl": "https://github.com/martinmimigames/little-file-explorer"
     },
     "Litube": {
-      "line": 590,
+      "line": 586,
       "packages": [
         {
           "antiFeatures": [
@@ -8916,7 +8841,7 @@
       "sourceUrl": "https://github.com/HydeYYHH/litube"
     },
     "Local Material Notes": {
-      "line": 726,
+      "line": 720,
       "packages": [
         {
           "antiFeatures": [],
@@ -8948,7 +8873,7 @@
       "sourceUrl": "https://github.com/maelchiotti/LocalMaterialNotes"
     },
     "LocalSend": {
-      "line": 431,
+      "line": 430,
       "packages": [
         {
           "antiFeatures": [],
@@ -8973,7 +8898,7 @@
       "sourceUrl": "https://github.com/localsend/localsend"
     },
     "LogFox": {
-      "line": 900,
+      "line": 894,
       "packages": [
         {
           "antiFeatures": [],
@@ -9009,7 +8934,7 @@
       "sourceUrl": "https://github.com/F0x1d/LogFox"
     },
     "Logseq": {
-      "line": 727,
+      "line": 721,
       "packages": [
         {
           "antiFeatures": [],
@@ -9036,7 +8961,7 @@
       "sourceUrl": "https://github.com/logseq/logseq"
     },
     "Loop Habit Tracker": {
-      "line": 486,
+      "line": 485,
       "packages": [
         {
           "antiFeatures": [],
@@ -9057,7 +8982,7 @@
       "sourceUrl": "https://github.com/iSoron/uhabits"
     },
     "Ltt.rs": {
-      "line": 399,
+      "line": 398,
       "packages": [
         {
           "antiFeatures": [],
@@ -9078,7 +9003,7 @@
       "sourceUrl": "https://codeberg.org/iNPUTmice/lttrs-android"
     },
     "Luanti": {
-      "line": 1124,
+      "line": 1116,
       "packages": [
         {
           "antiFeatures": [],
@@ -9096,10 +9021,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/minetest/minetest"
+      "sourceUrl": "https://github.com/luanti-org/luanti"
     },
     "Lumolight": {
-      "line": 471,
+      "line": 470,
       "packages": [
         {
           "antiFeatures": [],
@@ -9135,7 +9060,7 @@
       "sourceUrl": "https://github.com/BitMavrick/Lumolight"
     },
     "Lunar Launcher": {
-      "line": 556,
+      "line": 553,
       "packages": [
         {
           "antiFeatures": [],
@@ -9159,7 +9084,7 @@
       "sourceUrl": "https://github.com/iamrasel/lunar-launcher"
     },
     "LxReader": {
-      "line": 355,
+      "line": 354,
       "packages": [
         {
           "antiFeatures": [],
@@ -9183,7 +9108,7 @@
       "sourceUrl": "https://gitlab.com/coolreader-ng/lxreader"
     },
     "L\u00d7Box": {
-      "line": 1023,
+      "line": 1016,
       "packages": [
         {
           "antiFeatures": [],
@@ -9210,7 +9135,7 @@
       "sourceUrl": "https://github.com/Leadaxe/LxBox"
     },
     "MBCompass": {
-      "line": 573,
+      "line": 570,
       "packages": [
         {
           "antiFeatures": [],
@@ -9250,7 +9175,7 @@
       "sourceUrl": "https://github.com/CompassMB/MBCompass"
     },
     "MJ PDF Reader": {
-      "line": 356,
+      "line": 355,
       "packages": [
         {
           "antiFeatures": [],
@@ -9273,7 +9198,7 @@
       "sourceUrl": "https://gitlab.com/mudlej_android/mj_pdf_reader"
     },
     "MTG Familiar": {
-      "line": 1086,
+      "line": 1078,
       "packages": [
         {
           "antiFeatures": [],
@@ -9296,7 +9221,7 @@
       "sourceUrl": "https://github.com/AEFeinstein/mtg-familiar"
     },
     "Magisk": {
-      "line": 1188,
+      "line": 1180,
       "packages": [
         {
           "antiFeatures": [],
@@ -9336,7 +9261,7 @@
       "sourceUrl": "https://github.com/topjohnwu/Magisk"
     },
     "MakeACopy": {
-      "line": 366,
+      "line": 365,
       "packages": [
         {
           "antiFeatures": [],
@@ -9357,7 +9282,7 @@
       "sourceUrl": "https://github.com/egdels/makeacopy"
     },
     "Markor": {
-      "line": 728,
+      "line": 722,
       "packages": [
         {
           "antiFeatures": [],
@@ -9380,7 +9305,7 @@
       "sourceUrl": "https://github.com/gsantner/markor"
     },
     "Mastodon": {
-      "line": 620,
+      "line": 615,
       "packages": [
         {
           "antiFeatures": [
@@ -9424,7 +9349,7 @@
       "sourceUrl": "https://github.com/mastodon/mastodon-android"
     },
     "Material Files": {
-      "line": 419,
+      "line": 418,
       "packages": [
         {
           "antiFeatures": [],
@@ -9448,7 +9373,7 @@
       "sourceUrl": "https://github.com/zhanghai/MaterialFiles"
     },
     "Materialious": {
-      "line": 591,
+      "line": 587,
       "packages": [
         {
           "antiFeatures": [],
@@ -9486,7 +9411,7 @@
       "sourceUrl": "https://github.com/Materialious/Materialious"
     },
     "Materials Live Wallpaper": {
-      "line": 1041,
+      "line": 1033,
       "packages": [
         {
           "antiFeatures": [],
@@ -9507,7 +9432,7 @@
       "sourceUrl": "https://github.com/Reminimalism/MaterialsLiveWallpaper"
     },
     "Mauth": {
-      "line": 763,
+      "line": 756,
       "packages": [
         {
           "antiFeatures": [],
@@ -9528,7 +9453,7 @@
       "sourceUrl": "https://github.com/X1nto/Mauth"
     },
     "MedTimer": {
-      "line": 863,
+      "line": 857,
       "packages": [
         {
           "antiFeatures": [],
@@ -9564,7 +9489,7 @@
       "sourceUrl": "https://github.com/Futsch1/medTimer"
     },
     "Meditation": {
-      "line": 862,
+      "line": 856,
       "packages": [
         {
           "antiFeatures": [],
@@ -9585,7 +9510,7 @@
       "sourceUrl": "https://github.com/nyxkn/meditation"
     },
     "Memento": {
-      "line": 729,
+      "line": 723,
       "packages": [
         {
           "antiFeatures": [],
@@ -9607,7 +9532,7 @@
       "sourceUrl": "https://github.com/mwarning/Memento"
     },
     "Mental Math": {
-      "line": 1095,
+      "line": 1087,
       "packages": [
         {
           "antiFeatures": [],
@@ -9628,7 +9553,7 @@
       "sourceUrl": "https://codeberg.org/Mental-Math/MentalMath"
     },
     "Mercurygram": {
-      "line": 622,
+      "line": 617,
       "packages": [
         {
           "antiFeatures": [
@@ -9667,7 +9592,7 @@
       "sourceUrl": "https://github.com/Mercurygram/Mercurygram"
     },
     "Meshenger": {
-      "line": 623,
+      "line": 618,
       "packages": [
         {
           "antiFeatures": [],
@@ -9693,7 +9618,7 @@
       "sourceUrl": "https://github.com/meshenger-app/meshenger-android"
     },
     "Messages": {
-      "line": 851,
+      "line": 845,
       "packages": [
         {
           "antiFeatures": [],
@@ -9724,7 +9649,7 @@
       "sourceUrl": "https://github.com/an1ndra/Messages"
     },
     "Metadata Remover": {
-      "line": 505,
+      "line": 504,
       "packages": [
         {
           "antiFeatures": [],
@@ -9743,7 +9668,7 @@
       "sourceUrl": "https://github.com/Crazy-Marvin/MetadataRemover"
     },
     "Metrolist": {
-      "line": 707,
+      "line": 702,
       "packages": [
         {
           "antiFeatures": [
@@ -9767,10 +9692,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/mostafaalagamy/Metrolist"
+      "sourceUrl": "https://github.com/MetrolistGroup/Metrolist"
     },
     "Metronome": {
-      "line": 671,
+      "line": 666,
       "packages": [
         {
           "antiFeatures": [],
@@ -9791,7 +9716,7 @@
       "sourceUrl": "https://github.com/thetwom/toc2"
     },
     "Middor": {
-      "line": 983,
+      "line": 976,
       "packages": [
         {
           "antiFeatures": [],
@@ -9829,7 +9754,7 @@
       "sourceUrl": "https://github.com/nktnet1/middor"
     },
     "Mill": {
-      "line": 1080,
+      "line": 1072,
       "packages": [
         {
           "antiFeatures": [],
@@ -9852,7 +9777,7 @@
       "sourceUrl": "https://github.com/calcitem/Sanmill"
     },
     "Mindustry": {
-      "line": 1167,
+      "line": 1159,
       "packages": [
         {
           "antiFeatures": [],
@@ -9874,7 +9799,7 @@
       "sourceUrl": "https://github.com/Anuken/Mindustry"
     },
     "Minesweeper: Antimine": {
-      "line": 1144,
+      "line": 1136,
       "packages": [
         {
           "antiFeatures": [],
@@ -9893,7 +9818,7 @@
       "sourceUrl": "https://github.com/lucasnlm/antimine-android"
     },
     "Miniter": {
-      "line": 1004,
+      "line": 997,
       "packages": [
         {
           "antiFeatures": [],
@@ -9918,7 +9843,7 @@
       "sourceUrl": "https://github.com/mlm-games/miniter"
     },
     "Minute Maze": {
-      "line": 1145,
+      "line": 1137,
       "packages": [
         {
           "antiFeatures": [],
@@ -9937,7 +9862,7 @@
       "sourceUrl": "https://gitlab.com/ygingras/minute-maze"
     },
     "Moe Memos": {
-      "line": 730,
+      "line": 724,
       "packages": [
         {
           "antiFeatures": [],
@@ -9959,7 +9884,7 @@
       "sourceUrl": "https://github.com/mudkipme/MoeMemosAndroid"
     },
     "Money Manager Ex": {
-      "line": 446,
+      "line": 445,
       "packages": [
         {
           "antiFeatures": [
@@ -9984,7 +9909,7 @@
       "sourceUrl": "https://github.com/moneymanagerex/android-money-manager-ex"
     },
     "Monocles Browser": {
-      "line": 237,
+      "line": 236,
       "packages": [
         {
           "antiFeatures": [],
@@ -10003,7 +9928,7 @@
       "sourceUrl": "https://codeberg.org/monocles/monocles_browser"
     },
     "Moonlight": {
-      "line": 645,
+      "line": 640,
       "packages": [
         {
           "antiFeatures": [],
@@ -10022,7 +9947,7 @@
       "sourceUrl": "https://github.com/moonlight-stream/moonlight-android"
     },
     "Moshidon": {
-      "line": 621,
+      "line": 616,
       "packages": [
         {
           "antiFeatures": [],
@@ -10064,7 +9989,7 @@
       "sourceUrl": "https://github.com/LucasGGamerM/moshidon"
     },
     "Motion Eye": {
-      "line": 646,
+      "line": 641,
       "packages": [
         {
           "antiFeatures": [],
@@ -10086,7 +10011,7 @@
       "sourceUrl": "https://github.com/JairajJangle/motioneye-android"
     },
     "MovieFlix": {
-      "line": 658,
+      "line": 653,
       "packages": [
         {
           "antiFeatures": [
@@ -10124,7 +10049,7 @@
       "sourceUrl": "https://github.com/shalenMathew/MovieFlix_App"
     },
     "MuPDF": {
-      "line": 357,
+      "line": 356,
       "packages": [
         {
           "antiFeatures": [],
@@ -10145,7 +10070,7 @@
       "sourceUrl": "https://mupdf.com"
     },
     "Mullvad": {
-      "line": 1024,
+      "line": 1017,
       "packages": [
         {
           "antiFeatures": [
@@ -10168,7 +10093,7 @@
       "sourceUrl": "https://github.com/mullvad/mullvadvpn-app"
     },
     "Mumla": {
-      "line": 625,
+      "line": 620,
       "packages": [
         {
           "antiFeatures": [],
@@ -10193,7 +10118,7 @@
       "sourceUrl": "https://gitlab.com/quite/mumla"
     },
     "Murine Launcher": {
-      "line": 557,
+      "line": 554,
       "packages": [
         {
           "antiFeatures": [],
@@ -10225,7 +10150,7 @@
       "sourceUrl": "https://github.com/alesimula/Murine-launcher"
     },
     "Musekit": {
-      "line": 672,
+      "line": 667,
       "packages": [
         {
           "antiFeatures": [],
@@ -10258,10 +10183,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/Kwasow/Musekit"
+      "sourceUrl": "https://codeberg.org/kwasow/Musekit"
     },
     "Musify": {
-      "line": 709,
+      "line": 704,
       "packages": [
         {
           "antiFeatures": [
@@ -10295,7 +10220,7 @@
       "sourceUrl": "https://github.com/gokadzev/Musify"
     },
     "My Expenses": {
-      "line": 447,
+      "line": 446,
       "packages": [
         {
           "antiFeatures": [],
@@ -10320,7 +10245,7 @@
       "sourceUrl": "https://github.com/mtotschnig/MyExpenses"
     },
     "Myne": {
-      "line": 380,
+      "line": 379,
       "packages": [
         {
           "antiFeatures": [
@@ -10356,7 +10281,7 @@
       "sourceUrl": "https://github.com/Pool-Of-Tears/Myne"
     },
     "Mysterium VPN": {
-      "line": 1025,
+      "line": 1018,
       "packages": [
         {
           "antiFeatures": [],
@@ -10379,7 +10304,7 @@
       "sourceUrl": "https://github.com/mysteriumnetwork/mysterium-vpn-mobile"
     },
     "N-Zik": {
-      "line": 710,
+      "line": 705,
       "packages": [
         {
           "antiFeatures": [
@@ -10407,7 +10332,7 @@
       "sourceUrl": "https://github.com/N-Zik-Group/N-Zik"
     },
     "NFCGate": {
-      "line": 984,
+      "line": 977,
       "packages": [
         {
           "antiFeatures": [],
@@ -10445,7 +10370,7 @@
       "sourceUrl": "https://github.com/nfcgate/nfcgate"
     },
     "Native Alpha": {
-      "line": 238,
+      "line": 237,
       "packages": [
         {
           "antiFeatures": [],
@@ -10471,7 +10396,7 @@
       "sourceUrl": "https://github.com/cylonid/NativeAlphaForAndroid"
     },
     "Navit": {
-      "line": 381,
+      "line": 380,
       "packages": [
         {
           "antiFeatures": [],
@@ -10497,7 +10422,7 @@
       "sourceUrl": "https://github.com/navit-gps/navit"
     },
     "Nekome": {
-      "line": 196,
+      "line": 195,
       "packages": [
         {
           "antiFeatures": [
@@ -10518,7 +10443,7 @@
       "sourceUrl": "https://github.com/Chesire/Nekome"
     },
     "Neo Backup": {
-      "line": 208,
+      "line": 207,
       "packages": [
         {
           "antiFeatures": [],
@@ -10570,7 +10495,7 @@
       "sourceUrl": "https://github.com/NeoApplications/Neo-Backup"
     },
     "Neo-Launcher": {
-      "line": 558,
+      "line": 555,
       "packages": [
         {
           "antiFeatures": [],
@@ -10640,7 +10565,7 @@
       "sourceUrl": "https://github.com/NeoApplications/Neo-Store"
     },
     "NetGuard": {
-      "line": 458,
+      "line": 457,
       "packages": [
         {
           "antiFeatures": [],
@@ -10681,7 +10606,7 @@
       "sourceUrl": "https://github.com/M66B/NetGuard"
     },
     "Network Survey": {
-      "line": 901,
+      "line": 895,
       "packages": [
         {
           "antiFeatures": [],
@@ -10711,7 +10636,7 @@
       "sourceUrl": "https://github.com/christianrowlands/android-network-survey"
     },
     "NewPipe": {
-      "line": 592,
+      "line": 588,
       "packages": [
         {
           "antiFeatures": [
@@ -10757,7 +10682,7 @@
       "sourceUrl": "https://github.com/TeamNewPipe/NewPipe"
     },
     "NewsBlur": {
-      "line": 822,
+      "line": 816,
       "packages": [
         {
           "antiFeatures": [],
@@ -10781,7 +10706,7 @@
       "sourceUrl": "https://github.com/samuelclay/NewsBlur"
     },
     "Next Player": {
-      "line": 1015,
+      "line": 1008,
       "packages": [
         {
           "antiFeatures": [],
@@ -10821,7 +10746,7 @@
       "sourceUrl": "https://github.com/anilbeesetti/nextplayer"
     },
     "Nextcloud": {
-      "line": 873,
+      "line": 867,
       "packages": [
         {
           "antiFeatures": [],
@@ -10852,7 +10777,7 @@
       "sourceUrl": "https://github.com/nextcloud/android"
     },
     "Nextcloud News": {
-      "line": 874,
+      "line": 868,
       "packages": [
         {
           "antiFeatures": [],
@@ -10876,7 +10801,7 @@
       "sourceUrl": "https://github.com/nextcloud/news-android"
     },
     "Nextcloud Notes": {
-      "line": 733,
+      "line": 727,
       "packages": [
         {
           "antiFeatures": [],
@@ -10898,7 +10823,7 @@
       "sourceUrl": "https://github.com/nextcloud/notes-android"
     },
     "Nix-on-Droid": {
-      "line": 902,
+      "line": 896,
       "packages": [
         {
           "antiFeatures": [],
@@ -10922,7 +10847,7 @@
       "sourceUrl": "https://github.com/nix-community/nix-on-droid"
     },
     "NoMoreBackground": {
-      "line": 903,
+      "line": 897,
       "packages": [
         {
           "antiFeatures": [],
@@ -10941,7 +10866,7 @@
       "sourceUrl": "https://github.com/adil192/no_more_background"
     },
     "NodeLook": {
-      "line": 1204,
+      "line": 1196,
       "packages": [
         {
           "antiFeatures": [],
@@ -10973,7 +10898,7 @@
       "sourceUrl": "https://github.com/nodelook/android"
     },
     "Noice": {
-      "line": 673,
+      "line": 668,
       "packages": [
         {
           "antiFeatures": [
@@ -10993,10 +10918,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/ashutoshgngwr/noice"
+      "sourceUrl": "https://github.com/trynoice/android-app"
     },
     "Notally": {
-      "line": 734,
+      "line": 728,
       "packages": [
         {
           "antiFeatures": [],
@@ -11034,7 +10959,7 @@
       "sourceUrl": "https://github.com/OmGodse/Notally"
     },
     "NotallyX": {
-      "line": 735,
+      "line": 729,
       "packages": [
         {
           "antiFeatures": [],
@@ -11069,10 +10994,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/PhilKes/NotallyX"
+      "sourceUrl": "https://github.com/Crustack/NotallyX"
     },
     "Notely Voice": {
-      "line": 736,
+      "line": 730,
       "packages": [
         {
           "antiFeatures": [],
@@ -11094,10 +11019,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/tosinonikute/NotelyVoice"
+      "sourceUrl": "https://github.com/Notely-Voice/NotelyVoice"
     },
     "Noten Learnen": {
-      "line": 674,
+      "line": 669,
       "packages": [
         {
           "antiFeatures": [],
@@ -11116,7 +11041,7 @@
       "sourceUrl": "https://github.com/MelvilQ/noten-lernen"
     },
     "Notesnook": {
-      "line": 737,
+      "line": 731,
       "packages": [
         {
           "antiFeatures": [],
@@ -11139,7 +11064,7 @@
       "sourceUrl": "https://github.com/streetwriters/notesnook"
     },
     "Notification Dictionary": {
-      "line": 342,
+      "line": 341,
       "packages": [
         {
           "antiFeatures": [],
@@ -11160,7 +11085,7 @@
       "sourceUrl": "https://github.com/tirkarthi/NotificationDictionary"
     },
     "Nova Video Player": {
-      "line": 1016,
+      "line": 1009,
       "packages": [
         {
           "antiFeatures": [
@@ -11213,7 +11138,7 @@
       "sourceUrl": "https://github.com/nova-video-player/aos-AVP"
     },
     "NovaDial": {
-      "line": 334,
+      "line": 333,
       "packages": [
         {
           "antiFeatures": [],
@@ -11243,7 +11168,7 @@
       "sourceUrl": "https://github.com/dhilipmpms/NovaDial"
     },
     "Nudge": {
-      "line": 797,
+      "line": 791,
       "packages": [
         {
           "antiFeatures": [],
@@ -11266,7 +11191,7 @@
       "sourceUrl": "https://github.com/astraedus/nudge"
     },
     "NumberHub": {
-      "line": 251,
+      "line": 249,
       "packages": [
         {
           "antiFeatures": [
@@ -11287,7 +11212,7 @@
       "sourceUrl": "https://github.com/Myzel394/NumberHub"
     },
     "Nunti": {
-      "line": 823,
+      "line": 817,
       "packages": [
         {
           "antiFeatures": [],
@@ -11310,7 +11235,7 @@
       "sourceUrl": "https://gitlab.com/ondrejfoltyn/nunti"
     },
     "NymVPN": {
-      "line": 1027,
+      "line": 1019,
       "packages": [
         {
           "antiFeatures": [
@@ -11334,7 +11259,7 @@
       "sourceUrl": "https://github.com/nymtech/nym-vpn-client"
     },
     "OCR": {
-      "line": 985,
+      "line": 978,
       "packages": [
         {
           "antiFeatures": [],
@@ -11353,7 +11278,7 @@
       "sourceUrl": "https://github.com/SubhamTyagi/android-ocr"
     },
     "OONI Probe": {
-      "line": 987,
+      "line": 980,
       "packages": [
         {
           "antiFeatures": [
@@ -11376,7 +11301,7 @@
       "sourceUrl": "https://github.com/ooni/probe-multiplatform"
     },
     "OSS Document Scanner": {
-      "line": 368,
+      "line": 367,
       "packages": [
         {
           "antiFeatures": [],
@@ -11397,10 +11322,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/Akylas/com.akylas.documentscanner"
+      "sourceUrl": "https://github.com/ossappscollective/OSS-DocumentScanner"
     },
     "OSS-Dict": {
-      "line": 339,
+      "line": 338,
       "packages": [
         {
           "antiFeatures": [],
@@ -11433,10 +11358,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/farfromrefug/OSS-Dict"
+      "sourceUrl": "https://github.com/Akylas/OSS-Dict"
     },
     "ObscuraCam": {
-      "line": 279,
+      "line": 278,
       "packages": [
         {
           "antiFeatures": [],
@@ -11498,7 +11423,7 @@
       "sourceUrl": "https://github.com/ImranR98/Obtainium"
     },
     "OctoDroid": {
-      "line": 302,
+      "line": 301,
       "packages": [
         {
           "antiFeatures": [
@@ -11523,7 +11448,7 @@
       "sourceUrl": "https://github.com/slapperwan/gh4a"
     },
     "Odysee": {
-      "line": 303,
+      "line": 302,
       "packages": [
         {
           "antiFeatures": [
@@ -11548,7 +11473,7 @@
       "sourceUrl": "https://github.com/OdyseeTeam/odysee-android-floss"
     },
     "Odyssey": {
-      "line": 689,
+      "line": 684,
       "packages": [
         {
           "antiFeatures": [],
@@ -11571,7 +11496,7 @@
       "sourceUrl": "https://github.com/gateship-one/odyssey"
     },
     "Offline Translator": {
-      "line": 946,
+      "line": 939,
       "packages": [
         {
           "antiFeatures": [],
@@ -11597,7 +11522,7 @@
       "sourceUrl": "https://github.com/DavidVentura/offline-translator"
     },
     "Offline Web Search": {
-      "line": 647,
+      "line": 642,
       "packages": [
         {
           "antiFeatures": [],
@@ -11618,7 +11543,7 @@
       "sourceUrl": "https://github.com/rumca-js/OfflineWebSearch"
     },
     "Oinkoin": {
-      "line": 448,
+      "line": 447,
       "packages": [
         {
           "antiFeatures": [],
@@ -11637,7 +11562,7 @@
       "sourceUrl": "https://github.com/emavgl/oinkoin"
     },
     "Olauncher": {
-      "line": 559,
+      "line": 556,
       "packages": [
         {
           "antiFeatures": [],
@@ -11656,7 +11581,7 @@
       "sourceUrl": "https://github.com/tanujnotes/Olauncher"
     },
     "Omni": {
-      "line": 986,
+      "line": 979,
       "packages": [
         {
           "antiFeatures": [],
@@ -11679,7 +11604,7 @@
       "sourceUrl": "https://github.com/FoedusProgramme/Omni"
     },
     "Omni-Notes": {
-      "line": 738,
+      "line": 732,
       "packages": [
         {
           "antiFeatures": [
@@ -11708,7 +11633,7 @@
       "sourceUrl": "https://github.com/federicoiosue/Omni-Notes"
     },
     "Open Camera": {
-      "line": 280,
+      "line": 279,
       "packages": [
         {
           "antiFeatures": [],
@@ -11734,7 +11659,7 @@
       "sourceUrl": "https://sourceforge.net/projects/opencamera"
     },
     "Open Chaos Chess": {
-      "line": 1081,
+      "line": 1073,
       "packages": [
         {
           "antiFeatures": [],
@@ -11757,7 +11682,7 @@
       "sourceUrl": "https://github.com/CorruptedArk/open-chaos-chess"
     },
     "Open Sudoku": {
-      "line": 1146,
+      "line": 1138,
       "packages": [
         {
           "antiFeatures": [],
@@ -11778,7 +11703,7 @@
       "sourceUrl": "https://gitlab.com/opensudoku/opensudoku"
     },
     "Open Video Editor": {
-      "line": 1005,
+      "line": 998,
       "packages": [
         {
           "antiFeatures": [],
@@ -11800,7 +11725,7 @@
       "sourceUrl": "https://github.com/devhyper/open-video-editor"
     },
     "OpenCalc": {
-      "line": 252,
+      "line": 250,
       "packages": [
         {
           "antiFeatures": [],
@@ -11833,10 +11758,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/Darkempire78/OpenCalc"
+      "sourceUrl": "https://github.com/clementwzk/OpenCalc"
     },
     "OpenContacts": {
-      "line": 315,
+      "line": 314,
       "packages": [
         {
           "antiFeatures": [],
@@ -11863,7 +11788,7 @@
       "sourceUrl": "https://gitlab.com/sultanahamer/OpenContacts"
     },
     "OpenDocument Reader": {
-      "line": 358,
+      "line": 357,
       "packages": [
         {
           "antiFeatures": [],
@@ -11882,7 +11807,7 @@
       "sourceUrl": "https://github.com/opendocument-app/OpenDocument.droid"
     },
     "OpenKeychain": {
-      "line": 764,
+      "line": 757,
       "packages": [
         {
           "antiFeatures": [],
@@ -11908,7 +11833,7 @@
       "sourceUrl": "https://github.com/open-keychain/open-keychain"
     },
     "OpenNoteScanner": {
-      "line": 367,
+      "line": 366,
       "packages": [
         {
           "antiFeatures": [],
@@ -11928,10 +11853,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/ctodobom/OpenNoteScanner"
+      "sourceUrl": "https://github.com/allgood/OpenNoteScanner"
     },
     "OpenTTD": {
-      "line": 1168,
+      "line": 1160,
       "packages": [
         {
           "antiFeatures": [],
@@ -11953,7 +11878,7 @@
       "sourceUrl": "https://github.com/n-ice-community/commandergenius"
     },
     "OpenTopoMap Viewer": {
-      "line": 574,
+      "line": 571,
       "packages": [
         {
           "antiFeatures": [],
@@ -11975,7 +11900,7 @@
       "sourceUrl": "https://github.com/Pygmalion69/OpenTopoMapViewer"
     },
     "OpenTracks": {
-      "line": 865,
+      "line": 859,
       "packages": [
         {
           "antiFeatures": [],
@@ -11997,35 +11922,8 @@
       ],
       "sourceUrl": "https://codeberg.org/OpenTracksApp/OpenTracks"
     },
-    "OpenTune": {
-      "line": 711,
-      "packages": [
-        {
-          "antiFeatures": [
-            "NonFreeNet",
-            "NoSourceSince"
-          ],
-          "lastUpdated": "2026-07-16",
-          "license": "GPL-3.0-or-later",
-          "packageId": "com.Arturo254.opentune",
-          "permissionCount": 14,
-          "repository": "F-Droid",
-          "reproducible": true,
-          "sensitivePermissions": [
-            "android.permission.POST_NOTIFICATIONS",
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.READ_MEDIA_AUDIO",
-            "android.permission.RECORD_AUDIO"
-          ],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/Arturo254/OpenTune",
-          "store": "F-Droid"
-        }
-      ],
-      "sourceUrl": "https://github.com/Arturo254/OpenTune"
-    },
     "Openreads": {
-      "line": 648,
+      "line": 643,
       "packages": [
         {
           "antiFeatures": [],
@@ -12048,7 +11946,7 @@
       "sourceUrl": "https://github.com/mateusz-bak/openreads"
     },
     "Organic Maps": {
-      "line": 575,
+      "line": 572,
       "packages": [
         {
           "antiFeatures": [
@@ -12074,7 +11972,7 @@
       "sourceUrl": "https://github.com/organicmaps/organicmaps"
     },
     "Orgro": {
-      "line": 988,
+      "line": 981,
       "packages": [
         {
           "antiFeatures": [
@@ -12097,7 +11995,7 @@
       "sourceUrl": "https://orgro.org"
     },
     "Orion Viewer": {
-      "line": 359,
+      "line": 358,
       "packages": [
         {
           "antiFeatures": [],
@@ -12120,7 +12018,7 @@
       "sourceUrl": "https://github.com/max-kammerer/orion-viewer"
     },
     "OsmAnd~": {
-      "line": 576,
+      "line": 573,
       "packages": [
         {
           "antiFeatures": [
@@ -12152,7 +12050,7 @@
       "sourceUrl": "http://osmand.net"
     },
     "Outer Tune": {
-      "line": 704,
+      "line": 699,
       "packages": [
         {
           "antiFeatures": [
@@ -12174,10 +12072,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/DD3Boh/OuterTune"
+      "sourceUrl": "https://github.com/OuterTune/OuterTune"
     },
     "Overmorrow Weather": {
-      "line": 1059,
+      "line": 1051,
       "packages": [
         {
           "antiFeatures": [],
@@ -12200,7 +12098,7 @@
       "sourceUrl": "https://github.com/bmaroti9/Overmorrow"
     },
     "PCAPdroid": {
-      "line": 904,
+      "line": 898,
       "packages": [
         {
           "antiFeatures": [],
@@ -12223,7 +12121,7 @@
       "sourceUrl": "https://github.com/emanuele-f/PCAPdroid"
     },
     "PDF Converter": {
-      "line": 370,
+      "line": 369,
       "packages": [
         {
           "antiFeatures": [],
@@ -12247,7 +12145,7 @@
       "sourceUrl": "https://github.com/Swati4star/Images-to-PDF"
     },
     "PPSSPP": {
-      "line": 1108,
+      "line": 1100,
       "packages": [
         {
           "antiFeatures": [],
@@ -12272,7 +12170,7 @@
       "sourceUrl": "https://github.com/hrydgard/ppsspp"
     },
     "PSLab": {
-      "line": 841,
+      "line": 835,
       "packages": [
         {
           "antiFeatures": [],
@@ -12292,10 +12190,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/fossasia/pslab-android"
+      "sourceUrl": "https://github.com/fossasia/pslab-app"
     },
     "Palette-Cycle": {
-      "line": 1042,
+      "line": 1034,
       "packages": [
         {
           "antiFeatures": [
@@ -12320,7 +12218,7 @@
       "sourceUrl": "https://github.com/ManApart/palette-cycle"
     },
     "PaperKnife+": {
-      "line": 369,
+      "line": 368,
       "packages": [
         {
           "antiFeatures": [],
@@ -12339,7 +12237,7 @@
       "sourceUrl": "https://github.com/potatameister/PaperKnifePlus"
     },
     "PaperLaunch": {
-      "line": 560,
+      "line": 557,
       "packages": [
         {
           "antiFeatures": [],
@@ -12360,7 +12258,7 @@
       "sourceUrl": "https://github.com/devmil/PaperLaunch"
     },
     "Paperize": {
-      "line": 1043,
+      "line": 1035,
       "packages": [
         {
           "antiFeatures": [],
@@ -12381,7 +12279,7 @@
       "sourceUrl": "https://github.com/Anthonyy232/Paperize"
     },
     "Paseo": {
-      "line": 866,
+      "line": 860,
       "packages": [
         {
           "antiFeatures": [],
@@ -12405,7 +12303,7 @@
       "sourceUrl": "https://gitlab.com/pardomi/paseo"
     },
     "Password Monitor": {
-      "line": 765,
+      "line": 758,
       "packages": [
         {
           "antiFeatures": [
@@ -12426,7 +12324,7 @@
       "sourceUrl": "https://github.com/StellarSand/Password-Monitor"
     },
     "PeerTube": {
-      "line": 594,
+      "line": 590,
       "packages": [
         {
           "antiFeatures": [],
@@ -12451,7 +12349,7 @@
       "sourceUrl": "https://framagit.org/framasoft/peertube/mobile-application"
     },
     "Peristyle": {
-      "line": 1044,
+      "line": 1036,
       "packages": [
         {
           "antiFeatures": [],
@@ -12495,7 +12393,7 @@
       "sourceUrl": "https://github.com/Hamza417/Peristyle"
     },
     "Permission Pilot": {
-      "line": 905,
+      "line": 899,
       "packages": [
         {
           "antiFeatures": [
@@ -12535,7 +12433,7 @@
       "sourceUrl": "https://github.com/d4rken-org/permission-pilot"
     },
     "Phonograph Plus": {
-      "line": 691,
+      "line": 686,
       "packages": [
         {
           "antiFeatures": [],
@@ -12562,7 +12460,7 @@
       "sourceUrl": "https://github.com/chr56/Phonograph_Plus"
     },
     "PianOli": {
-      "line": 1136,
+      "line": 1128,
       "packages": [
         {
           "antiFeatures": [],
@@ -12581,7 +12479,7 @@
       "sourceUrl": "https://github.com/nicolasbrailo/PianOli"
     },
     "Picocrypt-NG": {
-      "line": 409,
+      "line": 408,
       "packages": [
         {
           "antiFeatures": [],
@@ -12602,7 +12500,7 @@
       "sourceUrl": "https://github.com/Picocrypt-NG/Picocrypt-NG"
     },
     "Pie Launcher": {
-      "line": 561,
+      "line": 558,
       "packages": [
         {
           "antiFeatures": [],
@@ -12621,7 +12519,7 @@
       "sourceUrl": "https://github.com/markusfisch/PieLauncher"
     },
     "PilferShush Jammer": {
-      "line": 789,
+      "line": 783,
       "packages": [
         {
           "antiFeatures": [],
@@ -12642,7 +12540,7 @@
       "sourceUrl": "https://codeberg.org/kaputnikGo/PilferShushJammer"
     },
     "PipePipe": {
-      "line": 595,
+      "line": 591,
       "packages": [
         {
           "antiFeatures": [
@@ -12688,7 +12586,7 @@
       "sourceUrl": "https://codeberg.org/NullPointerException/PipePipe"
     },
     "Pixel Wheels": {
-      "line": 1156,
+      "line": 1148,
       "packages": [
         {
           "antiFeatures": [],
@@ -12711,7 +12609,7 @@
       "sourceUrl": "https://github.com/agateau/pixelwheels"
     },
     "PixelDroid": {
-      "line": 304,
+      "line": 303,
       "packages": [
         {
           "antiFeatures": [],
@@ -12736,7 +12634,7 @@
       "sourceUrl": "https://gitlab.shinice.net/pixeldroid/PixelDroid"
     },
     "Planes": {
-      "line": 1169,
+      "line": 1161,
       "packages": [
         {
           "antiFeatures": [
@@ -12757,7 +12655,7 @@
       "sourceUrl": "https://github.com/xxxcucus/planes"
     },
     "PlayTube": {
-      "line": 596,
+      "line": 592,
       "packages": [
         {
           "antiFeatures": [
@@ -12780,7 +12678,7 @@
       "sourceUrl": "https://github.com/arslandaim-hub/PlayTube"
     },
     "PlugBrain": {
-      "line": 989,
+      "line": 982,
       "packages": [
         {
           "antiFeatures": [],
@@ -12801,7 +12699,7 @@
       "sourceUrl": "https://github.com/msbelaid/PlugBrain"
     },
     "Pocket Broomball": {
-      "line": 1125,
+      "line": 1117,
       "packages": [
         {
           "antiFeatures": [
@@ -12819,10 +12717,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/dulvui/pocket-broomball"
+      "sourceUrl": "https://codeberg.org/dulvui/pocket-broomball"
     },
     "Pocket Paint": {
-      "line": 478,
+      "line": 477,
       "packages": [
         {
           "antiFeatures": [],
@@ -12845,7 +12743,7 @@
       "sourceUrl": "https://github.com/Catrobat/Paintroid"
     },
     "PocketDhamma": {
-      "line": 814,
+      "line": 808,
       "packages": [
         {
           "antiFeatures": [],
@@ -12864,7 +12762,7 @@
       "sourceUrl": "https://github.com/s4nj1th/pocket-dhamma"
     },
     "PocketPlan": {
-      "line": 939,
+      "line": 932,
       "packages": [
         {
           "antiFeatures": [],
@@ -12885,7 +12783,7 @@
       "sourceUrl": "https://github.com/RayLeaf-Studios/PocketPlan"
     },
     "Podcini.A": {
-      "line": 778,
+      "line": 772,
       "packages": [
         {
           "antiFeatures": [],
@@ -12908,7 +12806,7 @@
       "sourceUrl": "https://github.com/XilinJia/Podcini.A"
     },
     "Podverse": {
-      "line": 779,
+      "line": 773,
       "packages": [
         {
           "antiFeatures": [],
@@ -12933,7 +12831,7 @@
       "sourceUrl": "https://github.com/podverse/podverse-fdroid"
     },
     "Practice Suite": {
-      "line": 675,
+      "line": 670,
       "packages": [
         {
           "antiFeatures": [],
@@ -12957,7 +12855,7 @@
       "sourceUrl": "https://codeberg.org/Berker/practice_suite"
     },
     "Prism File Explorer": {
-      "line": 420,
+      "line": 419,
       "packages": [
         {
           "antiFeatures": [],
@@ -12981,7 +12879,7 @@
       "sourceUrl": "https://github.com/Raival-e/Prism-File-Explorer"
     },
     "Privacy Browser": {
-      "line": 239,
+      "line": 238,
       "packages": [
         {
           "antiFeatures": [],
@@ -13000,7 +12898,7 @@
       "sourceUrl": "https://gitweb.stoutner.com/?p=PrivacyBrowserAndroid.git;a=summary"
     },
     "Privacy Friendly Notes": {
-      "line": 739,
+      "line": 733,
       "packages": [
         {
           "antiFeatures": [],
@@ -13023,7 +12921,7 @@
       "sourceUrl": "https://github.com/SecUSo/privacy-friendly-notes"
     },
     "Privacy Friendly QR Scanner": {
-      "line": 216,
+      "line": 215,
       "packages": [
         {
           "antiFeatures": [],
@@ -13045,32 +12943,8 @@
       ],
       "sourceUrl": "https://github.com/SecUSo/privacy-friendly-qr-scanner"
     },
-    "PrivacyBlur": {
-      "line": 506,
-      "packages": [
-        {
-          "antiFeatures": [
-            "NoSourceSince"
-          ],
-          "lastUpdated": "2022-01-18",
-          "license": "MIT",
-          "packageId": "de.mathema.privacyblur",
-          "permissionCount": 2,
-          "repository": "F-Droid",
-          "reproducible": false,
-          "sensitivePermissions": [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.WRITE_EXTERNAL_STORAGE"
-          ],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/MATHEMA-GmbH/privacyblur",
-          "store": "F-Droid"
-        }
-      ],
-      "sourceUrl": "https://github.com/MATHEMA-GmbH/privacyblur"
-    },
     "ProtonPass": {
-      "line": 766,
+      "line": 759,
       "packages": [
         {
           "antiFeatures": [
@@ -13095,7 +12969,7 @@
       "sourceUrl": "https://github.com/protonpass/android-pass"
     },
     "ProtonVPN": {
-      "line": 1029,
+      "line": 1021,
       "packages": [
         {
           "antiFeatures": [
@@ -13121,7 +12995,7 @@
       "sourceUrl": "https://github.com/ProtonVPN/android-app"
     },
     "Puzzle Games": {
-      "line": 1147,
+      "line": 1139,
       "packages": [
         {
           "antiFeatures": [],
@@ -13140,7 +13014,7 @@
       "sourceUrl": "https://github.com/sidhant947/puzzle"
     },
     "PxerStudio": {
-      "line": 479,
+      "line": 478,
       "packages": [
         {
           "antiFeatures": [],
@@ -13162,7 +13036,7 @@
       "sourceUrl": "https://github.com/BennyKok/PxerStudio"
     },
     "QDict": {
-      "line": 343,
+      "line": 342,
       "packages": [
         {
           "antiFeatures": [],
@@ -13185,7 +13059,7 @@
       "sourceUrl": "https://github.com/marmistrz/QDict"
     },
     "Qalculate": {
-      "line": 253,
+      "line": 251,
       "packages": [
         {
           "antiFeatures": [],
@@ -13204,7 +13078,7 @@
       "sourceUrl": "https://github.com/jherkenhoff/qalculate-android"
     },
     "Quick Calculation": {
-      "line": 1096,
+      "line": 1088,
       "packages": [
         {
           "antiFeatures": [],
@@ -13223,7 +13097,7 @@
       "sourceUrl": "https://github.com/SubhamTyagi/quick-calculation"
     },
     "QuickDic": {
-      "line": 344,
+      "line": 343,
       "packages": [
         {
           "antiFeatures": [],
@@ -13245,7 +13119,7 @@
       "sourceUrl": "https://github.com/rdoeffinger/Dictionary"
     },
     "Quiet Grid": {
-      "line": 1148,
+      "line": 1140,
       "packages": [
         {
           "antiFeatures": [],
@@ -13266,7 +13140,7 @@
       "sourceUrl": "https://github.com/lendl/quiet-grid"
     },
     "Quik": {
-      "line": 852,
+      "line": 846,
       "packages": [
         {
           "antiFeatures": [],
@@ -13296,10 +13170,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/octoshrimpy/quik"
+      "sourceUrl": "https://github.com/quik-sms/quik"
     },
     "Quillpad": {
-      "line": 740,
+      "line": 734,
       "packages": [
         {
           "antiFeatures": [],
@@ -13321,7 +13195,7 @@
       "sourceUrl": "https://github.com/quillpad/quillpad"
     },
     "Quinb": {
-      "line": 1126,
+      "line": 1118,
       "packages": [
         {
           "antiFeatures": [],
@@ -13339,8 +13213,8 @@
       ],
       "sourceUrl": "https://gitlab.com/deepdaikon/Quinb"
     },
-    "Quire": {
-      "line": 360,
+    "Quinio": {
+      "line": 359,
       "packages": [
         {
           "antiFeatures": [],
@@ -13359,10 +13233,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/vitofico/quire"
+      "sourceUrl": "https://github.com/vitofico/quinio"
     },
     "QuizFlow": {
-      "line": 465,
+      "line": 464,
       "packages": [
         {
           "antiFeatures": [
@@ -13380,10 +13254,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/judemont/quizflow"
+      "sourceUrl": "https://github.com/douxxtech/QuizFlow"
     },
     "RHVoice": {
-      "line": 931,
+      "line": 924,
       "packages": [
         {
           "antiFeatures": [
@@ -13408,7 +13282,7 @@
       "sourceUrl": "https://github.com/RHVoice/RHVoice"
     },
     "Rain": {
-      "line": 1061,
+      "line": 1053,
       "packages": [
         {
           "antiFeatures": [],
@@ -13431,7 +13305,7 @@
       "sourceUrl": "https://github.com/darkmoonight/Rain"
     },
     "ReFra": {
-      "line": 515,
+      "line": 513,
       "packages": [
         {
           "antiFeatures": [],
@@ -13458,50 +13332,8 @@
       ],
       "sourceUrl": "https://github.com/IacobIonut01/ReFra"
     },
-    "ReTerminal": {
-      "line": 917,
-      "packages": [
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2025-04-13",
-          "license": "MIT",
-          "packageId": "com.rk.terminal",
-          "permissionCount": 8,
-          "repository": "F-Droid",
-          "reproducible": true,
-          "sensitivePermissions": [
-            "android.permission.MANAGE_EXTERNAL_STORAGE",
-            "android.permission.POST_NOTIFICATIONS",
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.WRITE_EXTERNAL_STORAGE"
-          ],
-          "sourceArchive": true,
-          "sourceCode": "https://github.com/RohitKushvaha01/ReTerminal",
-          "store": "F-Droid"
-        },
-        {
-          "antiFeatures": [],
-          "lastUpdated": "2025-06-10",
-          "license": "MIT",
-          "packageId": "com.rk.terminal",
-          "permissionCount": 8,
-          "repository": "IzzyOnDroid",
-          "reproducible": null,
-          "sensitivePermissions": [
-            "android.permission.MANAGE_EXTERNAL_STORAGE",
-            "android.permission.POST_NOTIFICATIONS",
-            "android.permission.READ_EXTERNAL_STORAGE",
-            "android.permission.WRITE_EXTERNAL_STORAGE"
-          ],
-          "sourceArchive": false,
-          "sourceCode": "https://github.com/RohitKushvaha01/ReTerminal",
-          "store": "IzzyOnDroid"
-        }
-      ],
-      "sourceUrl": "https://github.com/RohitKushvaha01/ReTerminal"
-    },
     "ReaDrops": {
-      "line": 824,
+      "line": 818,
       "packages": [
         {
           "antiFeatures": [],
@@ -13522,7 +13354,7 @@
       "sourceUrl": "https://github.com/readrops/Readrops"
     },
     "Read Later": {
-      "line": 798,
+      "line": 792,
       "packages": [
         {
           "antiFeatures": [],
@@ -13543,7 +13375,7 @@
       "sourceUrl": "https://github.com/sak96/read_later"
     },
     "ReadYou": {
-      "line": 825,
+      "line": 819,
       "packages": [
         {
           "antiFeatures": [],
@@ -13563,10 +13395,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/Ashinch/ReadYou"
+      "sourceUrl": "https://github.com/ReadYouApp/ReadYou"
     },
     "Recurring Expense Tracker": {
-      "line": 449,
+      "line": 448,
       "packages": [
         {
           "antiFeatures": [],
@@ -13587,7 +13419,7 @@
       "sourceUrl": "https://github.com/DennisBauer/RecurringExpenseTracker"
     },
     "RedReader": {
-      "line": 305,
+      "line": 304,
       "packages": [
         {
           "antiFeatures": [
@@ -13612,7 +13444,7 @@
       "sourceUrl": "https://github.com/QuantumBadger/RedReader"
     },
     "Restoid": {
-      "line": 209,
+      "line": 208,
       "packages": [
         {
           "antiFeatures": [],
@@ -13643,7 +13475,7 @@
       "sourceUrl": "https://github.com/hddq/restoid"
     },
     "Rethink DNS + Firewall": {
-      "line": 459,
+      "line": 458,
       "packages": [
         {
           "antiFeatures": [],
@@ -13668,7 +13500,7 @@
       "sourceUrl": "https://github.com/celzero/rethink-app"
     },
     "Retro Music Player": {
-      "line": 692,
+      "line": 687,
       "packages": [
         {
           "antiFeatures": [
@@ -13695,7 +13527,7 @@
       "sourceUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer"
     },
     "RetroArch": {
-      "line": 1109,
+      "line": 1101,
       "packages": [
         {
           "antiFeatures": [
@@ -13719,7 +13551,7 @@
       "sourceUrl": "https://github.com/libretro/RetroArch"
     },
     "Revengate": {
-      "line": 1170,
+      "line": 1162,
       "packages": [
         {
           "antiFeatures": [],
@@ -13738,7 +13570,7 @@
       "sourceUrl": "https://gitlab.com/ygingras/revengate"
     },
     "Rhythm": {
-      "line": 693,
+      "line": 688,
       "packages": [
         {
           "antiFeatures": [],
@@ -13762,7 +13594,7 @@
       "sourceUrl": "https://github.com/cromaguy/Rhythm"
     },
     "Riseup VPN": {
-      "line": 1030,
+      "line": 1022,
       "packages": [
         {
           "antiFeatures": [
@@ -13787,7 +13619,7 @@
       "sourceUrl": "https://0xacab.org/leap/bitmask_android"
     },
     "Rush": {
-      "line": 676,
+      "line": 671,
       "packages": [
         {
           "antiFeatures": [
@@ -13827,7 +13659,7 @@
       "sourceUrl": "https://github.com/shub39/Rush"
     },
     "RustDesk": {
-      "line": 649,
+      "line": 644,
       "packages": [
         {
           "antiFeatures": [
@@ -13853,7 +13685,7 @@
       "sourceUrl": "https://github.com/rustdesk/rustdesk"
     },
     "SD Maid 2/SE": {
-      "line": 991,
+      "line": 984,
       "packages": [
         {
           "antiFeatures": [
@@ -13899,7 +13731,7 @@
       "sourceUrl": "https://github.com/d4rken-org/sdmaid-se"
     },
     "SMS Import / Export": {
-      "line": 994,
+      "line": 987,
       "packages": [
         {
           "antiFeatures": [],
@@ -13924,7 +13756,7 @@
       "sourceUrl": "https://github.com/tmo1/sms-ie"
     },
     "Saber": {
-      "line": 741,
+      "line": 735,
       "packages": [
         {
           "antiFeatures": [],
@@ -13944,10 +13776,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/adil192/saber"
+      "sourceUrl": "https://github.com/saber-notes/saber"
     },
     "Safe Space": {
-      "line": 790,
+      "line": 784,
       "packages": [
         {
           "antiFeatures": [],
@@ -13970,7 +13802,7 @@
       "sourceUrl": "https://github.com/aashishksahu/SafeSpace"
     },
     "Saracroche": {
-      "line": 268,
+      "line": 267,
       "packages": [
         {
           "antiFeatures": [
@@ -13993,7 +13825,7 @@
       "sourceUrl": "https://codeberg.org/cbouvat/saracroche-android"
     },
     "SaverTuner": {
-      "line": 223,
+      "line": 222,
       "packages": [
         {
           "antiFeatures": [],
@@ -14012,7 +13844,7 @@
       "sourceUrl": "https://codeberg.org/s1m/savertuner"
     },
     "SchildiChat": {
-      "line": 626,
+      "line": 621,
       "packages": [
         {
           "antiFeatures": [],
@@ -14043,7 +13875,7 @@
       "sourceUrl": "https://github.com/SchildiChat/SchildiChat-android"
     },
     "SchildiChat Next": {
-      "line": 612,
+      "line": 607,
       "packages": [
         {
           "antiFeatures": [],
@@ -14068,7 +13900,7 @@
       "sourceUrl": "https://github.com/SchildiChat/schildichat-android-next"
     },
     "Scrambled Exif": {
-      "line": 507,
+      "line": 505,
       "packages": [
         {
           "antiFeatures": [],
@@ -14090,7 +13922,7 @@
       "sourceUrl": "https://gitlab.com/juanitobananas/scrambled-exif"
     },
     "Screen Time": {
-      "line": 990,
+      "line": 983,
       "packages": [
         {
           "antiFeatures": [],
@@ -14130,7 +13962,7 @@
       "sourceUrl": "https://github.com/markusfisch/ScreenTime"
     },
     "Seafile": {
-      "line": 876,
+      "line": 870,
       "packages": [
         {
           "antiFeatures": [],
@@ -14157,7 +13989,7 @@
       "sourceUrl": "https://github.com/haiwen/seadroid"
     },
     "Seal": {
-      "line": 383,
+      "line": 382,
       "packages": [
         {
           "antiFeatures": [
@@ -14183,7 +14015,7 @@
       "sourceUrl": "https://github.com/JunkFood02/Seal"
     },
     "Seamless": {
-      "line": 947,
+      "line": 940,
       "packages": [
         {
           "antiFeatures": [
@@ -14207,7 +14039,7 @@
       "sourceUrl": "https://github.com/woheller69/seamless"
     },
     "ShareX": {
-      "line": 432,
+      "line": 431,
       "packages": [
         {
           "antiFeatures": [],
@@ -14231,7 +14063,7 @@
       "sourceUrl": "https://github.com/akanshSirohi/ShareX"
     },
     "Sharik": {
-      "line": 433,
+      "line": 432,
       "packages": [
         {
           "antiFeatures": [
@@ -14255,7 +14087,7 @@
       "sourceUrl": "https://github.com/marchellodev/sharik"
     },
     "Sharing": {
-      "line": 434,
+      "line": 433,
       "packages": [
         {
           "antiFeatures": [],
@@ -14297,7 +14129,7 @@
       "sourceUrl": "https://github.com/Ammar64/Sharing"
     },
     "Shattered Pixel Dungeon": {
-      "line": 1171,
+      "line": 1163,
       "packages": [
         {
           "antiFeatures": [],
@@ -14316,7 +14148,7 @@
       "sourceUrl": "https://github.com/00-Evan/shattered-pixel-dungeon"
     },
     "Shelter": {
-      "line": 831,
+      "line": 825,
       "packages": [
         {
           "antiFeatures": [],
@@ -14341,7 +14173,7 @@
       "sourceUrl": "https://gitea.angry.im/PeterCxy/Shelter"
     },
     "SherpaTTS": {
-      "line": 932,
+      "line": 925,
       "packages": [
         {
           "antiFeatures": [
@@ -14362,7 +14194,7 @@
       "sourceUrl": "https://github.com/woheller69/ttsengine"
     },
     "ShizuCallRecorder": {
-      "line": 650,
+      "line": 645,
       "packages": [
         {
           "antiFeatures": [
@@ -14408,7 +14240,7 @@
       "sourceUrl": "https://github.com/kitsumed/ShizuCallRecorder"
     },
     "ShowCase": {
-      "line": 659,
+      "line": 654,
       "packages": [
         {
           "antiFeatures": [
@@ -14433,7 +14265,7 @@
       "sourceUrl": "https://github.com/WirelessAlien/MovieDB"
     },
     "Silence": {
-      "line": 269,
+      "line": 268,
       "packages": [
         {
           "antiFeatures": [],
@@ -14459,7 +14291,7 @@
       "sourceUrl": "https://github.com/x13a/Silence"
     },
     "SilentSuite": {
-      "line": 877,
+      "line": 871,
       "packages": [
         {
           "antiFeatures": [],
@@ -14483,10 +14315,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/silent-suite/silentsuite"
+      "sourceUrl": "https://github.com/silentsuite-io/silentsuite"
     },
     "SilverDict": {
-      "line": 345,
+      "line": 344,
       "packages": [
         {
           "antiFeatures": [],
@@ -14505,7 +14337,7 @@
       "sourceUrl": "https://github.com/Crissium/SilverDict-mobile"
     },
     "Simon Tatham's Puzzles": {
-      "line": 1149,
+      "line": 1141,
       "packages": [
         {
           "antiFeatures": [],
@@ -14524,7 +14356,7 @@
       "sourceUrl": "https://github.com/chrisboyle/sgtpuzzles"
     },
     "SimpMusic": {
-      "line": 712,
+      "line": 706,
       "packages": [
         {
           "antiFeatures": [
@@ -14574,7 +14406,7 @@
       "sourceUrl": "https://github.com/maxrave-dev/SimpMusic"
     },
     "Simple Alarm Clock": {
-      "line": 290,
+      "line": 289,
       "packages": [
         {
           "antiFeatures": [],
@@ -14598,7 +14430,7 @@
       "sourceUrl": "https://github.com/yuriykulikov/AlarmClock"
     },
     "Simple Chess Clock": {
-      "line": 1082,
+      "line": 1074,
       "packages": [
         {
           "antiFeatures": [],
@@ -14617,7 +14449,7 @@
       "sourceUrl": "https://github.com/simenheg/simple-chess-clock"
     },
     "Simple Keyboard": {
-      "line": 533,
+      "line": 531,
       "packages": [
         {
           "antiFeatures": [],
@@ -14649,7 +14481,7 @@
       "sourceUrl": "https://github.com/rkkr/simple-keyboard"
     },
     "Simple Notes Sync": {
-      "line": 742,
+      "line": 736,
       "packages": [
         {
           "antiFeatures": [],
@@ -14685,7 +14517,7 @@
       "sourceUrl": "https://github.com/inventory69/simple-notes-sync"
     },
     "Simple Sudoku Game": {
-      "line": 1150,
+      "line": 1142,
       "packages": [
         {
           "antiFeatures": [],
@@ -14704,7 +14536,7 @@
       "sourceUrl": "https://git.harrault.fr/android/org.benoitharrault.sudoku"
     },
     "Simple Time Tracker": {
-      "line": 651,
+      "line": 646,
       "packages": [
         {
           "antiFeatures": [],
@@ -14725,7 +14557,7 @@
       "sourceUrl": "https://github.com/Razeeman/Android-SimpleTimeTracker"
     },
     "SimpleLogin": {
-      "line": 391,
+      "line": 390,
       "packages": [
         {
           "antiFeatures": [],
@@ -14746,7 +14578,7 @@
       "sourceUrl": "https://github.com/simple-login/Simple-Login-Android"
     },
     "SimpleX Chat": {
-      "line": 628,
+      "line": 623,
       "packages": [
         {
           "antiFeatures": [],
@@ -14771,7 +14603,7 @@
       "sourceUrl": "https://github.com/simplex-chat/simplex-chat"
     },
     "SimplyTranslate Mobile": {
-      "line": 948,
+      "line": 941,
       "packages": [
         {
           "antiFeatures": [
@@ -14794,7 +14626,7 @@
       "sourceUrl": "https://github.com/ManeraKai/simplytranslate_mobile"
     },
     "SkillApp": {
-      "line": 488,
+      "line": 487,
       "packages": [
         {
           "antiFeatures": [],
@@ -14815,7 +14647,7 @@
       "sourceUrl": "https://github.com/Jaimies/SkillApp"
     },
     "Sky Map": {
-      "line": 842,
+      "line": 836,
       "packages": [
         {
           "antiFeatures": [
@@ -14840,7 +14672,7 @@
       "sourceUrl": "https://github.com/sky-map-team/stardroid"
     },
     "SkyTube": {
-      "line": 597,
+      "line": 593,
       "packages": [
         {
           "antiFeatures": [
@@ -14862,10 +14694,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/ram-on/SkyTube"
+      "sourceUrl": "https://github.com/SkyTubeTeam/SkyTube"
     },
     "Slideshow Wallpaper": {
-      "line": 1045,
+      "line": 1037,
       "packages": [
         {
           "antiFeatures": [],
@@ -14884,7 +14716,7 @@
       "sourceUrl": "https://github.com/Doubi88/SlideshowWallpaper"
     },
     "Smart AutoClicker": {
-      "line": 203,
+      "line": 202,
       "packages": [
         {
           "antiFeatures": [],
@@ -14906,7 +14738,7 @@
       "sourceUrl": "https://github.com/Nain57/Smart-AutoClicker"
     },
     "Smart Edge": {
-      "line": 992,
+      "line": 985,
       "packages": [
         {
           "antiFeatures": [],
@@ -14929,7 +14761,7 @@
       "sourceUrl": "https://github.com/Imtiaz-Official/Smart-Edge"
     },
     "Smart EggTimer": {
-      "line": 291,
+      "line": 290,
       "packages": [
         {
           "antiFeatures": [],
@@ -14952,7 +14784,7 @@
       "sourceUrl": "https://github.com/woheller69/eggtimer"
     },
     "Snapdrop & PairDrop for Android": {
-      "line": 435,
+      "line": 434,
       "packages": [
         {
           "antiFeatures": [
@@ -14974,10 +14806,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/fm-sys/snapdrop-android"
+      "sourceUrl": "https://github.com/fm-sys/pairdrop-android"
     },
     "Snow": {
-      "line": 843,
+      "line": 837,
       "packages": [
         {
           "antiFeatures": [],
@@ -14998,7 +14830,7 @@
       "sourceUrl": "https://github.com/sahej-dev/Snow"
     },
     "Space Vertex Multiplayer": {
-      "line": 1127,
+      "line": 1119,
       "packages": [
         {
           "antiFeatures": [],
@@ -15020,7 +14852,7 @@
       "sourceUrl": "https://github.com/smart-fun/spacevertex"
     },
     "SpamBlocker (Call & SMS)": {
-      "line": 270,
+      "line": 269,
       "packages": [
         {
           "antiFeatures": [],
@@ -15050,7 +14882,7 @@
       "sourceUrl": "https://github.com/aj3423/SpamBlocker"
     },
     "Spectre": {
-      "line": 791,
+      "line": 785,
       "packages": [
         {
           "antiFeatures": [],
@@ -15074,7 +14906,7 @@
       "sourceUrl": "https://github.com/thomasbuilds/Spectre"
     },
     "Spotube": {
-      "line": 714,
+      "line": 708,
       "packages": [
         {
           "antiFeatures": [
@@ -15096,10 +14928,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/KRTirtho/spotube"
+      "sourceUrl": "https://github.com/team-spotube/spotube"
     },
     "Squawker": {
-      "line": 306,
+      "line": 305,
       "packages": [
         {
           "antiFeatures": [
@@ -15126,7 +14958,7 @@
       "sourceUrl": "https://github.com/j-fbriere/squawker"
     },
     "Squircle CE": {
-      "line": 925,
+      "line": 918,
       "packages": [
         {
           "antiFeatures": [],
@@ -15150,7 +14982,7 @@
       "sourceUrl": "https://github.com/massivemadness/Squircle-CE"
     },
     "Standard Notes": {
-      "line": 743,
+      "line": 737,
       "packages": [
         {
           "antiFeatures": [],
@@ -15174,7 +15006,7 @@
       "sourceUrl": "https://github.com/standardnotes/app"
     },
     "Stay Put": {
-      "line": 652,
+      "line": 647,
       "packages": [
         {
           "antiFeatures": [],
@@ -15210,7 +15042,7 @@
       "sourceUrl": "https://codeberg.org/y20k/stayput"
     },
     "Sterna Mail": {
-      "line": 400,
+      "line": 399,
       "packages": [
         {
           "antiFeatures": [],
@@ -15232,7 +15064,7 @@
       "sourceUrl": "https://codeberg.org/emon/sterna-mail"
     },
     "Stingle Photos": {
-      "line": 516,
+      "line": 514,
       "packages": [
         {
           "antiFeatures": [],
@@ -15259,8 +15091,30 @@
       ],
       "sourceUrl": "https://github.com/stingle/stingle-photos-android"
     },
+    "Stratum": {
+      "line": 760,
+      "packages": [
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-11-01",
+          "license": "GPL-3.0-or-later",
+          "packageId": "com.stratumauth.app",
+          "permissionCount": 10,
+          "repository": "IzzyOnDroid",
+          "reproducible": null,
+          "sensitivePermissions": [
+            "android.permission.CAMERA",
+            "android.permission.POST_NOTIFICATIONS"
+          ],
+          "sourceArchive": false,
+          "sourceCode": "https://github.com/stratumauth/app",
+          "store": "IzzyOnDroid"
+        }
+      ],
+      "sourceUrl": "https://github.com/stratumauth/app"
+    },
     "Stroke Input Method (\u7b46\u756b\u8f38\u5165\u6cd5)": {
-      "line": 534,
+      "line": 532,
       "packages": [
         {
           "antiFeatures": [],
@@ -15279,7 +15133,7 @@
       "sourceUrl": "https://github.com/stroke-input/stroke-input-android"
     },
     "Sudoku": {
-      "line": 1151,
+      "line": 1143,
       "packages": [
         {
           "antiFeatures": [],
@@ -15298,7 +15152,7 @@
       "sourceUrl": "https://github.com/TheSunCat/Sudoku"
     },
     "Super Productivity": {
-      "line": 799,
+      "line": 793,
       "packages": [
         {
           "antiFeatures": [],
@@ -15321,7 +15175,7 @@
       "sourceUrl": "https://github.com/super-productivity/super-productivity"
     },
     "Super Retro Mega Wars": {
-      "line": 1161,
+      "line": 1153,
       "packages": [
         {
           "antiFeatures": [],
@@ -15342,7 +15196,7 @@
       "sourceUrl": "https://github.com/retrowars/retrowars"
     },
     "SuperFreezZ": {
-      "line": 907,
+      "line": 901,
       "packages": [
         {
           "antiFeatures": [],
@@ -15363,7 +15217,7 @@
       "sourceUrl": "https://gitlab.com/SuperFreezZ/SuperFreezZ"
     },
     "SuperTuxKart": {
-      "line": 1157,
+      "line": 1149,
       "packages": [
         {
           "antiFeatures": [],
@@ -15385,7 +15239,7 @@
       "sourceUrl": "https://github.com/supertuxkart/stk-code"
     },
     "Syncopoli": {
-      "line": 878,
+      "line": 872,
       "packages": [
         {
           "antiFeatures": [],
@@ -15408,7 +15262,7 @@
       "sourceUrl": "https://gitlab.com/fengshaun/syncopoli"
     },
     "Syncthing-Fork": {
-      "line": 879,
+      "line": 873,
       "packages": [
         {
           "antiFeatures": [],
@@ -15433,10 +15287,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/Catfriend1/syncthing-android"
+      "sourceUrl": "https://github.com/researchxxl/syncthing-android"
     },
     "Syncthing-Lite": {
-      "line": 880,
+      "line": 874,
       "packages": [
         {
           "antiFeatures": [],
@@ -15454,10 +15308,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/Catfriend1/syncthing-lite"
+      "sourceUrl": "https://github.com/researchxxl/syncthing-lite"
     },
     "SystemUI Tuner": {
-      "line": 908,
+      "line": 902,
       "packages": [
         {
           "antiFeatures": [
@@ -15483,7 +15337,7 @@
       "sourceUrl": "https://github.com/zacharee/Tweaker"
     },
     "TTS Util": {
-      "line": 996,
+      "line": 989,
       "packages": [
         {
           "antiFeatures": [],
@@ -15503,10 +15357,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/Danesprite/tts-util-app"
+      "sourceUrl": "https://github.com/drmfinlay/tts-util-app"
     },
     "Table Habit": {
-      "line": 489,
+      "line": 488,
       "packages": [
         {
           "antiFeatures": [],
@@ -15527,7 +15381,7 @@
       "sourceUrl": "https://github.com/FriesI23/mhabit"
     },
     "Tack": {
-      "line": 677,
+      "line": 672,
       "packages": [
         {
           "antiFeatures": [],
@@ -15548,7 +15402,7 @@
       "sourceUrl": "https://github.com/patzly/tack-android"
     },
     "Tailscale": {
-      "line": 1031,
+      "line": 1023,
       "packages": [
         {
           "antiFeatures": [
@@ -15573,7 +15427,7 @@
       "sourceUrl": "https://github.com/tailscale/tailscale-android"
     },
     "Tarnhelm": {
-      "line": 955,
+      "line": 948,
       "packages": [
         {
           "antiFeatures": [],
@@ -15596,7 +15450,7 @@
       "sourceUrl": "https://github.com/lz233/Tarnhelm"
     },
     "TaskManager": {
-      "line": 909,
+      "line": 903,
       "packages": [
         {
           "antiFeatures": [],
@@ -15615,7 +15469,7 @@
       "sourceUrl": "https://github.com/RohitKushvaha01/TaskManager"
     },
     "Tasks.org": {
-      "line": 940,
+      "line": 933,
       "packages": [
         {
           "antiFeatures": [],
@@ -15641,7 +15495,7 @@
       "sourceUrl": "https://github.com/tasks/tasks"
     },
     "Tempus": {
-      "line": 715,
+      "line": 709,
       "packages": [
         {
           "antiFeatures": [],
@@ -15677,7 +15531,7 @@
       "sourceUrl": "https://github.com/eddyizm/tempus"
     },
     "TermuC": {
-      "line": 321,
+      "line": 320,
       "packages": [
         {
           "antiFeatures": [],
@@ -15701,7 +15555,7 @@
       "sourceUrl": "https://github.com/RainbowC0/TermuC"
     },
     "Termux": {
-      "line": 918,
+      "line": 911,
       "packages": [
         {
           "antiFeatures": [],
@@ -15725,7 +15579,7 @@
       "sourceUrl": "https://github.com/termux/termux-app"
     },
     "Threema Libre": {
-      "line": 630,
+      "line": 625,
       "packages": [
         {
           "antiFeatures": [
@@ -15761,7 +15615,7 @@
       "sourceUrl": "https://github.com/threema-ch/threema-android"
     },
     "Thud": {
-      "line": 826,
+      "line": 820,
       "packages": [
         {
           "antiFeatures": [
@@ -15782,7 +15636,7 @@
       "sourceUrl": "https://github.com/aerotoad/Thud"
     },
     "Thumb-Key": {
-      "line": 535,
+      "line": 533,
       "packages": [
         {
           "antiFeatures": [],
@@ -15814,7 +15668,7 @@
       "sourceUrl": "https://github.com/dessalines/thumb-key"
     },
     "Thunder": {
-      "line": 307,
+      "line": 306,
       "packages": [
         {
           "antiFeatures": [],
@@ -15837,7 +15691,7 @@
       "sourceUrl": "https://github.com/thunder-app/thunder"
     },
     "Thunderbird": {
-      "line": 401,
+      "line": 400,
       "packages": [
         {
           "antiFeatures": [],
@@ -15860,7 +15714,7 @@
       "sourceUrl": "https://github.com/thunderbird/thunderbird-android"
     },
     "TimePlanner": {
-      "line": 800,
+      "line": 794,
       "packages": [
         {
           "antiFeatures": [],
@@ -15881,7 +15735,7 @@
       "sourceUrl": "https://github.com/v1tzor/TimePlanner"
     },
     "Timeto.me": {
-      "line": 653,
+      "line": 648,
       "packages": [
         {
           "antiFeatures": [],
@@ -15902,7 +15756,7 @@
       "sourceUrl": "https://github.com/Medvedev91/timeto.me"
     },
     "Tiny Weather Forecast Germany": {
-      "line": 1062,
+      "line": 1054,
       "packages": [
         {
           "antiFeatures": [],
@@ -15944,7 +15798,7 @@
       "sourceUrl": "https://codeberg.org/Starfish/TinyWeatherForecastGermany"
     },
     "Tokn": {
-      "line": 767,
+      "line": 761,
       "packages": [
         {
           "antiFeatures": [],
@@ -15963,10 +15817,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/fthomys/tokn"
+      "sourceUrl": "https://github.com/tokn-authenticator/tokn"
     },
     "TorrServe": {
-      "line": 385,
+      "line": 384,
       "packages": [
         {
           "antiFeatures": [
@@ -15993,7 +15847,7 @@
       "sourceUrl": "https://github.com/YouROK/TorrServe"
     },
     "Track & Graph": {
-      "line": 995,
+      "line": 988,
       "packages": [
         {
           "antiFeatures": [],
@@ -16056,7 +15910,7 @@
       "sourceUrl": "https://github.com/TrackerControl/tracker-control-android"
     },
     "Traditional T9": {
-      "line": 536,
+      "line": 534,
       "packages": [
         {
           "antiFeatures": [],
@@ -16080,7 +15934,7 @@
       "sourceUrl": "https://github.com/sspanak/tt9"
     },
     "Trail Sense": {
-      "line": 577,
+      "line": 574,
       "packages": [
         {
           "antiFeatures": [],
@@ -16105,7 +15959,7 @@
       "sourceUrl": "https://github.com/kylecorry31/Trail-Sense"
     },
     "Trailence": {
-      "line": 578,
+      "line": 575,
       "packages": [
         {
           "antiFeatures": [
@@ -16134,7 +15988,7 @@
       "sourceUrl": "https://github.com/trailence/trailence-front"
     },
     "Transistor": {
-      "line": 716,
+      "line": 710,
       "packages": [
         {
           "antiFeatures": [],
@@ -16170,7 +16024,7 @@
       "sourceUrl": "https://codeberg.org/y20k/transistor"
     },
     "Transito": {
-      "line": 805,
+      "line": 799,
       "packages": [
         {
           "antiFeatures": [],
@@ -16189,7 +16043,7 @@
       "sourceUrl": "https://git.sr.ht/~mil/transito"
     },
     "Translate You": {
-      "line": 949,
+      "line": 942,
       "packages": [
         {
           "antiFeatures": [],
@@ -16225,7 +16079,7 @@
       "sourceUrl": "https://github.com/you-apps/TranslateYou"
     },
     "Transportr": {
-      "line": 806,
+      "line": 800,
       "packages": [
         {
           "antiFeatures": [
@@ -16269,7 +16123,7 @@
       "sourceUrl": "https://github.com/grote/transportr"
     },
     "Treble Info": {
-      "line": 910,
+      "line": 904,
       "packages": [
         {
           "antiFeatures": [],
@@ -16288,7 +16142,7 @@
       "sourceUrl": "https://gitlab.com/TrebleInfo/TrebleInfo"
     },
     "Trime": {
-      "line": 537,
+      "line": 535,
       "packages": [
         {
           "antiFeatures": [],
@@ -16309,7 +16163,7 @@
       "sourceUrl": "https://github.com/osfans/trime"
     },
     "Tsacdop": {
-      "line": 780,
+      "line": 774,
       "packages": [
         {
           "antiFeatures": [
@@ -16329,10 +16183,10 @@
           "store": "F-Droid"
         }
       ],
-      "sourceUrl": "https://github.com/stonega/tsacdop"
+      "sourceUrl": "https://github.com/tsacdop/tsacdop"
     },
     "Tuner": {
-      "line": 678,
+      "line": 673,
       "packages": [
         {
           "antiFeatures": [],
@@ -16353,7 +16207,7 @@
       "sourceUrl": "https://github.com/thetwom/Tuner"
     },
     "Tusky": {
-      "line": 308,
+      "line": 307,
       "packages": [
         {
           "antiFeatures": [],
@@ -16376,7 +16230,7 @@
       "sourceUrl": "https://codeberg.org/tusky/Tusky"
     },
     "Tuta Calendar": {
-      "line": 263,
+      "line": 262,
       "packages": [
         {
           "antiFeatures": [
@@ -16403,7 +16257,7 @@
       "sourceUrl": "https://github.com/tutao/tutanota"
     },
     "Tutanota": {
-      "line": 402,
+      "line": 401,
       "packages": [
         {
           "antiFeatures": [
@@ -16431,7 +16285,7 @@
       "sourceUrl": "https://github.com/tutao/tutanota"
     },
     "Tux Math": {
-      "line": 1099,
+      "line": 1091,
       "packages": [
         {
           "antiFeatures": [],
@@ -16450,7 +16304,7 @@
       "sourceUrl": "https://gitlab.com/Afrikalan/tuxmath-android"
     },
     "Tux Paint": {
-      "line": 480,
+      "line": 479,
       "packages": [
         {
           "antiFeatures": [],
@@ -16473,7 +16327,7 @@
       "sourceUrl": "https://github.com/tux4kids/Tuxpaint-Android"
     },
     "Twire": {
-      "line": 598,
+      "line": 594,
       "packages": [
         {
           "antiFeatures": [
@@ -16497,7 +16351,7 @@
       "sourceUrl": "https://github.com/twireapp/Twire"
     },
     "URLCheck": {
-      "line": 958,
+      "line": 951,
       "packages": [
         {
           "antiFeatures": [],
@@ -16526,10 +16380,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/TrianguloY/UrlChecker"
+      "sourceUrl": "https://github.com/TrianguloY/URLCheck"
     },
     "USB Descriptor Explorer": {
-      "line": 997,
+      "line": 990,
       "packages": [
         {
           "antiFeatures": [],
@@ -16550,7 +16404,7 @@
       "sourceUrl": "https://github.com/iodn/android-usb-device-info"
     },
     "UnCiv": {
-      "line": 1172,
+      "line": 1164,
       "packages": [
         {
           "antiFeatures": [],
@@ -16571,7 +16425,7 @@
       "sourceUrl": "https://github.com/yairm210/UnCiv"
     },
     "Unexpected Keyboard": {
-      "line": 538,
+      "line": 536,
       "packages": [
         {
           "antiFeatures": [],
@@ -16590,7 +16444,7 @@
       "sourceUrl": "https://github.com/Julow/Unexpected-Keyboard"
     },
     "Unitto": {
-      "line": 254,
+      "line": 252,
       "packages": [
         {
           "antiFeatures": [],
@@ -16609,7 +16463,7 @@
       "sourceUrl": "https://github.com/sadellie/unitto"
     },
     "Universal Installer": {
-      "line": 911,
+      "line": 905,
       "packages": [
         {
           "antiFeatures": [],
@@ -16653,7 +16507,7 @@
       "sourceUrl": "https://github.com/pass-with-high-score/universal-installer"
     },
     "UntrackMe": {
-      "line": 957,
+      "line": 950,
       "packages": [
         {
           "antiFeatures": [],
@@ -16672,7 +16526,7 @@
       "sourceUrl": "https://framagit.org/tom79/nitterizeme"
     },
     "Untracker": {
-      "line": 956,
+      "line": 949,
       "packages": [
         {
           "antiFeatures": [],
@@ -16691,7 +16545,7 @@
       "sourceUrl": "https://github.com/zhanghai/Untracker"
     },
     "UpgradeAll": {
-      "line": 912,
+      "line": 906,
       "packages": [
         {
           "antiFeatures": [],
@@ -16714,7 +16568,7 @@
       "sourceUrl": "https://github.com/DUpdateSystem/UpgradeAll"
     },
     "Urik": {
-      "line": 539,
+      "line": 537,
       "packages": [
         {
           "antiFeatures": [],
@@ -16733,7 +16587,7 @@
       "sourceUrl": "https://github.com/urikdev/Urik"
     },
     "VLC": {
-      "line": 1017,
+      "line": 1010,
       "packages": [
         {
           "antiFeatures": [],
@@ -16763,7 +16617,7 @@
       "sourceUrl": "https://www.videolan.org/vlc/download-android.html"
     },
     "Valv": {
-      "line": 792,
+      "line": 786,
       "packages": [
         {
           "antiFeatures": [],
@@ -16794,8 +16648,40 @@
       ],
       "sourceUrl": "https://github.com/Arctosoft/Valv-Android"
     },
+    "Vanilla": {
+      "line": 253,
+      "packages": [
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-10",
+          "license": "GPL-3.0-or-later",
+          "packageId": "com.sosauce.cutecalc",
+          "permissionCount": 0,
+          "repository": "F-Droid",
+          "reproducible": true,
+          "sensitivePermissions": [],
+          "sourceArchive": true,
+          "sourceCode": "https://github.com/sosauce/Vanilla",
+          "store": "F-Droid"
+        },
+        {
+          "antiFeatures": [],
+          "lastUpdated": "2026-12-06",
+          "license": "GPL-3.0-or-later",
+          "packageId": "com.sosauce.cutecalc",
+          "permissionCount": 0,
+          "repository": "IzzyOnDroid",
+          "reproducible": null,
+          "sensitivePermissions": [],
+          "sourceArchive": false,
+          "sourceCode": "https://github.com/sosauce/Vanilla",
+          "store": "IzzyOnDroid"
+        }
+      ],
+      "sourceUrl": "https://github.com/sosauce/Vanilla"
+    },
     "Vault": {
-      "line": 768,
+      "line": 762,
       "packages": [
         {
           "antiFeatures": [
@@ -16820,7 +16706,7 @@
       "sourceUrl": "https://github.com/arsvechkarev/Vault"
     },
     "Vespucci": {
-      "line": 580,
+      "line": 576,
       "packages": [
         {
           "antiFeatures": [],
@@ -16846,7 +16732,7 @@
       "sourceUrl": "https://github.com/MarcusWolschon/osmeditor4android"
     },
     "Voice": {
-      "line": 781,
+      "line": 775,
       "packages": [
         {
           "antiFeatures": [],
@@ -16882,7 +16768,7 @@
       "sourceUrl": "https://github.com/PaulWoitaschek/Voice"
     },
     "Voice Keyboard": {
-      "line": 540,
+      "line": 538,
       "packages": [
         {
           "antiFeatures": [
@@ -16905,7 +16791,7 @@
       "sourceUrl": "https://github.com/rustemar/voice-keyboard"
     },
     "Voice Notify": {
-      "line": 998,
+      "line": 991,
       "packages": [
         {
           "antiFeatures": [],
@@ -16927,7 +16813,7 @@
       "sourceUrl": "https://github.com/pilot51/voicenotify"
     },
     "VolumeScroll": {
-      "line": 999,
+      "line": 992,
       "packages": [
         {
           "antiFeatures": [],
@@ -16946,7 +16832,7 @@
       "sourceUrl": "https://github.com/YeapGuy/VolumeScroll"
     },
     "Voyager": {
-      "line": 309,
+      "line": 308,
       "packages": [
         {
           "antiFeatures": [],
@@ -16968,7 +16854,7 @@
       "sourceUrl": "https://github.com/aeharding/voyager"
     },
     "WG Tunnel": {
-      "line": 1033,
+      "line": 1025,
       "packages": [
         {
           "antiFeatures": [],
@@ -16992,10 +16878,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/wgtunnel/wgtunnel"
+      "sourceUrl": "https://github.com/wgtunnel/android"
     },
     "WM Keyboard": {
-      "line": 541,
+      "line": 539,
       "packages": [
         {
           "antiFeatures": [],
@@ -17029,7 +16915,7 @@
       "sourceUrl": "https://github.com/wasi-master/wmkeyboard"
     },
     "Wall You": {
-      "line": 1046,
+      "line": 1038,
       "packages": [
         {
           "antiFeatures": [
@@ -17065,7 +16951,7 @@
       "sourceUrl": "https://github.com/you-apps/WallYou"
     },
     "WallFlow": {
-      "line": 1047,
+      "line": 1039,
       "packages": [
         {
           "antiFeatures": [
@@ -17109,7 +16995,7 @@
       "sourceUrl": "https://github.com/ammargitham/WallFlow"
     },
     "WallMan": {
-      "line": 1048,
+      "line": 1040,
       "packages": [
         {
           "antiFeatures": [],
@@ -17130,7 +17016,7 @@
       "sourceUrl": "https://gitlab.com/colorata/wallman"
     },
     "Warpinator": {
-      "line": 436,
+      "line": 435,
       "packages": [
         {
           "antiFeatures": [],
@@ -17170,7 +17056,7 @@
       "sourceUrl": "https://github.com/slowscript/warpinator-android"
     },
     "Wattz": {
-      "line": 224,
+      "line": 223,
       "packages": [
         {
           "antiFeatures": [],
@@ -17191,7 +17077,7 @@
       "sourceUrl": "https://github.com/dubrowgn/wattz"
     },
     "Wave Lines Live Wallpaper": {
-      "line": 1049,
+      "line": 1041,
       "packages": [
         {
           "antiFeatures": [],
@@ -17210,7 +17096,7 @@
       "sourceUrl": "https://github.com/markusfisch/WaveLinesWallpaper"
     },
     "Weather": {
-      "line": 1063,
+      "line": 1055,
       "packages": [
         {
           "antiFeatures": [],
@@ -17233,7 +17119,7 @@
       "sourceUrl": "https://github.com/sunilpaulmathew/Weather"
     },
     "WeatherMaster": {
-      "line": 1064,
+      "line": 1056,
       "packages": [
         {
           "antiFeatures": [],
@@ -17256,7 +17142,7 @@
       "sourceUrl": "https://github.com/PranshulGG/WeatherMaster"
     },
     "WebLibre": {
-      "line": 242,
+      "line": 241,
       "packages": [
         {
           "antiFeatures": [],
@@ -17284,7 +17170,7 @@
       "sourceUrl": "https://github.com/FaFre/WebLibre"
     },
     "Webview Kiosk": {
-      "line": 243,
+      "line": 242,
       "packages": [
         {
           "antiFeatures": [],
@@ -17332,7 +17218,7 @@
       "sourceUrl": "https://github.com/nktnet1/webview-kiosk"
     },
     "Whisper": {
-      "line": 654,
+      "line": 649,
       "packages": [
         {
           "antiFeatures": [
@@ -17356,7 +17242,7 @@
       "sourceUrl": "https://github.com/woheller69/whisperIME"
     },
     "WiFi Walkie Talkie": {
-      "line": 631,
+      "line": 626,
       "packages": [
         {
           "antiFeatures": [],
@@ -17377,7 +17263,7 @@
       "sourceUrl": "https://github.com/js-labs/WalkieTalkie"
     },
     "WifiAnalyzer": {
-      "line": 913,
+      "line": 907,
       "packages": [
         {
           "antiFeatures": [],
@@ -17399,7 +17285,7 @@
       "sourceUrl": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer"
     },
     "Wikipedia": {
-      "line": 844,
+      "line": 838,
       "packages": [
         {
           "antiFeatures": [
@@ -17427,7 +17313,7 @@
       "sourceUrl": "https://github.com/wikimedia/apps-android-wikipedia"
     },
     "Wire": {
-      "line": 632,
+      "line": 627,
       "packages": [
         {
           "antiFeatures": [
@@ -17457,7 +17343,7 @@
       "sourceUrl": "https://github.com/wireapp/wire-android"
     },
     "Word Tracer": {
-      "line": 1180,
+      "line": 1172,
       "packages": [
         {
           "antiFeatures": [],
@@ -17476,7 +17362,7 @@
       "sourceUrl": "https://github.com/plhosk/wordtracer"
     },
     "WordleSolver": {
-      "line": 1128,
+      "line": 1120,
       "packages": [
         {
           "antiFeatures": [],
@@ -17495,7 +17381,7 @@
       "sourceUrl": "https://github.com/billthefarmer/wordlesolver"
     },
     "Xed-Editor (Karbon)": {
-      "line": 926,
+      "line": 919,
       "packages": [
         {
           "antiFeatures": [],
@@ -17537,7 +17423,7 @@
       "sourceUrl": "https://github.com/Xed-Editor/Xed-Editor"
     },
     "Xeonjia": {
-      "line": 1129,
+      "line": 1121,
       "packages": [
         {
           "antiFeatures": [],
@@ -17556,7 +17442,7 @@
       "sourceUrl": "https://gitlab.com/deepdaikon/Xeonjia"
     },
     "Xtra": {
-      "line": 599,
+      "line": 595,
       "packages": [
         {
           "antiFeatures": [
@@ -17580,7 +17466,7 @@
       "sourceUrl": "https://github.com/crackededed/Xtra"
     },
     "YAM Launcher": {
-      "line": 563,
+      "line": 560,
       "packages": [
         {
           "antiFeatures": [],
@@ -17615,10 +17501,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://codeberg.org/ottoptj/yamlauncher"
+      "sourceUrl": "https://codeberg.org/thomasboom/YAM-Launcher"
     },
     "YTDLnis": {
-      "line": 386,
+      "line": 385,
       "packages": [
         {
           "antiFeatures": [],
@@ -17644,7 +17530,7 @@
       "sourceUrl": "https://github.com/deniscerri/ytdlnis"
     },
     "Yagni Launcher": {
-      "line": 562,
+      "line": 559,
       "packages": [
         {
           "antiFeatures": [],
@@ -17682,10 +17568,10 @@
           "store": "IzzyOnDroid"
         }
       ],
-      "sourceUrl": "https://github.com/JackEblan/YagniLauncher"
+      "sourceUrl": "https://github.com/T31n/YagniLauncher"
     },
     "Zade's Wallpaper": {
-      "line": 1050,
+      "line": 1042,
       "packages": [
         {
           "antiFeatures": [],
@@ -17704,7 +17590,7 @@
       "sourceUrl": "https://github.com/zadeviggers/wallpaper"
     },
     "Zorin Connect": {
-      "line": 437,
+      "line": 436,
       "packages": [
         {
           "antiFeatures": [],
@@ -17740,7 +17626,7 @@
       "sourceUrl": "https://github.com/ZorinOS/zorin-connect-android"
     },
     "Zoysii": {
-      "line": 1130,
+      "line": 1122,
       "packages": [
         {
           "antiFeatures": [],
@@ -17759,7 +17645,7 @@
       "sourceUrl": "https://gitlab.com/deepdaikon/Zoysii"
     },
     "aShell You": {
-      "line": 886,
+      "line": 880,
       "packages": [
         {
           "antiFeatures": [],
@@ -17783,7 +17669,7 @@
       "sourceUrl": "https://github.com/DP-Hridayan/aShellYou"
     },
     "addy.io Android": {
-      "line": 390,
+      "line": 389,
       "packages": [
         {
           "antiFeatures": [],
@@ -17805,7 +17691,7 @@
       "sourceUrl": "https://github.com/anonaddy/addy-android"
     },
     "droidVNC-NG": {
-      "line": 973,
+      "line": 966,
       "packages": [
         {
           "antiFeatures": [],
@@ -17828,7 +17714,7 @@
       "sourceUrl": "https://github.com/bk138/droidVNC-NG"
     },
     "eSpeak": {
-      "line": 930,
+      "line": 923,
       "packages": [
         {
           "antiFeatures": [],
@@ -17847,7 +17733,7 @@
       "sourceUrl": "https://github.com/espeak-ng/espeak-ng"
     },
     "fcitx5-android": {
-      "line": 522,
+      "line": 520,
       "packages": [
         {
           "antiFeatures": [],
@@ -17868,7 +17754,7 @@
       "sourceUrl": "https://github.com/fcitx5-android/fcitx5-android"
     },
     "floccus": {
-      "line": 872,
+      "line": 866,
       "packages": [
         {
           "antiFeatures": [],
@@ -17908,7 +17794,7 @@
       "sourceUrl": "https://github.com/floccusaddon/floccus"
     },
     "freeDictionaryApp": {
-      "line": 341,
+      "line": 340,
       "packages": [
         {
           "antiFeatures": [
@@ -17944,7 +17830,7 @@
       "sourceUrl": "https://github.com/yamin8000/freeDictionaryApp"
     },
     "hEARtest": {
-      "line": 861,
+      "line": 855,
       "packages": [
         {
           "antiFeatures": [],
@@ -17966,7 +17852,7 @@
       "sourceUrl": "https://github.com/woheller69/audiometry"
     },
     "jtx Board": {
-      "line": 725,
+      "line": 719,
       "packages": [
         {
           "antiFeatures": [],
@@ -17993,7 +17879,7 @@
       "sourceUrl": "https://github.com/TechbeeAT/jtxBoard"
     },
     "little music player": {
-      "line": 688,
+      "line": 683,
       "packages": [
         {
           "antiFeatures": [],
@@ -18017,7 +17903,7 @@
       "sourceUrl": "https://github.com/martinmimigames/little-music-player"
     },
     "monocles chat": {
-      "line": 609,
+      "line": 604,
       "packages": [
         {
           "antiFeatures": [],
@@ -18051,7 +17937,7 @@
       "sourceUrl": "https://codeberg.org/monocles/monocles_chat"
     },
     "monocles mail": {
-      "line": 398,
+      "line": 397,
       "packages": [
         {
           "antiFeatures": [],
@@ -18072,7 +17958,7 @@
       "sourceUrl": "https://codeberg.org/monocles/monocles_mail"
     },
     "mpv for Android": {
-      "line": 1013,
+      "line": 1006,
       "packages": [
         {
           "antiFeatures": [],
@@ -18097,7 +17983,7 @@
       "sourceUrl": "https://github.com/mpv-android/mpv-android"
     },
     "mpvExtended": {
-      "line": 1014,
+      "line": 1007,
       "packages": [
         {
           "antiFeatures": [],
@@ -18122,7 +18008,7 @@
       "sourceUrl": "https://github.com/marlboro-advance/mpvex"
     },
     "neutriNote": {
-      "line": 732,
+      "line": 726,
       "packages": [
         {
           "antiFeatures": [],
@@ -18148,7 +18034,7 @@
       "sourceUrl": "https://github.com/appml/neutrinote"
     },
     "openScale": {
-      "line": 864,
+      "line": 858,
       "packages": [
         {
           "antiFeatures": [],
@@ -18171,7 +18057,7 @@
       "sourceUrl": "https://github.com/oliexdev/openScale"
     },
     "ownCloud": {
-      "line": 875,
+      "line": 869,
       "packages": [
         {
           "antiFeatures": [],
@@ -18217,7 +18103,7 @@
       "sourceUrl": "https://github.com/IngoZenz/personaldnsfilter"
     },
     "phiola": {
-      "line": 690,
+      "line": 685,
       "packages": [
         {
           "antiFeatures": [],
@@ -18242,7 +18128,7 @@
       "sourceUrl": "https://github.com/stsaz/phiola"
     },
     "phyphox": {
-      "line": 840,
+      "line": 834,
       "packages": [
         {
           "antiFeatures": [],
@@ -18268,7 +18154,7 @@
       "sourceUrl": "https://github.com/phyphox/phyphox-android"
     },
     "yetCalc": {
-      "line": 255,
+      "line": 254,
       "packages": [
         {
           "antiFeatures": [
@@ -18302,7 +18188,7 @@
       "sourceUrl": "https://github.com/Yet-Zio/yetCalc"
     },
     "\u00b5Launcher": {
-      "line": 564,
+      "line": 561,
       "packages": [
         {
           "antiFeatures": [],
@@ -18323,7 +18209,7 @@
       "sourceUrl": "https://launcher.jrpie.de"
     },
     "\u03bclogger": {
-      "line": 581,
+      "line": 577,
       "packages": [
         {
           "antiFeatures": [],
@@ -18349,7 +18235,7 @@
       "sourceUrl": "https://github.com/bfabiszewski/ulogger-android"
     }
   },
-  "generatedAt": "2026-12-23T01:38:47Z",
+  "generatedAt": "2026-12-23T01:43:34Z",
   "schemaVersion": 1,
   "sources": {
     "fdroid": {
