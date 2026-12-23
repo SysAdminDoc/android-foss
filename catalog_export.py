@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the README catalog to deterministic machine-readable JSON."""
+"""Export the README catalog as catalog.json for the search page and catalog.html for readers."""
 
 from __future__ import annotations
 
@@ -11,9 +11,11 @@ import sys
 from urllib.parse import urlparse
 
 from catalog_check import README, AppEntry, parse_entries, validate_duplicate_packages
+from catalog_pages import render_page
 
 
 OUTPUT = Path("catalog.json")
+TRUST = Path("catalog-trust.json")
 HEADING_RE = re.compile(r"^(?P<level>#{2,3})\s+(?P<text>.+?)\s*$")
 
 
@@ -78,19 +80,32 @@ def export_catalog(lines: list[str]) -> dict[str, object]:
     }
 
 
+def english_summaries(trust: dict) -> dict[tuple[str, str], str]:
+    return {
+        (package["store"], package["packageId"]): package.get("summary", {}).get("en", "")
+        for entry in trust["entries"].values()
+        for package in entry["packages"]
+    }
+
+
+def build_files() -> dict[str, str]:
+    """Every file this script writes, by name."""
+    catalog = export_catalog(README.read_text(encoding="utf-8").splitlines(keepends=True))
+    summaries = english_summaries(json.loads(TRUST.read_text(encoding="utf-8")))
+    return {
+        OUTPUT.name: json.dumps(catalog, indent=2, sort_keys=True) + "\n",
+        "catalog.html": render_page(catalog["entries"], summaries),
+    }
+
+
 def main() -> int:
-    parser = ArgumentParser(description="Export README.md catalog entries to catalog.json.")
-    parser.add_argument("--output", default=str(OUTPUT), help="JSON output path")
+    parser = ArgumentParser(description="Export the README.md catalog to catalog.json and catalog.html.")
+    parser.add_argument("--output", type=Path, default=Path("."), help="folder to write to")
     args = parser.parse_args()
 
-    catalog = export_catalog(README.read_text(encoding="utf-8").splitlines(keepends=True))
-    output = Path(args.output)
-    output.write_text(
-        json.dumps(catalog, indent=2, sort_keys=True) + "\n",
-        encoding="utf-8",
-        newline="\n",
-    )
-    print(f"wrote {output}: {catalog['entryCount']} entries")
+    for name, text in build_files().items():
+        (args.output / name).write_text(text, encoding="utf-8", newline="\n")
+        print(f"wrote {args.output / name}")
     return 0
 
 

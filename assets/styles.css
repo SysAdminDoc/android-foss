@@ -838,6 +838,58 @@ a.signal:hover {
 	font-weight: 720;
 }
 
+.full-list {
+	padding-block: 3rem 5rem;
+}
+
+.full-list h1 {
+	margin: 0;
+	font-size: clamp(2rem, 6vw, 3rem);
+	line-height: 1.1;
+	letter-spacing: -0.03em;
+}
+
+.full-list ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.full-list .list-contents {
+	columns: 15rem;
+	margin-block: 2rem 1rem;
+	color: var(--muted);
+}
+
+.full-list section {
+	padding-top: 2.4rem;
+	scroll-margin-top: 3rem;
+}
+
+.full-list section h2 {
+	margin: 0 0 0.6rem;
+	font-size: 1.35rem;
+}
+
+.full-list section li {
+	padding-block: 0.7rem;
+	border-top: 1px solid var(--border);
+	overflow-wrap: anywhere;
+}
+
+.full-list section li p {
+	margin: 0.15rem 0 0;
+	color: var(--muted);
+}
+
+.full-list section a {
+	margin-right: 0.6rem;
+}
+
+.full-list .list-name {
+	font-weight: 750;
+}
+
 .site-footer {
 	border-top: 1px solid var(--border);
 	background: var(--bg-soft);

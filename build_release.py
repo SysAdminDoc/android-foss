@@ -12,6 +12,7 @@ ARCHIVE = DIST / f"android-foss-v{VERSION}.zip"
 CHECKSUM = DIST / f"android-foss-v{VERSION}.zip.sha256"
 TOP_LEVEL_FILES = (
     "index.html",
+    "catalog.html",
     "manifest.webmanifest",
     "sw.js",
     "README.md",

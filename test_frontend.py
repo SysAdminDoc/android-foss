@@ -5,7 +5,7 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 
-from catalog_export import export_catalog
+from catalog_export import build_files
 
 
 ROOT = Path(__file__).resolve().parent
@@ -63,10 +63,11 @@ class FrontendTests(unittest.TestCase):
         self.assertIn(f"Browse {len(entries)} free", readme)
         self.assertEqual(5, sum(entry["category"] == "Calendar" for entry in entries))
 
-    def test_catalog_json_matches_readme(self):
-        catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
-        lines = (ROOT / "README.md").read_text(encoding="utf-8").splitlines(keepends=True)
-        self.assertEqual(export_catalog(lines), catalog)
+    def test_exported_files_match_the_readme(self):
+        for name, text in build_files().items():
+            with self.subTest(file=name):
+                current = (ROOT / name).read_text(encoding="utf-8")
+                self.assertTrue(text == current, f"{name} is out of date, run python catalog_export.py")
 
     def test_frontend_uses_local_runtime_assets(self):
         parser = AssetParser()

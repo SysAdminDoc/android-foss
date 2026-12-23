@@ -1237,10 +1237,9 @@ Run `python contributor_check.py` before submitting README catalog changes. It c
 changed entries for absolute source URLs, local trust metadata, blocked anti-features,
 license/update evidence, and live source-health signals.
 
-Run `python catalog_export.py` to refresh `catalog.json`, a deterministic
-machine-readable sidecar with each entry's name, category, source URL, source host,
-store links, package IDs, and README line number. The browser uses this file as its
-primary catalog and joins it with the optional trust and popularity sidecars.
+Run `python catalog_export.py` after any README or trust data change. It writes
+`catalog.json`, which the search page loads, and `catalog.html`, the full list that
+works without JavaScript.
 
 Run `python identity_check.py` to report duplicate names, duplicate source URLs,
 duplicate package IDs, and likely fork variants for maintainer review.

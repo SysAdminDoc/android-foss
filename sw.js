@@ -5,6 +5,7 @@ const CORE_ASSETS = [
 	'assets/styles.css',
 	'assets/i18n.js',
 	'assets/app.js',
+	'assets/saved-theme.js',
 	'assets/brand/android-foss-mark-126.png',
 	'assets/icons/favicon-32.png',
 	'assets/icons/apple-touch-icon.png',
@@ -13,7 +14,7 @@ const CORE_ASSETS = [
 	'catalog.json',
 	'catalog-trust.json',
 	'catalog-popularity.json',
-	'README.md',
+	'catalog.html',
 ];
 
 // Searches live in the query string, so every address of the page shares one cached copy.

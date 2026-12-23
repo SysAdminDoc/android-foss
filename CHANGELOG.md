@@ -43,6 +43,7 @@
 - Cut the logo the page loads from 326 KB to 11 KB.
 - Searching no longer fills the browser's offline storage with a copy of the page for every search. The page still opens offline from any search address.
 - The page now has a content security policy, so the browser refuses scripts, images and connections from anywhere else.
+- "Read the full catalog" opens a proper page with every app by category, its summary and its links. It works without JavaScript too. The link used to open raw Markdown.
 
 ## Android FOSS v0.0.16 (2026-09-12)
 

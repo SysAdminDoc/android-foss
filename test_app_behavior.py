@@ -195,6 +195,34 @@ class OfflineTests(PageTest):
         self.assertEqual(["https://example.invalid/pixel.png", "inline"], sorted(self.blocked))
 
 
+class FullListTests(PageTest):
+    def test_every_app_is_listed_by_category_without_javascript(self) -> None:
+        context = browser.new_context(java_script_enabled=False)
+        self.addCleanup(context.close)
+        page = context.new_page()
+        page.goto(site)
+        page.locator("noscript a").click()
+        listed = []
+        for section in page.locator("#list section").all():
+            category = section.locator("h2").inner_text()
+            for item in section.locator("li").all():
+                listed.append((category, item.locator(".list-name").inner_text(), item.locator("a").count() - 1))
+        categories = list(dict.fromkeys(entry["category"] for entry in CATALOG))
+        expected = [(entry["category"], entry["name"], len(entry["storeLinks"])) for entry in CATALOG]
+        self.assertEqual(sorted(expected, key=lambda app: categories.index(app[0])), listed)
+        self.assertEqual("none", page.locator("#list ul").first.evaluate("list => getComputedStyle(list).listStyleType"))
+
+    def test_page_links_to_it_and_it_keeps_the_chosen_theme(self) -> None:
+        self.open()
+        self.page.locator("#theme-select").select_option("light")
+        self.page.get_by_role("link", name="Read the full catalog").click()
+        expect(self.page.locator("h1")).to_have_text(f"All {len(CATALOG)} apps")
+        expect(self.page.locator("html")).to_have_attribute("data-theme", "light")
+        targets = self.page.locator(".list-contents a").evaluate_all("links => links.map(link => link.hash.slice(1))")
+        self.assertEqual(len({entry["category"] for entry in CATALOG}), len(set(targets)))
+        self.assertEqual([], [target for target in targets if self.page.locator(f"#{target}").count() != 1])
+
+
 class FilterTests(PageTest):
     def test_search_finds_an_app_by_package(self) -> None:
         self.open()

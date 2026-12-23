@@ -6,15 +6,6 @@ Actionable work only. Historical and completed roadmap material is archived in C
 
 Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced against the current site or data on 2026-12-22.
 
-### P2
-
-- [ ] P2 — Publish the full list as a readable page
-  Why: "Read the full catalog" and the no-JavaScript link open raw Markdown.
-  Evidence: measured, GitHub Pages serves `README.md` as `text/markdown`; awesome-selfhosted recommends its HTML version over Markdown
-  Touches: `catalog_export.py`, new `catalog.html`, `index.html`, `sw.js`, `build_release.py`
-  Acceptance: both links open a styled page listing every app by category that works with JavaScript off, and a test keeps it in step with `catalog.json`.
-  Complexity: M
-
 ### P3
 
 - [ ] P3 — Add a "recently added" view and feed
