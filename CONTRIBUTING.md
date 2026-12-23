@@ -10,6 +10,7 @@ Every listed app must meet these criteria:
 1. Actively developed, maintained, or supported
 1. Documentation is available, such as a project website
 1. Free of charge
+1. At least 6 months active development time
 
 F-Droid publishes useful [guidance on anti-features](https://f-droid.org/docs/Anti-Features/).
 

@@ -4,6 +4,8 @@ import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 
+from catalog_export import export_catalog
+
 
 ROOT = Path(__file__).resolve().parent
 VERSION = "0.0.16"
@@ -35,10 +37,24 @@ class FrontendTests(unittest.TestCase):
     def test_catalog_coverage_matches_marketing_copy(self):
         catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
         entries = catalog["entries"]
-        self.assertEqual(776, len(entries))
-        self.assertEqual(85, len({entry["category"] for entry in entries}))
-        self.assertEqual(838, sum(len(entry["storeLinks"]) for entry in entries))
+        index = (ROOT / "index.html").read_text(encoding="utf-8")
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        totals = {
+            "stat-apps": len(entries),
+            "stat-categories": len({entry["category"] for entry in entries}),
+            "stat-links": sum(len(entry["storeLinks"]) for entry in entries),
+            "result-count": len(entries),
+        }
+        for element, total in totals.items():
+            self.assertIn(f'id="{element}">{total}<', index)
+        self.assertIn(f"Search {len(entries)} open-source", index)
+        self.assertIn(f"Browse {len(entries)} free", readme)
         self.assertEqual(5, sum(entry["category"] == "Calendar" for entry in entries))
+
+    def test_catalog_json_matches_readme(self):
+        catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+        lines = (ROOT / "README.md").read_text(encoding="utf-8").splitlines(keepends=True)
+        self.assertEqual(export_catalog(lines), catalog)
 
     def test_frontend_uses_local_runtime_assets(self):
         parser = AssetParser()
