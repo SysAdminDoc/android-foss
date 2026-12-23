@@ -64,3 +64,10 @@ add it there and explain how a user avoids the problem.
 ```
 
 Please don't submit links to other third-party F-Droid repositories or the Google Play Store.
+
+## Alternatives to proprietary apps
+
+People often search for the app they want to leave. `alternatives.json` lists proprietary
+apps and the catalog entries that can replace them. Add your app there if it does the same
+main job, using its exact name from the README, then run `python catalog_export.py`. Only
+add a pairing you've tried or can back up from the app's own description.

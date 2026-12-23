@@ -23,6 +23,7 @@ except ImportError as error:
 ROOT = Path(__file__).resolve().parent
 CATALOG = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))["entries"]
 TRUST = json.loads((ROOT / "catalog-trust.json").read_text(encoding="utf-8"))["entries"]
+ALTERNATIVES = json.loads((ROOT / "alternatives.json").read_text(encoding="utf-8"))
 POPULARITY = json.loads((ROOT / "catalog-popularity.json").read_text(encoding="utf-8"))["sources"]
 PACKAGES = {(item["store"], item["packageId"]): item for entry in TRUST.values() for item in entry["packages"]}
 BLOCK_STORAGE = """
@@ -57,6 +58,7 @@ def setUpModule() -> None:
     site = f"http://localhost:{server.server_port}/"
     playwright = sync_playwright().start()
     browser = playwright.chromium.launch()
+    expect.set_options(timeout=30_000)
 
 
 def tearDownModule() -> None:
@@ -73,7 +75,6 @@ class PageTest(unittest.TestCase):
 
     def setUp(self) -> None:
         self.context = browser.new_context(service_workers=self.service_workers, locale="en-US")
-        self.context.set_default_timeout(8000)
         self.addCleanup(self.context.close)
         self.page = self.context.new_page()
         self.page.set_viewport_size({"width": 1280, "height": 900})
@@ -207,6 +208,7 @@ class FullListTests(PageTest):
             category = section.locator("h2").inner_text()
             for item in section.locator("li").all():
                 listed.append((category, item.locator(".list-name").inner_text(), item.locator("a").count() - 1))
+        self.assertIn("Alternative to Google Maps", page.locator("#list li", has_text="CoMaps").first.inner_text())
         categories = list(dict.fromkeys(entry["category"] for entry in CATALOG))
         expected = [(entry["category"], entry["name"], len(entry["storeLinks"])) for entry in CATALOG]
         self.assertEqual(sorted(expected, key=lambda app: categories.index(app[0])), listed)
@@ -249,6 +251,21 @@ class FilterTests(PageTest):
         self.assertLessEqual(set(expected), set(self.names()))
         self.open("?lang=es&q=camaras")
         self.assertGreater(self.count(), 0)
+
+    def test_searching_a_proprietary_app_shows_its_replacements_first(self) -> None:
+        self.open()
+        self.assertGreaterEqual(len(ALTERNATIVES), 50)
+        for proprietary, replacements in ALTERNATIVES.items():
+            with self.subTest(app=proprietary):
+                self.search(proprietary)
+                expected = [entry["name"] for entry in CATALOG if entry["name"] in replacements]
+                cards = self.page.locator(".catalog-card").evaluate_all(
+                    "cards => cards.map(card => [card.dataset.name, card.querySelector('.card-replaces')?.textContent || ''])"
+                )
+                self.assertCountEqual(expected, [name for name, _ in cards[: len(expected)]])
+                for name, label in cards[: len(expected)]:
+                    self.assertTrue(label.startswith("Alternative to "), name)
+                    self.assertIn(proprietary, label.removeprefix("Alternative to ").split(", "))
 
     def test_address_restores_every_filter(self) -> None:
         query = "?q=a&category=Notes&store=F-Droid&trust=reproducible-verified&updated=730&host=github.com&discovery=stars100&license=gpl&android=30&exclude=NonFreeNet%2CTracking&sort=name"

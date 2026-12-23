@@ -6,7 +6,7 @@ from __future__ import annotations
 import unittest
 import xml.etree.ElementTree as ET
 
-from catalog_export import export_catalog
+from catalog_export import add_replaced_apps, export_catalog
 from catalog_pages import FEED_LENGTH, render_feed
 
 
@@ -27,6 +27,14 @@ class CatalogExportTests(unittest.TestCase):
         self.assertEqual("Browser", entry["category"])
         self.assertEqual("github.com", entry["sourceHost"])
         self.assertEqual("org.example.app", entry["storeLinks"][0]["packageId"])
+
+    def test_alternatives_must_name_listed_apps(self) -> None:
+        entries = [{"name": "Maps"}, {"name": "Notes"}]
+        add_replaced_apps(entries, {"Big Maps": ["Maps"], "Other Maps": ["Maps"]})
+        self.assertEqual([{"name": "Maps", "replaces": ["Big Maps", "Other Maps"]}, {"name": "Notes"}], entries)
+
+        with self.assertRaisesRegex(SystemExit, "aren't in the list: Gone"):
+            add_replaced_apps(entries, {"Big Maps": ["Maps", "Gone"]})
 
     def test_feed_lists_the_newest_apps_with_distinct_times_and_addresses(self) -> None:
         entries = [

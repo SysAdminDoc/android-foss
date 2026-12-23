@@ -79,8 +79,10 @@ def render_app(entry: dict, summaries: dict[tuple[str, str], str]) -> str:
         f'<a href="{escape(link["url"])}">{link["store"]}<span class="sr-only"> for {escape(entry["name"])}</span></a>'
         for link in entry["storeLinks"]
     )
-    summary = store_summary(entry, summaries)
-    return "\t\t\t\t<li>" + " ".join(links) + (f"<p>{escape(summary)}</p>" if summary else "") + "</li>"
+    notes = [store_summary(entry, summaries)]
+    if entry.get("replaces"):
+        notes.append(f"Alternative to {', '.join(entry['replaces'])}")
+    return "\t\t\t\t<li>" + " ".join(links) + "".join(f"<p>{escape(note)}</p>" for note in notes if note) + "</li>"
 
 
 def render_page(entries: list[dict], summaries: dict[tuple[str, str], str]) -> str:

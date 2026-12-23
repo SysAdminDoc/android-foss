@@ -655,6 +655,17 @@ img {
 	line-height: 1.45;
 }
 
+.card-replaces {
+	margin: 0.6rem 0 0;
+	color: var(--muted);
+	font-size: 0.84rem;
+	line-height: 1.45;
+}
+
+.card-replaces strong {
+	color: var(--text);
+}
+
 .card-source {
 	margin: 0.6rem 0 0;
 	color: var(--subtle);

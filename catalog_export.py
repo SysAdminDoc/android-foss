@@ -17,6 +17,7 @@ from catalog_pages import render_feed, render_page
 
 OUTPUT = Path("catalog.json")
 TRUST = Path("catalog-trust.json")
+ALTERNATIVES = Path("alternatives.json")
 HEADING_RE = re.compile(r"^(?P<level>#{2,3})\s+(?P<text>.+?)\s*$")
 
 
@@ -102,11 +103,23 @@ def add_join_dates(entries: list[dict], previous: list[dict]) -> None:
         entry["added"] = day
 
 
+def add_replaced_apps(entries: list[dict], alternatives: dict[str, list[str]]) -> None:
+    """Turn {proprietary app: [listed apps]} into a "replaces" list on each entry."""
+    unknown = sorted({name for names in alternatives.values() for name in names} - {entry["name"] for entry in entries})
+    if unknown:
+        raise SystemExit(f"{ALTERNATIVES} names apps that aren't in the list: {', '.join(unknown)}")
+    for entry in entries:
+        replaces = [proprietary for proprietary, names in alternatives.items() if entry["name"] in names]
+        if replaces:
+            entry["replaces"] = replaces
+
+
 def build_files() -> dict[str, str]:
     """Every file this script writes, by name. Join dates carry over from the current catalog.json."""
     catalog = export_catalog(README.read_text(encoding="utf-8").splitlines(keepends=True))
     previous = json.loads(OUTPUT.read_text(encoding="utf-8"))["entries"] if OUTPUT.exists() else []
     add_join_dates(catalog["entries"], previous)
+    add_replaced_apps(catalog["entries"], json.loads(ALTERNATIVES.read_text(encoding="utf-8")))
     summaries = english_summaries(json.loads(TRUST.read_text(encoding="utf-8")))
     return {
         OUTPUT.name: json.dumps(catalog, indent=2, sort_keys=True) + "\n",

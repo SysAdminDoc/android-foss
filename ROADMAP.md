@@ -8,13 +8,6 @@ Evidence for each item is in RESEARCH.md. "Measured" means it was reproduced aga
 
 ### P3
 
-- [ ] P3 — Find apps by the proprietary app they replace
-  Why: people ask for "an alternative to X" more than for a category.
-  Evidence: r/fossdroid LibreFind thread (328 points); AlternativeTo; fiedri's "Alternatives to Google" page
-  Touches: new data file keyed by source URL, `catalog_export.py`, `assets/app.js`, `CONTRIBUTING.md`
-  Acceptance: searching the names of at least 50 common proprietary apps returns hand-checked replacements, labeled as such.
-  Complexity: L
-
 - [ ] P3 — Script the upstream sync
   Why: the fork had fallen 65 commits behind, and merging meant re-checking every change by hand.
   Evidence: measured during the 2026-12-22 merge

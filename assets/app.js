@@ -64,6 +64,7 @@
 	const state = {
 		items: [],
 		matches: [],
+		query: '',
 		visibleLimit: PAGE_SIZE,
 	};
 
@@ -196,9 +197,12 @@
 			reproduciblePackage,
 			sourceArchive: packages.some(item => item.sourceArchive === true),
 			noAntiFeatures: packages.length > 0 && packages.every(item => !item.antiFeatures || item.antiFeatures.length === 0),
+			replaces: entry.replaces || [],
+			foldedReplaces: (entry.replaces || []).map(fold),
 			score,
 			searchText: fold([
 				entry.name,
+				...(entry.replaces || []),
 				entry.category,
 				categoryLabel(entry.category),
 				entry.sourceHost,
@@ -302,7 +306,10 @@
 		if (mode === 'stars') {
 			return Number(right.popularity?.stars || -1) - Number(left.popularity?.stars || -1) || left.name.localeCompare(right.name);
 		}
-		return right.score - left.score || left.index - right.index;
+		// Searching for "WhatsApp" puts its replacements ahead of apps that only mention it.
+		return right.foldedReplaces.includes(state.query) - left.foldedReplaces.includes(state.query)
+			|| right.score - left.score
+			|| left.index - right.index;
 	}
 
 	function excludedNames() {
@@ -365,7 +372,8 @@
 
 	function applyFilters({ resetLimit = true } = {}) {
 		if (resetLimit) state.visibleLimit = PAGE_SIZE;
-		const terms = fold(elements.search.value).split(/\s+/).filter(Boolean);
+		state.query = fold(elements.search.value.trim());
+		const terms = state.query.split(/\s+/).filter(Boolean);
 		const excluded = excludedNames();
 		state.matches = state.items.filter(item => matchesAll(item, terms, excluded)).sort(compareItems);
 
@@ -500,6 +508,11 @@
 		card.append(makeElement('p', 'card-category', item.categoryLabel));
 		card.append(makeElement('h3', '', item.name));
 		card.append(makeDescription(item));
+		if (item.replaces.length) {
+			const replaces = makeElement('p', 'card-replaces');
+			replaces.append(makeElement('strong', '', text.alternativeTo), ` ${item.replaces.join(', ')}`);
+			card.append(replaces);
+		}
 
 		const source = makeElement('p', 'card-source');
 		source.append(makeElement('strong', '', text.source));

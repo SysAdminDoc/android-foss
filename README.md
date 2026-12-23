@@ -15,6 +15,7 @@ Browse 775 free and open-source Android apps without wading through a wall of li
 ## Why use Android FOSS?
 
 * Search the full catalog by app name, package ID, category, or source host.
+* Search for the app you want to leave, like Google Maps or WhatsApp, to see what can replace it.
 * Jump straight to source code and cataloged F-Droid or IzzyOnDroid packages.
 * Filter by license, Android version, anti-features, permissions, update age, and reproducible builds.
 * Sort by signal coverage, source activity, popularity, name, or category.
@@ -1242,6 +1243,7 @@ Run `python catalog_export.py` after any README or trust data change. It writes
 `catalog.json`, which the search page loads, `catalog.html`, the full list that works
 without JavaScript, and `feed.xml`, the Atom feed of new apps. Each app keeps the date
 it joined the list, and a new one gets it from the git history or from today's date.
+The replacements shown for proprietary apps come from `alternatives.json`.
 
 Run `python identity_check.py` to report duplicate names, duplicate source URLs,
 duplicate package IDs, and likely fork variants for maintainer review.

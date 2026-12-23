@@ -1,0 +1,633 @@
+{
+	"1Password": [
+		"Bitwarden",
+		"ProtonPass",
+		"KeePassDX"
+	],
+	"AccuWeather": [
+		"Breezy Weather",
+		"WeatherMaster",
+		"Cirrus",
+		"Bura"
+	],
+	"AdGuard": [
+		"AdAway",
+		"Rethink DNS + Firewall",
+		"personalDNSfilter",
+		"DNSNet",
+		"Blokada"
+	],
+	"Adobe Acrobat Reader": [
+		"MJ PDF Reader",
+		"MuPDF",
+		"Secure PDF Viewer",
+		"Librera Reader"
+	],
+	"Adobe Photoshop": [
+		"Krita",
+		"Image Toolbox"
+	],
+	"Adobe Scan": [
+		"FairScan",
+		"OSS Document Scanner",
+		"MakeACopy"
+	],
+	"AirDrop": [
+		"LocalSend",
+		"Snapdrop & PairDrop for Android",
+		"Warpinator"
+	],
+	"AllTrails": [
+		"Trailence",
+		"OsmAnd~",
+		"Trail Sense"
+	],
+	"Amazon Kindle": [
+		"Librera Reader",
+		"KOReader",
+		"Book's Story",
+		"Anx Reader",
+		"Episteme Reader"
+	],
+	"AnyDesk": [
+		"RustDesk"
+	],
+	"Audible": [
+		"Voice",
+		"Libre Librivox listener"
+	],
+	"Authy": [
+		"Aegis",
+		"Ente Auth",
+		"Stratum"
+	],
+	"Autodesk Sketchbook": [
+		"Krita",
+		"Pocket Paint"
+	],
+	"CamScanner": [
+		"FairScan",
+		"OSS Document Scanner",
+		"MakeACopy"
+	],
+	"CapCut": [
+		"Open Video Editor",
+		"LibreCuts",
+		"Miniter"
+	],
+	"Castbox": [
+		"AntennaPod",
+		"Anytime Podcast Player",
+		"Podverse"
+	],
+	"CCleaner": [
+		"SD Maid 2/SE"
+	],
+	"Citymapper": [
+		"Transportr",
+		"Transito"
+	],
+	"Dashlane": [
+		"Bitwarden",
+		"ProtonPass",
+		"KeePassDX"
+	],
+	"Day One": [
+		"Easy Diary",
+		"Daily You"
+	],
+	"DeepL": [
+		"DA Translator",
+		"Translate You",
+		"Offline Translator"
+	],
+	"Discord": [
+		"Element X",
+		"SchildiChat Next",
+		"FluffyChat",
+		"Mumla"
+	],
+	"Dropbox": [
+		"Nextcloud",
+		"ownCloud",
+		"Seafile",
+		"Syncthing-Fork"
+	],
+	"ES File Explorer": [
+		"Material Files",
+		"Amaze",
+		"Fossify File Manager"
+	],
+	"Evernote": [
+		"Joplin",
+		"Notesnook",
+		"Standard Notes"
+	],
+	"ExpressVPN": [
+		"Mullvad",
+		"ProtonVPN",
+		"IVPN"
+	],
+	"Facebook Messenger": [
+		"Molly",
+		"Signal-Foss",
+		"SimpleX Chat",
+		"Delta Chat",
+		"Element X"
+	],
+	"Feedly": [
+		"Feeder",
+		"ReadYou",
+		"FeedFlow",
+		"Aggregator"
+	],
+	"Files by Google": [
+		"Material Files",
+		"Amaze",
+		"Fossify File Manager"
+	],
+	"Gboard": [
+		"HeliBoard",
+		"FlorisBoard",
+		"AnySoftKeyboard",
+		"LeanType",
+		"Fossify Keyboard"
+	],
+	"Gmail": [
+		"Thunderbird",
+		"K-9 Mail",
+		"FairEmail",
+		"Tutanota"
+	],
+	"Goodreads": [
+		"Openreads"
+	],
+	"Google Assistant": [
+		"Dicio"
+	],
+	"Google Authenticator": [
+		"Aegis",
+		"Ente Auth",
+		"Stratum",
+		"FreeOTP+"
+	],
+	"Google Calculator": [
+		"OpenCalc",
+		"Fossify Calculator",
+		"Calculator You"
+	],
+	"Google Calendar": [
+		"Etar",
+		"Fossify Calendar",
+		"Tuta Calendar",
+		"KashCal"
+	],
+	"Google Chrome": [
+		"Cromite",
+		"IronFox",
+		"Fennec",
+		"Fulguris Web Browser",
+		"Privacy Browser"
+	],
+	"Google Clock": [
+		"Fossify Clock",
+		"Clock You",
+		"Chrono",
+		"Clock"
+	],
+	"Google Contacts": [
+		"Fossify Contacts",
+		"Connect You",
+		"OpenContacts"
+	],
+	"Google Docs": [
+		"Collabora Office"
+	],
+	"Google Drive": [
+		"Nextcloud",
+		"ownCloud",
+		"Seafile"
+	],
+	"Google Fit": [
+		"OpenTracks",
+		"FitoTrack",
+		"Paseo"
+	],
+	"Google Home": [
+		"Home Assistant"
+	],
+	"Google Keep": [
+		"Quillpad",
+		"NotallyX",
+		"Omni-Notes",
+		"Fossify Notes",
+		"Easy Notes"
+	],
+	"Google Maps": [
+		"Organic Maps",
+		"CoMaps",
+		"OsmAnd~"
+	],
+	"Google Meet": [
+		"Jitsi Meet",
+		"Jami"
+	],
+	"Google Messages": [
+		"Quik",
+		"Fossify SMS Messenger",
+		"Clear SMS"
+	],
+	"Google News": [
+		"Feeder",
+		"ReadYou",
+		"Thud",
+		"Nunti"
+	],
+	"Google Password Manager": [
+		"Bitwarden",
+		"ProtonPass",
+		"KeePassDX"
+	],
+	"Google Photos": [
+		"Immich",
+		"Ente Photos",
+		"Stingle Photos"
+	],
+	"Google Play Books": [
+		"Librera Reader",
+		"KOReader",
+		"Book's Story",
+		"Anx Reader",
+		"Episteme Reader"
+	],
+	"Google Play Store": [
+		"F-Droid",
+		"Aurora Store",
+		"Obtainium",
+		"Accrescent",
+		"Droid-ify",
+		"Neo-Store"
+	],
+	"Google Recorder": [
+		"Fossify Voice Recorder",
+		"Audio Recorder"
+	],
+	"Google Tasks": [
+		"Tasks.org",
+		"jtx Board"
+	],
+	"Google Translate": [
+		"Translate You",
+		"SimplyTranslate Mobile",
+		"Offline Translator"
+	],
+	"GuitarTuna": [
+		"Tuner",
+		"Musekit",
+		"Diatronome"
+	],
+	"Habitify": [
+		"Loop Habit Tracker",
+		"Table Habit"
+	],
+	"ibis Paint": [
+		"Krita",
+		"Pocket Paint"
+	],
+	"InShot": [
+		"Open Video Editor",
+		"LibreCuts",
+		"Miniter"
+	],
+	"Instagram": [
+		"PixelDroid"
+	],
+	"JuiceSSH": [
+		"ConnectBot"
+	],
+	"Komoot": [
+		"Trailence",
+		"OsmAnd~",
+		"Organic Maps"
+	],
+	"LastPass": [
+		"Bitwarden",
+		"ProtonPass",
+		"KeePassDX",
+		"AuthPass"
+	],
+	"Letterboxd": [
+		"MovieFlix",
+		"ShowCase"
+	],
+	"MacroDroid": [
+		"Automation"
+	],
+	"Medisafe": [
+		"MedTimer"
+	],
+	"Mi Fitness": [
+		"Gadgetbridge"
+	],
+	"Microsoft Authenticator": [
+		"Aegis",
+		"Ente Auth",
+		"Stratum"
+	],
+	"Microsoft Excel": [
+		"Collabora Office"
+	],
+	"Microsoft Launcher": [
+		"Lawnchair",
+		"Neo-Launcher",
+		"Fossify Launcher"
+	],
+	"Microsoft OneNote": [
+		"Joplin",
+		"Notesnook",
+		"Saber",
+		"Butterfly"
+	],
+	"Microsoft Outlook": [
+		"Thunderbird",
+		"K-9 Mail",
+		"FairEmail",
+		"Tutanota"
+	],
+	"Microsoft Phone Link": [
+		"KDE Connect"
+	],
+	"Microsoft SwiftKey": [
+		"HeliBoard",
+		"FlorisBoard",
+		"AnySoftKeyboard",
+		"LeanType"
+	],
+	"Microsoft Teams": [
+		"Jitsi Meet",
+		"Element X",
+		"Wire"
+	],
+	"Microsoft To Do": [
+		"Tasks.org",
+		"Super Productivity"
+	],
+	"Microsoft Word": [
+		"Collabora Office"
+	],
+	"Minecraft": [
+		"Luanti"
+	],
+	"Moovit": [
+		"Transportr",
+		"Transito"
+	],
+	"Musixmatch": [
+		"Rush"
+	],
+	"MX Player": [
+		"VLC",
+		"mpv for Android",
+		"mpvExtended",
+		"Next Player",
+		"Just (Video) Player",
+		"Nova Video Player"
+	],
+	"MyFitnessPal": [
+		"Chompass"
+	],
+	"Niagara Launcher": [
+		"Olauncher",
+		"µLauncher",
+		"YAM Launcher"
+	],
+	"NordVPN": [
+		"Mullvad",
+		"ProtonVPN",
+		"IVPN"
+	],
+	"Notion": [
+		"Logseq",
+		"Joplin"
+	],
+	"Nova Launcher": [
+		"Lawnchair",
+		"Neo-Launcher",
+		"Fossify Launcher",
+		"Kvaesitso"
+	],
+	"Obsidian": [
+		"Logseq",
+		"Markor"
+	],
+	"OneDrive": [
+		"Nextcloud",
+		"ownCloud",
+		"Seafile"
+	],
+	"Phone by Google": [
+		"Fossify Phone",
+		"Koler"
+	],
+	"Pixel Camera": [
+		"Open Camera",
+		"Secure Camera",
+		"Libre Camera",
+		"Fossify Camera"
+	],
+	"Plex": [
+		"Jellyfin",
+		"Kodi"
+	],
+	"Podcast Addict": [
+		"AntennaPod",
+		"Podcini.A",
+		"Anytime Podcast Player"
+	],
+	"Poweramp": [
+		"Auxio",
+		"Booming Music",
+		"Retro Music Player",
+		"Phonograph Plus",
+		"Gramophone"
+	],
+	"Pushbullet": [
+		"KDE Connect"
+	],
+	"Quick Share": [
+		"LocalSend",
+		"Snapdrop & PairDrop for Android",
+		"Warpinator"
+	],
+	"Quizlet": [
+		"AnkiDroid",
+		"Flash Deck",
+		"QuizFlow"
+	],
+	"Reddit": [
+		"RedReader",
+		"Infinity for Reddit",
+		"Jerboa",
+		"Voyager",
+		"Thunder"
+	],
+	"Renpho": [
+		"openScale"
+	],
+	"Samsung Gallery": [
+		"Fossify Gallery",
+		"Aves",
+		"ReFra"
+	],
+	"Samsung Internet": [
+		"Cromite",
+		"IronFox",
+		"Fennec"
+	],
+	"Samsung Notes": [
+		"Saber",
+		"Butterfly",
+		"Notesnook"
+	],
+	"SHAREit": [
+		"LocalSend",
+		"Sharik",
+		"Sharing"
+	],
+	"Shazam": [
+		"Audile"
+	],
+	"Slack": [
+		"Element X",
+		"SchildiChat Next",
+		"Wire"
+	],
+	"SmartThings": [
+		"Home Assistant"
+	],
+	"Snaptube": [
+		"Seal",
+		"YTDLnis",
+		"NewPipe"
+	],
+	"Speech Services by Google": [
+		"RHVoice",
+		"SherpaTTS",
+		"eSpeak"
+	],
+	"Spotify": [
+		"Spotube",
+		"Musify",
+		"Metrolist",
+		"SimpMusic"
+	],
+	"Star Walk 2": [
+		"Sky Map"
+	],
+	"Stocard": [
+		"Catima"
+	],
+	"Strava": [
+		"OpenTracks",
+		"FitoTrack"
+	],
+	"Swift Backup": [
+		"Neo Backup",
+		"DataBackup"
+	],
+	"Tasker": [
+		"Automation"
+	],
+	"TeamViewer": [
+		"RustDesk"
+	],
+	"Termius": [
+		"ConnectBot"
+	],
+	"TickTick": [
+		"Tasks.org",
+		"Super Productivity"
+	],
+	"Titanium Backup": [
+		"Neo Backup",
+		"DataBackup"
+	],
+	"Todoist": [
+		"Tasks.org",
+		"Super Productivity"
+	],
+	"Truecaller": [
+		"SpamBlocker (Call & SMS)",
+		"Saracroche",
+		"Silence",
+		"CallShield"
+	],
+	"Trust Wallet": [
+		"Gem Wallet"
+	],
+	"TuneIn Radio": [
+		"Transistor",
+		"Deutsia Radio"
+	],
+	"Twitch": [
+		"Xtra",
+		"Twire"
+	],
+	"uTorrent": [
+		"LibreTorrent"
+	],
+	"Viber": [
+		"Molly",
+		"Signal-Foss",
+		"SimpleX Chat",
+		"Delta Chat",
+		"Jami"
+	],
+	"Waze": [
+		"Organic Maps",
+		"CoMaps",
+		"OsmAnd~"
+	],
+	"WhatsApp": [
+		"Molly",
+		"Signal-Foss",
+		"SimpleX Chat",
+		"Delta Chat",
+		"Element X"
+	],
+	"WPS Office": [
+		"Collabora Office"
+	],
+	"X (Twitter)": [
+		"Mastodon",
+		"Tusky",
+		"Moshidon",
+		"Squawker"
+	],
+	"YNAB": [
+		"My Expenses"
+	],
+	"YouTube": [
+		"NewPipe",
+		"LibreTube",
+		"PipePipe",
+		"FreeTube Android",
+		"SkyTube",
+		"Litube"
+	],
+	"YouTube Music": [
+		"Metrolist",
+		"InnerTune",
+		"Outer Tune",
+		"SimpMusic",
+		"Kreate",
+		"N-Zik"
+	],
+	"Zepp": [
+		"Gadgetbridge"
+	],
+	"Zoom": [
+		"Jitsi Meet",
+		"Jami"
+	]
+}
