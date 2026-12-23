@@ -14,6 +14,7 @@ from trust_metadata import (
     missing_packages,
     normalize_index,
     offered_version,
+    ANDROID_PERMISSIONS,
     package_metadata,
 )
 
@@ -141,6 +142,13 @@ class TrustMetadataTests(unittest.TestCase):
         self.assertEqual(new, offered_version({"suggestedVersionCode": "12"}, [new, old]))
         self.assertEqual(new, offered_version({"suggestedVersionCode": "2"}, [new, old]))
         self.assertIsNone(offered_version({}, []))
+        odd = {"versionCode": None, "manifest": None}
+        self.assertEqual(new, offered_version({"suggestedVersionCode": "latest"}, [odd, new, old]))
+
+    def test_an_app_that_borrows_the_android_name_is_not_android(self) -> None:
+        for name in ("android.permission.INTERNET", "com.android.launcher.permission.INSTALL_SHORTCUT", "com.android.vending.BILLING"):
+            self.assertTrue(ANDROID_PERMISSIONS.match(name), name)
+        self.assertFalse(ANDROID_PERMISSIONS.match("com.android.geto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"))
 
     def test_v2_index_metadata_is_supported(self) -> None:
         data = {

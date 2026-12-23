@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 import json
 from pathlib import Path
+import re
 import sys
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -37,7 +38,9 @@ SENSITIVE_PERMISSIONS = {
     "android.permission.BODY_SENSORS_BACKGROUND",
     "android.permission.CALL_PHONE",
     "android.permission.CAMERA",
+    "android.permission.DELETE_PACKAGES",
     "android.permission.GET_ACCOUNTS",
+    "android.permission.INSTALL_PACKAGES",
     "android.permission.MANAGE_EXTERNAL_STORAGE",
     "android.permission.PACKAGE_USAGE_STATS",
     "android.permission.PROCESS_OUTGOING_CALLS",
@@ -65,9 +68,11 @@ SENSITIVE_PERMISSIONS = {
     "android.permission.WRITE_CONTACTS",
     "android.permission.WRITE_SECURE_SETTINGS",
     "android.permission.WRITE_SETTINGS",
+    "com.android.permission.GET_INSTALLED_APPS",
 }
 HEALTH_DATA = "android.permission.health."
-ANDROID_PERMISSIONS = ("android.permission.", "com.android.")
+# Android's own and Google Play's. An app can start its own names with "com.android." too.
+ANDROID_PERMISSIONS = re.compile(r"(android|com\.android(\.\w+)*)\.permission\.|com\.android\.vending\.")
 
 # A permission whose maxSdkVersion is lower than this is never granted on Android 13 or newer.
 OLDEST_COUNTED_SDK = 33
@@ -127,14 +132,18 @@ def normalize_index(name: str, source: str, data: Any) -> RepoIndex:
     return RepoIndex(name, source, timestamp if isinstance(timestamp, int) else None, apps, index_versions(data.get("packages")))
 
 
+def whole_number(value: Any) -> int:
+    return int(value) if str(value).isdecimal() else 0
+
+
 def version_code(version: dict[str, Any]) -> int:
-    return int(version.get("versionCode") or version.get("manifest", {}).get("versionCode") or 0)
+    return whole_number(version.get("versionCode") or (version.get("manifest") or {}).get("versionCode"))
 
 
 def offered_version(app: dict[str, Any], versions: list[dict[str, Any]]) -> dict[str, Any] | None:
     """The version the store installs. Newer test builds can sit next to it: index-v1 names the suggested version code,
     index-v2 puts the test builds in a release channel."""
-    suggested = int(app.get("suggestedVersionCode") or 0)
+    suggested = whole_number(app.get("suggestedVersionCode"))
     offered = [
         version for version in versions
         if not version.get("releaseChannels") and (not suggested or version_code(version) <= suggested)
@@ -242,7 +251,7 @@ def package_metadata(
         "permissionCount": len(permissions),
         "sensitivePermissions": sensitive,
         # Permissions that apps define for each other are only counted.
-        "otherPermissions": [name for name in permissions if name.startswith(ANDROID_PERMISSIONS) and name not in sensitive],
+        "otherPermissions": [name for name in permissions if ANDROID_PERMISSIONS.match(name) and name not in sensitive],
         "minSdk": min_sdk(version),
         "summary": summaries(app),
         "sourceArchive": source_available,

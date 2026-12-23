@@ -1234,8 +1234,9 @@ tests.
 
 Run `python trust_metadata.py --verify-reproducible` to refresh `catalog-trust.json` from the F-Droid and
 IzzyOnDroid indexes. The browser view loads that sidecar when present and displays
-store, anti-feature, permission, update, source-archive, and optional
-reproducible-build indicators on app cards.
+store, anti-feature, permission, license, Android version, update, and optional
+reproducible-build indicators on app cards. Source archives have a filter but no
+indicator.
 
 Run `python contributor_check.py` before submitting README catalog changes. It checks
 changed entries for absolute source URLs, local trust metadata, blocked anti-features,

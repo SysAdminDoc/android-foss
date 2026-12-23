@@ -122,11 +122,15 @@
 		return text.categories?.[category] || category;
 	}
 
-	function permissionLabel(permission) {
-		if (permission.startsWith('android.permission.health.')) return text.healthData;
-		const name = permission.split('.').at(-1);
-		// FOREGROUND_SERVICE_CAMERA and the like only say what the background work is for.
-		return text.permissions[name.replace(/^(FOREGROUND_SERVICE)_.+/, '$1')] || text.unnamedPermission(name);
+	function permissionLabels(permissions) {
+		const labels = permissions.map(permission => {
+			if (permission.startsWith('android.permission.health.')) return text.healthData;
+			// FOREGROUND_SERVICE_CAMERA and the like only say what the background work is for.
+			return text.permissions[permission.split('.').at(-1).trim().replace(/^(FOREGROUND_SERVICE)_.+/, '$1')];
+		});
+		// The ones without a name are mostly for system apps, and their technical names help nobody.
+		const unnamed = labels.filter(label => !label).length;
+		return unique([...labels, unnamed ? text.rarePermissions(unnamed) : null]);
 	}
 
 	function antiFeatureLabel(name) {
@@ -144,8 +148,10 @@
 	function latestDate(packages, popularity) {
 		const store = maxDate(packages.map(item => item.lastUpdated));
 		if (store) return { date: store, label: text.storeUpdated };
-		if (popularity?.latestReleaseDate) return { date: popularity.latestReleaseDate, label: text.sourceReleased };
-		if (popularity?.sourcePushed) return { date: popularity.sourcePushed, label: text.sourceUpdated };
+		for (const [value, label] of [[popularity?.latestReleaseDate, text.sourceReleased], [popularity?.sourcePushed, text.sourceUpdated]]) {
+			const date = maxDate([value]);
+			if (date) return { date, label };
+		}
 		return { date: null, label: null };
 	}
 
@@ -193,8 +199,8 @@
 			licenseFamilies: licenses.length ? unique(licenses.map(licenseFamily)) : ['unknown'],
 			minSdk: minSdks.length ? Math.min(...minSdks) : null,
 			antiFeatures: unique(packages.flatMap(item => item.antiFeatures || [])),
-			sensitivePermissions: unique(packages.flatMap(item => item.sensitivePermissions || [])),
-			otherPermissions: unique(packages.flatMap(item => item.otherPermissions || [])),
+			sensitivePermissions: unique(packages.flatMap(item => item.sensitivePermissions || [])).map(String),
+			otherPermissions: unique(packages.flatMap(item => item.otherPermissions || [])).map(String),
 			permissionCount: Math.max(0, ...packages.map(item => item.permissionCount || 0)),
 			appPermissionCount: Math.max(0, ...packages.map(item =>
 				(item.permissionCount || 0) - (item.sensitivePermissions || []).length - (item.otherPermissions || []).length)),
@@ -216,6 +222,18 @@
 				...packages.flatMap(item => Object.values(item.summary || {})),
 			].join(' ')),
 		};
+	}
+
+	/** Leaves out a record this page can't read, so it doesn't cost the rest of the list. */
+	function prepareItems(entries, indexes) {
+		return entries.flatMap((entry, index) => {
+			try {
+				return [prepareItem(entry, indexes, index)];
+			} catch (error) {
+				console.error(`Left out ${entry.name}:`, error);
+				return [];
+			}
+		});
 	}
 
 	function fillSelect(select, choices) {
@@ -478,7 +496,7 @@
 			.map(([title, names]) => {
 				const line = makeElement('p');
 				if (sensitive.length) line.append(makeElement('strong', '', `${title}: `));
-				line.append(unique(names.map(permissionLabel)).join(', '));
+				line.append(permissionLabels(names).join(', '));
 				return line;
 			});
 		if (appPermissionCount) content.push(makeElement('p', '', text.appPermissions(appPermissionCount)));
@@ -601,7 +619,7 @@
 
 	function showDataDates(trustData, popularityData) {
 		const lines = [[trustData, text.storeDate], [popularityData, text.sourceDate]]
-			.filter(([data]) => data?.generatedAt)
+			.filter(([data]) => Date.parse(data?.generatedAt))
 			.map(([data, line]) => line(dateFormatter.format(new Date(data.generatedAt))));
 		elements.dataDates.hidden = lines.length === 0;
 		elements.dataDates.textContent = lines.join(' ');
@@ -674,15 +692,15 @@
 			const trustData = optionalData(trustResult);
 			const popularityData = optionalData(popularityResult);
 			showMissingData(trustData, popularityData);
-			const entries = Array.isArray(catalogData.entries) ? catalogData.entries.filter(entry => entry?.name) : [];
+			const entries = Array.isArray(catalogData.entries) ? catalogData.entries.filter(entry => entry?.name && entry.category) : [];
 			const indexes = buildIndexes(trustData, popularityData);
-			state.items = entries.map((entry, index) => prepareItem(entry, indexes, index));
+			state.items = prepareItems(entries, indexes);
 			fillFilters();
 			showDataDates(trustData, popularityData);
 
-			elements.statApps.textContent = formatter.format(entries.length);
-			elements.statCategories.textContent = formatter.format(unique(entries.map(entry => entry.category)).length);
-			elements.statLinks.textContent = formatter.format(entries.reduce((count, entry) => count + (entry.storeLinks || []).length, 0));
+			elements.statApps.textContent = formatter.format(state.items.length);
+			elements.statCategories.textContent = formatter.format(unique(state.items.map(item => item.category)).length);
+			elements.statLinks.textContent = formatter.format(state.items.reduce((count, item) => count + (item.storeLinks || []).length, 0));
 
 			readAddress();
 			applyFilters();

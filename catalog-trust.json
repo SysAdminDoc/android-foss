@@ -915,7 +915,6 @@
             "android.permission.CLEAR_APP_CACHE",
             "android.permission.CLEAR_APP_USER_DATA",
             "android.permission.DELETE_CACHE_FILES",
-            "android.permission.DELETE_PACKAGES",
             "android.permission.DEVICE_POWER",
             "android.permission.DUMP",
             "android.permission.ENFORCE_UPDATE_OWNERSHIP",
@@ -927,7 +926,6 @@
             "android.permission.GET_RUNTIME_PERMISSIONS",
             "android.permission.GET_TASKS",
             "android.permission.GRANT_RUNTIME_PERMISSIONS",
-            "android.permission.INSTALL_PACKAGES",
             "android.permission.INSTALL_TEST_ONLY_PACKAGE",
             "android.permission.INTERACT_ACROSS_USERS",
             "android.permission.INTERACT_ACROSS_USERS_FULL",
@@ -964,6 +962,8 @@
           "repository": "F-Droid",
           "reproducible": true,
           "sensitivePermissions": [
+            "android.permission.DELETE_PACKAGES",
+            "android.permission.INSTALL_PACKAGES",
             "android.permission.MANAGE_EXTERNAL_STORAGE",
             "android.permission.PACKAGE_USAGE_STATS",
             "android.permission.QUERY_ALL_PACKAGES",
@@ -995,7 +995,6 @@
             "android.permission.CLEAR_APP_CACHE",
             "android.permission.CLEAR_APP_USER_DATA",
             "android.permission.DELETE_CACHE_FILES",
-            "android.permission.DELETE_PACKAGES",
             "android.permission.DEVICE_POWER",
             "android.permission.DUMP",
             "android.permission.ENFORCE_UPDATE_OWNERSHIP",
@@ -1007,7 +1006,6 @@
             "android.permission.GET_RUNTIME_PERMISSIONS",
             "android.permission.GET_TASKS",
             "android.permission.GRANT_RUNTIME_PERMISSIONS",
-            "android.permission.INSTALL_PACKAGES",
             "android.permission.INSTALL_TEST_ONLY_PACKAGE",
             "android.permission.INTERACT_ACROSS_USERS",
             "android.permission.INTERACT_ACROSS_USERS_FULL",
@@ -1044,6 +1042,8 @@
           "repository": "IzzyOnDroid",
           "reproducible": null,
           "sensitivePermissions": [
+            "android.permission.DELETE_PACKAGES",
+            "android.permission.INSTALL_PACKAGES",
             "android.permission.MANAGE_EXTERNAL_STORAGE",
             "android.permission.PACKAGE_USAGE_STATS",
             "android.permission.QUERY_ALL_PACKAGES",
@@ -7684,7 +7684,6 @@
           "otherPermissions": [
             "android.permission.ACCESS_NETWORK_STATE",
             "android.permission.FOREGROUND_SERVICE",
-            "android.permission.INSTALL_PACKAGES",
             "android.permission.INTERNET",
             "android.permission.POST_NOTIFICATIONS",
             "android.permission.RECEIVE_BOOT_COMPLETED",
@@ -7701,6 +7700,7 @@
           "reproducible": null,
           "sensitivePermissions": [
             "android.permission.CAMERA",
+            "android.permission.INSTALL_PACKAGES",
             "android.permission.QUERY_ALL_PACKAGES",
             "android.permission.REQUEST_INSTALL_PACKAGES"
           ],
@@ -9844,8 +9844,7 @@
           "otherPermissions": [
             "android.permission.FOREGROUND_SERVICE",
             "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
-            "android.permission.POST_NOTIFICATIONS",
-            "com.android.geto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+            "android.permission.POST_NOTIFICATIONS"
           ],
           "packageId": "com.android.geto",
           "permissionCount": 5,
@@ -13298,15 +13297,15 @@
           "otherPermissions": [
             "android.permission.FOREGROUND_SERVICE",
             "android.permission.INTERNET",
-            "android.permission.POST_NOTIFICATIONS",
-            "com.android.permission.GET_INSTALLED_APPS"
+            "android.permission.POST_NOTIFICATIONS"
           ],
           "packageId": "com.absinthe.libchecker",
           "permissionCount": 6,
           "repository": "F-Droid",
           "reproducible": true,
           "sensitivePermissions": [
-            "android.permission.QUERY_ALL_PACKAGES"
+            "android.permission.QUERY_ALL_PACKAGES",
+            "com.android.permission.GET_INSTALLED_APPS"
           ],
           "sourceArchive": true,
           "sourceCode": "https://github.com/LibChecker/LibChecker",
@@ -13323,15 +13322,15 @@
           "otherPermissions": [
             "android.permission.FOREGROUND_SERVICE",
             "android.permission.INTERNET",
-            "android.permission.POST_NOTIFICATIONS",
-            "com.android.permission.GET_INSTALLED_APPS"
+            "android.permission.POST_NOTIFICATIONS"
           ],
           "packageId": "com.absinthe.libchecker",
           "permissionCount": 6,
           "repository": "IzzyOnDroid",
           "reproducible": null,
           "sensitivePermissions": [
-            "android.permission.QUERY_ALL_PACKAGES"
+            "android.permission.QUERY_ALL_PACKAGES",
+            "com.android.permission.GET_INSTALLED_APPS"
           ],
           "sourceArchive": false,
           "sourceCode": "https://github.com/LibChecker/LibChecker",
@@ -16496,12 +16495,10 @@
           "minSdk": 26,
           "otherPermissions": [
             "android.permission.ACCESS_NETWORK_STATE",
-            "android.permission.DELETE_PACKAGES",
             "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
             "android.permission.ENFORCE_UPDATE_OWNERSHIP",
             "android.permission.FOREGROUND_SERVICE",
             "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
-            "android.permission.INSTALL_PACKAGES",
             "android.permission.INTERNET",
             "android.permission.POST_NOTIFICATIONS",
             "android.permission.READ_EXTERNAL_STORAGE",
@@ -16519,6 +16516,8 @@
           "repository": "F-Droid",
           "reproducible": true,
           "sensitivePermissions": [
+            "android.permission.DELETE_PACKAGES",
+            "android.permission.INSTALL_PACKAGES",
             "android.permission.QUERY_ALL_PACKAGES",
             "android.permission.REQUEST_INSTALL_PACKAGES"
           ],
@@ -16537,12 +16536,10 @@
           "minSdk": 26,
           "otherPermissions": [
             "android.permission.ACCESS_NETWORK_STATE",
-            "android.permission.DELETE_PACKAGES",
             "android.permission.DOWNLOAD_WITHOUT_NOTIFICATION",
             "android.permission.ENFORCE_UPDATE_OWNERSHIP",
             "android.permission.FOREGROUND_SERVICE",
             "android.permission.FOREGROUND_SERVICE_DATA_SYNC",
-            "android.permission.INSTALL_PACKAGES",
             "android.permission.INTERNET",
             "android.permission.POST_NOTIFICATIONS",
             "android.permission.READ_EXTERNAL_STORAGE",
@@ -16560,6 +16557,8 @@
           "repository": "IzzyOnDroid",
           "reproducible": null,
           "sensitivePermissions": [
+            "android.permission.DELETE_PACKAGES",
+            "android.permission.INSTALL_PACKAGES",
             "android.permission.QUERY_ALL_PACKAGES",
             "android.permission.REQUEST_INSTALL_PACKAGES"
           ],
@@ -21242,8 +21241,7 @@
             "android.permission.RECEIVE_BOOT_COMPLETED",
             "android.permission.REQUEST_DELETE_PACKAGES",
             "android.permission.WAKE_LOCK",
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            "com.android.permission.GET_INSTALLED_APPS"
+            "android.permission.WRITE_EXTERNAL_STORAGE"
           ],
           "packageId": "eu.darken.sdmse",
           "permissionCount": 22,
@@ -21253,7 +21251,8 @@
             "android.permission.MANAGE_EXTERNAL_STORAGE",
             "android.permission.PACKAGE_USAGE_STATS",
             "android.permission.QUERY_ALL_PACKAGES",
-            "android.permission.WRITE_SECURE_SETTINGS"
+            "android.permission.WRITE_SECURE_SETTINGS",
+            "com.android.permission.GET_INSTALLED_APPS"
           ],
           "sourceArchive": true,
           "sourceCode": "https://github.com/d4rken-org/sdmaid-se",
@@ -21284,8 +21283,7 @@
             "android.permission.RECEIVE_BOOT_COMPLETED",
             "android.permission.REQUEST_DELETE_PACKAGES",
             "android.permission.WAKE_LOCK",
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            "com.android.permission.GET_INSTALLED_APPS"
+            "android.permission.WRITE_EXTERNAL_STORAGE"
           ],
           "packageId": "eu.darken.sdmse",
           "permissionCount": 22,
@@ -21295,7 +21293,8 @@
             "android.permission.MANAGE_EXTERNAL_STORAGE",
             "android.permission.PACKAGE_USAGE_STATS",
             "android.permission.QUERY_ALL_PACKAGES",
-            "android.permission.WRITE_SECURE_SETTINGS"
+            "android.permission.WRITE_SECURE_SETTINGS",
+            "com.android.permission.GET_INSTALLED_APPS"
           ],
           "sourceArchive": false,
           "sourceCode": "https://github.com/d4rken-org/sdmaid-se",
@@ -28247,7 +28246,7 @@
       "sourceUrl": "https://github.com/bfabiszewski/ulogger-android"
     }
   },
-  "generatedAt": "2026-12-23T05:13:20Z",
+  "generatedAt": "2026-12-23T05:43:18Z",
   "schemaVersion": 1,
   "sources": {
     "fdroid": {
